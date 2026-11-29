@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:04:44.928Z",
+ "updated": "2026-11-29T08:23:42.479Z",
  "feeds": [
   {
    "id": "planetizen",
@@ -98,7 +98,7 @@
    "color": "#1f1f1f",
    "topic": "Business & finance",
    "ok": true,
-   "count": 20
+   "count": 15
   },
   {
    "id": "morning-brew",
@@ -121,12 +121,102 @@
  ],
  "items": [
   {
-   "id": "bloomberg-business:TP8ETIWWD62O00",
+   "id": "bloomberg-business:TP8Y6UKK3NY800",
+   "feed": "bloomberg-business",
+   "title": "NZ Prime Minister Luxon Meets Kingmaker in Bid for Second Term",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/nz-prime-minister-luxon-meets-kingmaker-in-bid-for-second-term",
+   "date": "2026-11-29T05:38:02.000Z",
+   "summary": "New Zealand’s caretaker Prime Minister Christopher Luxon met with centrist kingmaker Qiulae Wong as he seeks support for his coalition to secure a second term.",
+   "image": ""
+  },
+  {
+   "id": "morning-brew:https://www.morningbrew.com/stories/why-gen-z-really-loves-their-spices",
+   "feed": "morning-brew",
+   "title": "Why Gen Z really loves their spices",
+   "link": "https://www.morningbrew.com/stories/why-gen-z-really-loves-their-spices?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-11-29T05:01:00.000Z",
+   "summary": "Getty Images Sometimes Gen Z is cooking, literally , and doing it with an unprecedented level of spice and boldly flavored international ingredients. Younger Americans are increasingly enhancing their culinary creations with spicy seasonings, chili crisps, Korean pepper pastes, miso, and harissa, experts say. The…",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=365;0;364;0/https://storage.morningbrew.com/image/2026-11-24/image-be50089c3a84831964808e4118784e9ebdf9b5be-7000x4667-jpg/MBD-SundaySpecial-CookingBrew-GenZ-1126.jpg"
+  },
+  {
+   "id": "morning-brew:https://www.morningbrew.com/stories/how-ai-has-upended-recipe-blogging",
+   "feed": "morning-brew",
+   "title": "How AI has upended recipe blogging",
+   "link": "https://www.morningbrew.com/stories/how-ai-has-upended-recipe-blogging?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-11-29T05:01:00.000Z",
+   "summary": "@Alanarecipes via Facebook Like a poorly trained Labrador Retriever that your dad has resented since the moment he arrived, AI is wreaking havoc in the kitchen. Early AI ads often pitched the technology’s ability to help you make dinner with whatever you had in your fridge. But as models have infiltrated every corner…",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=50;0;50;0/https://storage.morningbrew.com/image/2026-11-24/image-3528fd5432434549a9ecade840a9e64e14b86761-960x640-jpg/MBD-SundaySpecial-CookingBrew-AI-1126.jpg"
+  },
+  {
+   "id": "morning-brew:https://www.morningbrew.com/stories/whats-on-the-menu-for-2027",
+   "feed": "morning-brew",
+   "title": "What’s on the menu for 2027?",
+   "link": "https://www.morningbrew.com/stories/whats-on-the-menu-for-2027?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-11-29T05:01:00.000Z",
+   "summary": "Unsplash Will 2027 finally be the year that aspics make a comeback? Not likely, but there are plenty of other food trends to look forward to. Less is more: The food and beverage industry spent much of 2026 adapting to the rise of GLP-1 drugs, and that won’t stop next year. Expect shareable items to pop up on more…",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=235;0;235;0/https://storage.morningbrew.com/image/2026-11-24/image-601d13df761a83d15645d36d9c8dce65ac62e35f-4498x3000-jpg/MBD-SundaySpecial-CookingBrew-Menu2027-1126.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+   "feed": "nytimes-business",
+   "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+   "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
+   "date": "2026-11-29T03:06:38.000Z",
+   "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
+   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-sqft-ai-newyorkoffice-promo-zfcv/28biz-sqft-ai-newyorkoffice-promo-zfcv-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004073498",
+   "feed": "wsj-business",
+   "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
+   "link": "https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272?mod=pls_whats_news_us_business_f",
+   "date": "2026-11-29T02:00:00.000Z",
+   "summary": "Small team from Auburn helped expose a design flaw affecting some 8,000 aircraft worldwide.",
+   "image": "https://images.wsj.net/im-69210777"
+  },
+  {
+   "id": "bloomberg-business:TP8PN5UT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Netanyahu Offers Unity Deal: WPT: Iran Used Starlink Against US",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/netanyahu-offers-unity-deal-wpt-iran-used-starlink-against-us",
+   "date": "2026-11-29T01:33:05.000Z",
+   "summary": "Source: Bloomberg, 5:35",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004095687",
+   "feed": "wsj-business",
+   "title": "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
+   "link": "https://www.wsj.com/business/autos/automakers-poured-billions-into-evs-now-theyre-racing-to-build-hybrids-d423eb71?mod=pls_whats_news_us_business_f",
+   "date": "2026-11-29T01:00:00.000Z",
+   "summary": "The auto industry found after its botched pivot to electric vehicles that rolling out hybrids in volume isn’t so easy.",
+   "image": "https://images.wsj.net/im-08153632"
+  },
+  {
+   "id": "bloomberg-business:TP8MDCWWD62O00",
    "feed": "bloomberg-business",
    "title": "Netanyahu's Offer, WPT: Iran Used Starlink in Attacks Against US",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-s-offer-wpt-iran-used-starlink-in-attacks-against-us",
-   "date": "2026-11-28T21:39:18.000Z",
-   "summary": "Source: Bloomberg, 5:02",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/netanyahu-s-offer-wpt-iran-used-starlink-in-attacks-against-us",
+   "date": "2026-11-29T00:22:24.000Z",
+   "summary": "Source: Bloomberg, 5:15",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TP8J1CUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Netanyahu Offers Unity Deal, WPT: Iran Used Starlink Against US",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-offers-unity-deal-wpt-iran-used-starlink-against-us-mx10wufr",
+   "date": "2026-11-28T23:10:24.000Z",
+   "summary": "Source: Bloomberg, 4:31",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TP8IPBUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Netanyahu Offers Unity Deal, WPT: Iran Used Starlink Against US",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-offers-unity-deal-wpt-iran-used-starlink-against-us",
+   "date": "2026-11-28T23:03:11.000Z",
+   "summary": "Source: Bloomberg, 5:10",
    "image": ""
   },
   {
@@ -134,9 +224,18 @@
    "feed": "nytimes-business",
    "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
    "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-   "date": "2026-11-28T20:25:09.000Z",
+   "date": "2026-11-28T22:43:59.000Z",
    "summary": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-black-friday-data-vztm/28biz-black-friday-data-vztm-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "bloomberg-business:TP8ETIWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Netanyahu's Offer, WPT: Iran Used Starlink in Attacks Against US",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-s-offer-wpt-iran-used-starlink-in-attacks-against-us",
+   "date": "2026-11-28T21:39:18.000Z",
+   "summary": "Source: Bloomberg, 5:02",
+   "image": ""
   },
   {
    "id": "bloomberg-business:TP8A5OUT4Z5S00",
@@ -162,7 +261,7 @@
    "title": "The Americans Who Are Unloading Old Clothes and Shoes to Pay for the Holidays",
    "link": "https://www.wsj.com/business/retail/the-americans-who-are-unloading-old-clothes-and-shoes-to-pay-for-the-holidays-c10640f6?mod=pls_whats_news_us_business_f",
    "date": "2026-11-28T18:00:00.000Z",
-   "summary": "Shoppers are selling sweaters, shoes and jewelry they already own to help pay for holiday gifts; ‘a rainy-day slush fund.’",
+   "summary": "Shoppers are selling sweaters, shoes and jewelry they already own to help pay for holiday gifts.",
    "image": "https://images.wsj.net/im-89910997"
   },
   {
@@ -218,15 +317,6 @@
    "date": "2026-11-28T15:52:14.000Z",
    "summary": "Source: Bloomberg, 42:06",
    "image": ""
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-   "feed": "nytimes-business",
-   "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-   "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-   "date": "2026-11-28T15:43:34.000Z",
-   "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
-   "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-sqft-ai-newyorkoffice-promo-zfcv/28biz-sqft-ai-newyorkoffice-promo-zfcv-mediumSquareAt3X.jpg"
   },
   {
    "id": "urbanist:6b0888e527bd900001df6507",
@@ -292,15 +382,6 @@
    "image": ""
   },
   {
-   "id": "bloomberg-business:TP0JE5KIJH9700",
-   "feed": "bloomberg-business",
-   "title": "China Demand Slump Hits Kering, Mercedes, LVMH Across Multiple Sectors",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-28/china-demand-slump-hits-kering-mercedes-lvmh-across-multiple-sectors",
-   "date": "2026-11-28T08:00:00.000Z",
-   "summary": "The drag from China on European companies is spreading beyond carmakers and luxury houses, as weak demand and fiercer competition from local rivals hit a broader range of industries.",
-   "image": ""
-  },
-  {
    "id": "morning-brew:https://www.morningbrew.com/stories/us-roads-have-a-big-problem",
    "feed": "morning-brew",
    "title": "US roads have a ‘big’ problem",
@@ -317,33 +398,6 @@
    "date": "2026-11-28T05:47:00.000Z",
    "summary": "Kevin Clark/Getty Images On paper, it seems like a straightforward solution: If a main road gets too busy, widen it or add another street nearby. It sounds great, kind of like how printing more money to plug the national debt sounds great. But the problem is, it often doesn’t curb traffic. Spending billions of…",
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=313;0;312;0/https://storage.morningbrew.com/image/2026-11-21/image-251f99f62202188c670bc7a3bc92f60a4320fa70-6000x4000-jpg/Interstate405InLosAngelesAtNight"
-  },
-  {
-   "id": "bloomberg-business:TP73GCWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Nvidia Tech Used in China, American Jets Clip Wings, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/nvidia-tech-used-in-china-american-jets-clip-wings-more",
-   "date": "2026-11-28T04:36:12.000Z",
-   "summary": "Source: Bloomberg, 5:34",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TP717ZO32FWG00",
-   "feed": "bloomberg-business",
-   "title": "American Airlines Jets Clip Wings, Nvidia Chip Used in China",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/american-airlines-jets-clip-wings-nvidia-chip-used-in-china",
-   "date": "2026-11-28T03:47:59.000Z",
-   "summary": "Source: Bloomberg, 5:26",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TP6ZASUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "American Airlines Jets Clip Wings,Nvidia Chip Used in China,More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/american-airlines-jets-clip-wings-nvidia-chip-used-in-china-more-mwztwk2v",
-   "date": "2026-11-28T03:06:28.000Z",
-   "summary": "Source: Bloomberg, 5:13",
-   "image": ""
   },
   {
    "id": "cascadepbs:6b0a43b9f452450001a3e861",
@@ -400,15 +454,6 @@
    "image": "https://www.cascadepbs.org/content/images/2026/11/0c6721e3-3a64-46d0-b901-fa509dc0e36a.jpeg"
   },
   {
-   "id": "bloomberg-business:TP6WLXWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "American Airlines Jets Clip Wings,Nvidia Chip Used in China,More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/american-airlines-jets-clip-wings-nvidia-chip-used-in-china-more",
-   "date": "2026-11-28T02:08:21.000Z",
-   "summary": "Source: Bloomberg, 6:34",
-   "image": ""
-  },
-  {
    "id": "cascadepbs:6b0a3cc3f452450001a3e4b8",
    "feed": "cascadepbs",
    "title": "A veteran's Brief But Spectacular take on new ways to serve",
@@ -427,24 +472,6 @@
    "image": "https://www.cascadepbs.org/content/images/2026/11/e4c0772c-86c0-4ec3-a856-a1d6126a4c0d.jpg"
   },
   {
-   "id": "bloomberg-business:TP6TNRWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Nvidia Chip Used in China, Reuters: US Air Force Hacked, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/nvidia-chip-used-in-china-reuters-us-air-force-hacked-more",
-   "date": "2026-11-28T01:04:39.000Z",
-   "summary": "Source: Bloomberg, 5:30",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TP6RIYKK3NYA00",
-   "feed": "bloomberg-business",
-   "title": "American Airlines Jets Clip Wings at Reagan National Airport",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-28/american-airlines-jets-clip-wings-at-reagan-national-airport",
-   "date": "2026-11-28T00:52:30.000Z",
-   "summary": "Two American Airlines jets clipped wings at Ronald Reagan Washington National Airport, the latest incident to put a spotlight on aviation safety in the US after a series of accidents and air-traffic disruptions.",
-   "image": ""
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html",
    "feed": "nytimes-business",
    "title": "NBC Pulls an Ad That Some Described as Antisemitic",
@@ -454,15 +481,6 @@
    "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27biz-nbc-ad-hwfc/27biz-nbc-ad-hwfc-mediumSquareAt3X.jpg"
   },
   {
-   "id": "bloomberg-business:TP6QXUWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Nvidia Blackwell Tech Used in China, Reuters: USAF Hacked, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/nvidia-blackwell-tech-used-in-china-reuters-usaf-hacked-more",
-   "date": "2026-11-28T00:05:54.000Z",
-   "summary": "Source: Bloomberg, 5:42",
-   "image": ""
-  },
-  {
    "id": "cascadepbs:6b0a1c59f452450001a3d6c3",
    "feed": "cascadepbs",
    "title": "November 27, 2026 - PBS News Hour full episode",
@@ -470,24 +488,6 @@
    "date": "2026-11-28T00:00:53.000Z",
    "summary": "",
    "image": "https://www.cascadepbs.org/content/images/2026/11/e1f7deef-872a-4efe-90cb-bc85ae12cef9.jpg"
-  },
-  {
-   "id": "bloomberg-business:TP6OE5WWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Nvidia Chip Used in China, Reuters: US Air Force Hacked, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-27/nvidia-chip-used-in-china-reuters-us-air-force-hacked-more",
-   "date": "2026-11-27T23:10:53.000Z",
-   "summary": "Source: Bloomberg, 5:01",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TP6N1GRKV2UD00",
-   "feed": "bloomberg-business",
-   "title": "Anthropic Ends Week Above IPO Price: Evening Briefing Americas",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-11-27/anthropic-ends-week-above-ipo-price-evening-briefing-americas",
-   "date": "2026-11-27T22:41:40.000Z",
-   "summary": "Get caught up.",
-   "image": ""
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html",
@@ -560,15 +560,6 @@
    "date": "2026-11-27T17:16:59.000Z",
    "summary": "Unsolved mystery or cover-up? What started out as reports of sonic attacks on American diplomats evolved into a phenomenon affecting at least 1,500 people across six continents. In a Compass Points encore, moderator Nick Schifrin discusses with Michael Rey and Oriana Zill de Granados, authors of \"The Havana Syndrome:…",
    "image": "https://www.cascadepbs.org/content/images/2026/11/66cd48ea-0522-4d1e-bf2e-ef2eb8a33191.jpeg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004096268",
-   "feed": "wsj-business",
-   "title": "Inside China’s $4 Billion Secondhand Luxury Boom",
-   "link": "https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=pls_whats_news_us_business_f",
-   "date": "2026-11-27T17:12:00.000Z",
-   "summary": "Watch WSJ’s Hannah Miao explore one of China’s biggest resale megastores to understand what’s behind the country’s shifting consumer habits.",
-   "image": "https://images.wsj.net/im-11676387"
   },
   {
    "id": "cascadepbs:6b0a2921f452450001a3dac2",
@@ -758,15 +749,6 @@
    "date": "2026-11-27T13:00:00.000Z",
    "summary": "This scratched paint box was a ticket to freedom for one woman. It was filled—and is still filled—with some of the tools of the artist who carried it with her into the Western wilderness to capture its beauty and wildness on canvas for posterity: her tubes of paint, a brush, a palette for mixing colors. It traveled…",
    "image": "https://www.cascadepbs.org/content/images/2026/11/MBS12_EP07_Hero.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004098459",
-   "feed": "wsj-business",
-   "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
-   "link": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488?mod=pls_whats_news_us_business_f",
-   "date": "2026-11-27T12:48:00.000Z",
-   "summary": "The multiday outage has left customers struggling to reach the insurer during one of the year’s busiest travel weeks.",
-   "image": "https://images.wsj.net/im-93543392"
   },
   {
    "id": "wsj-business:WP-WSJ-0004098310",
@@ -1759,24 +1741,6 @@
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-11-20/image-764626ce13eca6438081d69038f175be6731d367-1500x1000-jpg/2026GG_.jpg"
   },
   {
-   "id": "morning-brew:https://www.morningbrew.com/stories/gifts-to-splurge-on",
-   "feed": "morning-brew",
-   "title": "Gifts to splurge on",
-   "link": "https://www.morningbrew.com/stories/gifts-to-splurge-on?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-11-19T13:15:00.000Z",
-   "summary": "Sometimes, you want to impress. These are the gifts we love that may be on the pricier end. Want even more gift recs? Check out our gifting hub . Our top picks: For chefs : KitchenAid Stand Mixer For pet owners: Coway air purifier For work: ReMarkable Paper Pro Move For gadget-lovers: Ozlo Sleepbuds 2 For the smart…",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-11-20/image-4111c261e0f377e20f689ea769571cb0a34c6ad7-1500x1000-jpg/2026GG_.jpg"
-  },
-  {
-   "id": "morning-brew:https://www.morningbrew.com/stories/gift-guide-under-100",
-   "feed": "morning-brew",
-   "title": "Gifts under $100",
-   "link": "https://www.morningbrew.com/stories/gift-guide-under-100?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-11-19T13:15:00.000Z",
-   "summary": "These gifts are our favorites under $100. Want even more gift recs? Check out our gifting hub . Our top picks: For dinner party hosts: Sur La Table Acacia Wood Tray For baking: Emile Henry Round Cake Dish For makers: Souped-up glue gun For the weirdos on the go: Puffy mini duffel bag These are product recommendations…",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-11-20/image-9d8e430d6cea378db0082837847499f3d21de96c-1500x1000-jpg/2026GG_.jpg"
-  },
-  {
    "id": "stb:https://seattletransitblog.com/?p=150926",
    "feed": "stb",
    "title": "History of automated train control",
@@ -1784,15 +1748,6 @@
    "date": "2026-11-19T11:00:00.000Z",
    "summary": "As I explained a few years ago , automating new lines and even existing lines would have many advantages. Even Sound Transit has recently considered automating the Ballard extension. Some people still consider automated train control (ATC) as unproven even though many airports (SeaTac, JFK AirTrain…) and subways use…",
    "image": "https://i0.wp.com/live.staticflickr.com/4078/4772123297_50b937e400.jpg?resize=500%2C333&#038;ssl=1"
-  },
-  {
-   "id": "morning-brew:https://www.morningbrew.com/stories/van-gogh-painting--record-180-million-last-night",
-   "feed": "morning-brew",
-   "title": "A Van Gogh painting sold for a record $190.4m last night",
-   "link": "https://www.morningbrew.com/stories/van-gogh-painting--record-180-million-last-night?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-11-19T10:11:00.000Z",
-   "summary": "Kobei Li/Getty Images Vincent Van Gogh? More like Van Gogh get your wallet. The painter’s “Châtaigniers en fleurs” (“Blossoming Chestnut Trees”) sold for $190.4 million last night at a Sotheby’s auction in New York City after not being seen by the public in over 60 years. The price blew past the artist’s previous…",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=414;0;412;0/https://storage.morningbrew.com/image/2026-11-18/image-c7dd6a5ddefc6541dff8efbbafe84fed27f5154c-7927x5285-jpg/GettyImages-2304184567.jpg"
   },
   {
    "id": "stb:https://seattletransitblog.com/?p=150883",
