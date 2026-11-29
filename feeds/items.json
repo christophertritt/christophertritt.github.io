@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:23:42.479Z",
+ "updated": "2026-11-29T22:05:26.558Z",
  "feeds": [
   {
    "id": "planetizen",
@@ -98,7 +98,7 @@
    "color": "#1f1f1f",
    "topic": "Business & finance",
    "ok": true,
-   "count": 15
+   "count": 18
   },
   {
    "id": "morning-brew",
@@ -121,12 +121,264 @@
  ],
  "items": [
   {
-   "id": "bloomberg-business:TP8Y6UKK3NY800",
+   "id": "bloomberg-business:TPAA7MUT4Z5T00",
    "feed": "bloomberg-business",
-   "title": "NZ Prime Minister Luxon Meets Kingmaker in Bid for Second Term",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-29/nz-prime-minister-luxon-meets-kingmaker-in-bid-for-second-term",
-   "date": "2026-11-29T05:38:02.000Z",
-   "summary": "New Zealand’s caretaker Prime Minister Christopher Luxon met with centrist kingmaker Qiulae Wong as he seeks support for his coalition to secure a second term.",
+   "title": "Nvidia's Huang to Testify, US to Tighten Export Controls, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/nvidia-s-huang-to-testify-us-to-tighten-export-controls-more",
+   "date": "2026-11-29T21:54:58.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004100274",
+   "feed": "wsj-business",
+   "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+   "link": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f",
+   "date": "2026-11-29T21:38:00.000Z",
+   "summary": "The deal, which would be the biggest ever, could come before the end of the year.",
+   "image": "https://images.wsj.net/im-55194209"
+  },
+  {
+   "id": "bloomberg-business:TPA9D9R24U8500",
+   "feed": "bloomberg-business",
+   "title": "US Floats Tighter Chip Curbs Ahead of Testimony From Nvidia’s Huang",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-11-29/us-floats-tighter-chip-curbs-ahead-of-testimony-from-nvidia-s-huang",
+   "date": "2026-11-29T21:36:45.000Z",
+   "summary": "Get caught up.",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TPA87ZKK3NY800",
+   "feed": "bloomberg-business",
+   "title": "Daiichi Life Raises Bid to Value Challenger at $5.5 Billion",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/daiichi-life-sweetens-offer-for-challenger-to-5-5-billion",
+   "date": "2026-11-29T21:23:56.000Z",
+   "summary": "Daiichi Life Group Inc. raised its offer to buy the remainder of Challenger Ltd. for cash, valuing the Australian financial firm at about A$8.3 billion ($5.5 billion).",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TPA7O1KIJH8N00",
+   "feed": "bloomberg-business",
+   "title": "What 11 Days as Interim CEO Mean for Nvidia CFO Colette Kress (NVDA)",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-11-29/what-11-days-as-interim-ceo-mean-for-nvidia-cfo-colette-kress-nvda",
+   "date": "2026-11-29T21:00:01.000Z",
+   "summary": "After Jensen Huang’s return, Kress is back doing what she used to do: Running the finances of one of the world’s most valuable companies.",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TPA7FYXVHD6O00",
+   "feed": "bloomberg-business",
+   "title": "Huang to Face Congress, US Eyes Tighter Chip Export Controls",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/huang-to-face-congress-us-eyes-tighter-chip-export-controls",
+   "date": "2026-11-29T20:55:10.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TPA0Y8WWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Nvidia CEO to Testify on Spy Scandal, Senate Leadership Vote",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/nvidia-ceo-to-testify-on-spy-scandal-senate-leadership-vote",
+   "date": "2026-11-29T18:34:56.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "planetizen:138958 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "A data center developer is going back on its promises to nearby residents",
+   "link": "https://www.planetizen.com/news/2026/11/138958-data-center-developer-going-back-its-promises-nearby-residents",
+   "date": "2026-11-29T18:00:00.000Z",
+   "summary": "HostDime’s promises have not come with clear enforcement from local officials or binding agreements. Data center HostDime promised residents of Eatonville, Florida, free at-home Wi-Fi once it built a data center on the former grounds of a boarding school for Black students. About seven years after HostDime began…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_1342380506.jpg.webp?itok=3OiZBBUm"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004100079",
+   "feed": "wsj-business",
+   "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
+   "link": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed?mod=pls_whats_news_us_business_f",
+   "date": "2026-11-29T17:58:00.000Z",
+   "summary": "The conflict is testing the group’s cohesion over sustainable production as members face diverging economic priorities and uneven production capacity.",
+   "image": "https://images.wsj.net/im-04667082"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004100163",
+   "feed": "wsj-business",
+   "title": "Disney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop",
+   "link": "https://www.wsj.com/business/media/disneys-hexed-is-hollywoods-latest-original-animated-film-to-flop-b9105585?mod=pls_whats_news_us_business_f",
+   "date": "2026-11-29T17:52:00.000Z",
+   "summary": "The supernatural comedy opened in third place behind latest “Hunger Games” and “Focker In-Law.”",
+   "image": "https://images.wsj.net/im-13058221"
+  },
+  {
+   "id": "bloomberg-business:TP9XLHUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Jensen Huang Faces Congress, US to Tighten Export Controls, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/jensen-huang-faces-congress-us-to-tighten-export-controls-more",
+   "date": "2026-11-29T17:22:29.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "planetizen:138957 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "Trump administration takes another swing at Solar for All",
+   "link": "https://www.planetizen.com/news/2026/11/138957-trump-administration-takes-another-swing-solar-all",
+   "date": "2026-11-29T17:00:00.000Z",
+   "summary": "In 2024, Solar for All invested $7 billion into improving solar access for disadvantaged households. Last week, the Trump administration appealed a court ruling that looked to restore Solar for All, a low-income solar program, Kathryn Krawczyk writes for Canary Media. Since the Environmental Protection Agency…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2054775014.jpg.webp?itok=N5YgkEGn"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004099810",
+   "feed": "wsj-business",
+   "title": "Trump’s Immigration Crackdown Is Choking Off a White-Collar Talent Pipeline",
+   "link": "https://www.wsj.com/articles/trumps-immigration-crackdown-is-choking-off-a-white-collar-talent-pipeline-dbcd5729?mod=pls_whats_news_us_business_f",
+   "date": "2026-11-29T16:57:00.000Z",
+   "summary": "Plus, how flight-school mechanics exposed an aviation-safety flaw, and why everything is an AI trade now",
+   "image": "https://images.wsj.net/im-38883632"
+  },
+  {
+   "id": "bloomberg-business:TP60N6KJH6V600",
+   "feed": "bloomberg-business",
+   "title": "Sweden’s Kingmaker Backs Kristersson as Next Prime Minister",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/swedish-kingmaker-backs-kristersson-ahead-of-prime-minister-vote",
+   "date": "2026-11-29T16:46:42.000Z",
+   "summary": "Sweden’s center-right leader Ulf Kristersson is on track to secure a second term as prime minister after a smaller kingmaker party backed him to form the next government more than two months after a tight election.",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TP9TZWWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Bloomberg This Weekend: Box Office Bets (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/bloomberg-this-weekend-box-office-bets-podcast",
+   "date": "2026-11-29T16:04:44.000Z",
+   "summary": "Source: Bloomberg, 42:36",
+   "image": ""
+  },
+  {
+   "id": "planetizen:138956 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "The MTA wants to entice international bus manufacturers to set up shop in America",
+   "link": "https://www.planetizen.com/news/2026/11/138956-mta-wants-entice-international-bus-manufacturers-set-shop-america",
+   "date": "2026-11-29T16:00:00.000Z",
+   "summary": "The small number of buses the MTA buys from overseas will not trigger any federal subsidy. To encourage international bus manufacturers to set up shop in America, the Metropolitan Transportation Authority plans to buy a small number of their buses in “an ambitious ‘try before you buy’ strategy,” Dave Colon writes for…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2200423063.jpg.webp?itok=lPStOcIa"
+  },
+  {
+   "id": "bloomberg-business:TP9TBJWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Israeli Leaders Scrap Unity Talks, Nvidia CEO to Testify, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/israeli-leaders-scrap-unity-talks-nvidia-ceo-to-testify-more",
+   "date": "2026-11-29T15:50:07.000Z",
+   "summary": "Source: Bloomberg, 5:41",
+   "image": ""
+  },
+  {
+   "id": "planetizen:138955 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "Environmentalists sue to halt NYC waterfront development",
+   "link": "https://www.planetizen.com/news/2026/11/138955-environmentalists-sue-halt-nyc-waterfront-development",
+   "date": "2026-11-29T15:00:00.000Z",
+   "summary": "In court papers, environmental activists claim that the city’s environmental review of the location relies on outdated climate projections. Environmental activists are suing New York City in hopes of stopping a planned waterfront residential complex they claim would sit in a floodplain, posing a danger to residents.…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2744148301.jpg.webp?itok=-p9n_qae"
+  },
+  {
+   "id": "bloomberg-business:TP9OKKWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Eisenkot, Netanyahu Halt Unity Talks, Trump Pushes 'SI,' More",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/eisenkot-netanyahu-halt-unity-talks-trump-pushes-si-more",
+   "date": "2026-11-29T14:07:32.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "planetizen:138946 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "NYT examines the plan to help Chicago’s struggling neighborhoods",
+   "link": "https://www.planetizen.com/news/2026/11/138946-nyt-examines-plan-help-chicagos-struggling-neighborhoods",
+   "date": "2026-11-29T14:00:00.000Z",
+   "summary": "One plan for the West Side was to renovate 1,000 residential units between 2000 and 2036. The New York Times has released “one of the most detailed” examinations of Chicago’s tax increment financing program, which intends to jump-start public and private development in struggling areas. The Time’s investigation…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_592183298.jpg.webp?itok=cfKIEN_V"
+  },
+  {
+   "id": "bloomberg-business:TP9LMNWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Netanyahu, Eisenkot Hold Talks, Trumps' Crypto Token Tanks, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/netanyahu-eisenkot-hold-talks-trumps-crypto-token-tanks-more",
+   "date": "2026-11-29T13:03:59.000Z",
+   "summary": "Source: Bloomberg, 5:56",
+   "image": ""
+  },
+  {
+   "id": "planetizen:138954 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "Minnesota Gold Line extension now has launch date",
+   "link": "https://www.planetizen.com/news/2026/11/138954-minnesota-gold-line-extension-now-has-launch-date",
+   "date": "2026-11-29T13:00:00.000Z",
+   "summary": "According to Metro Transit, buses will run all day with frequent service seven days a week. Plans to extend Minnesota’s Gold Line, a rapid bus transit line that uses bus-only lanes, have existed since 2025. Now, it has almost come to fruition: according to Metro Transit, the extension will start rolling on March 27,…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/11-04-1087760-26_gold-line_extension_map-1_0.png.webp?itok=fDTtsbgx"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004099779",
+   "feed": "wsj-business",
+   "title": "How Flight-School Mechanics Exposed an Aviation Safety Flaw",
+   "link": "https://www.wsj.com/articles/how-flight-school-mechanics-exposed-an-aviation-safety-flaw-ff170f36?mod=pls_whats_news_us_business_f",
+   "date": "2026-11-29T12:02:00.000Z",
+   "summary": "Plus, Russia’s asset seizures reach even Kremlin loyalists, and American companies feel the squeeze on legal immigration.",
+   "image": "https://images.wsj.net/im-69210777"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004094967",
+   "feed": "wsj-business",
+   "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women",
+   "link": "https://www.wsj.com/business/retail/energy-drinks-women-f940e6a7?mod=pls_whats_news_us_business_f",
+   "date": "2026-11-29T12:00:00.000Z",
+   "summary": "Caffeine-loaded beverages marketed as wellness products are flying off the shelves, thanks to a growing share of female consumers.",
+   "image": "https://images.wsj.net/im-28050403"
+  },
+  {
+   "id": "bloomberg-business:TP9HNIO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Trump Family Crypto Token Sinks 50%, Trump Pushes 'SI,' More",
+   "link": "https://www.bloomberg.com/news/audio/2026-11-29/trump-family-crypto-token-sinks-50-trump-pushes-si-more",
+   "date": "2026-11-29T11:38:06.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "stb:https://seattletransitblog.com/?p=151190",
+   "feed": "stb",
+   "title": "Sunday Movie: Why Does Nobody Else Build a “Perfect” Metro Like Vancouver? And Where Did the Seattle Monorail Come From?",
+   "link": "https://seattletransitblog.com/2026/11/29/sunday-movie-why-does-nobody-else-build-a-perfect-metro-like-vancouver-and-where-did-the-seattle-monorail-come-from/",
+   "date": "2026-11-29T11:00:00.000Z",
+   "summary": "Vancouver built the perfect metro — why won’t anybody else? (Classy Whale) Running up to every 2 minutes, mostly elevated, automated. The first half describes the Expo Line and even shorter trains for the Canada Line. The second half explores the question. A movie about ALWEG, the manufacturer of the Seattle…",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+   "feed": "nytimes-business",
+   "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
+   "link": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+   "date": "2026-11-29T10:01:55.000Z",
+   "summary": "The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
+   "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29biz-corneroffice-cuban-1-qzmj/29biz-corneroffice-cuban-1-qzmj-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html",
+   "feed": "nytimes-business",
+   "title": "Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.",
+   "link": "https://www.nytimes.com/2026/11/29/business/carspreading-suvs-trucks.html",
+   "date": "2026-11-29T10:01:47.000Z",
+   "summary": "The term, coined by a group of British activists, was a finalist for Collins Dictionary’s Word of the Year.",
+   "image": "https://static01.nyt.com/images/2026/11/29/business/29ShopTalk-carspreading-illo/29ShopTalk-carspreading-illo-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "bloomberg-business:TP7IIWT96OSG00",
+   "feed": "bloomberg-business",
+   "title": "Warring Tata Factions in Extended Limbo After High Court Punt",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/warring-tata-factions-in-extended-limbo-after-high-court-punt",
+   "date": "2026-11-29T08:30:43.000Z",
+   "summary": "More than two months after a board mutiny erupted at Tata Sons Pvt., group patriarch Noel Tata and his opponents will meet again on Monday with both sides getting a boost from a Bombay High Court order that deferred any real judgment to at least late January.",
    "image": ""
   },
   {
@@ -164,15 +416,6 @@
    "date": "2026-11-29T03:06:38.000Z",
    "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the real estate market tightens, A.I. companies have gotten creative.",
    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-sqft-ai-newyorkoffice-promo-zfcv/28biz-sqft-ai-newyorkoffice-promo-zfcv-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004073498",
-   "feed": "wsj-business",
-   "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
-   "link": "https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272?mod=pls_whats_news_us_business_f",
-   "date": "2026-11-29T02:00:00.000Z",
-   "summary": "Small team from Auburn helped expose a design flaw affecting some 8,000 aircraft worldwide.",
-   "image": "https://images.wsj.net/im-69210777"
   },
   {
    "id": "bloomberg-business:TP8PN5UT4Z5S00",
@@ -224,36 +467,9 @@
    "feed": "nytimes-business",
    "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
    "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-   "date": "2026-11-28T22:43:59.000Z",
+   "date": "2026-11-28T22:44:00.000Z",
    "summary": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-black-friday-data-vztm/28biz-black-friday-data-vztm-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "bloomberg-business:TP8ETIWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Netanyahu's Offer, WPT: Iran Used Starlink in Attacks Against US",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-s-offer-wpt-iran-used-starlink-in-attacks-against-us",
-   "date": "2026-11-28T21:39:18.000Z",
-   "summary": "Source: Bloomberg, 5:02",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TP8A5OUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Netanyahu Offers to Step Aside, 5.0 Los Angeles Earthquake, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-offers-to-step-aside-5-0-los-angeles-earthquake-more",
-   "date": "2026-11-28T19:58:36.000Z",
-   "summary": "Source: Bloomberg, 4:50",
-   "image": ""
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0003825529",
-   "feed": "wsj-business",
-   "title": "A Young Professional’s Guide to Getting on the Credit-Card Points Ladder",
-   "link": "https://www.wsj.com/business/a-young-professionals-guide-to-getting-on-the-credit-card-points-ladder-95161d57?mod=pls_whats_news_us_business_f",
-   "date": "2026-11-28T19:00:00.000Z",
-   "summary": "Beware of high fees, opaque redemption math and cash-and-points traps that can wipe out the perks of a new credit card before your first flight.",
-   "image": "https://images.wsj.net/im-07962379"
   },
   {
    "id": "wsj-business:WP-WSJ-0004094916",
@@ -274,51 +490,6 @@
    "image": "https://static01.nyt.com/images/2026/11/27/business/00biz-library-tv/00biz-library-tv-mediumSquareAt3X.jpg"
   },
   {
-   "id": "bloomberg-business:TP832QUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Netanyahu to Let Eisenkot Serve as PM, US Power Outages, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-to-let-eisenkot-serve-as-pm-us-power-outages-more",
-   "date": "2026-11-28T17:25:38.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TP7VCPKGZAIO00",
-   "feed": "bloomberg-business",
-   "title": "Paris Airport Unions Call for Strike Before Christmas Over Pay",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-28/paris-airport-unions-call-for-strike-before-christmas-over-pay",
-   "date": "2026-11-28T16:27:17.000Z",
-   "summary": "Two unions representing workers at Paris airports have filed notice to strike from Dec. 17 to 20 over pay demands.",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TP7Z92O32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Postponed Macy's Parade Underway, East Coast Power Outages, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/postponed-macy-s-parade-underway-east-coast-power-outages-more",
-   "date": "2026-11-28T16:03:02.000Z",
-   "summary": "Source: Bloomberg, 5:54",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TP7Z42KIP3I900",
-   "feed": "bloomberg-business",
-   "title": "Norse Atlantic Is the Latest Airline Victim of Surging Jet Fuel Prices",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-11-28/norse-atlantic-is-the-latest-airline-victim-of-surging-jet-fuel-prices",
-   "date": "2026-11-28T16:00:02.000Z",
-   "summary": "Norse Atlantic is the latest name to file bankruptcy as higher costs plague the sector",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TP7YR2O32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Bloomberg This Weekend: Thanksgiving Edition (Podcast)",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/bloomberg-this-weekend-thanksgiving-edition-podcast",
-   "date": "2026-11-28T15:52:14.000Z",
-   "summary": "Source: Bloomberg, 42:06",
-   "image": ""
-  },
-  {
    "id": "urbanist:6b0888e527bd900001df6507",
    "feed": "urbanist",
    "title": "Washington Senate Consolidates Land Use Committees Under Pro-Housing Chair",
@@ -326,60 +497,6 @@
    "date": "2026-11-28T15:00:00.000Z",
    "summary": "Housing wonks around Washington state are rejoicing. In preparation for the 2027 legislative session, Senate Democrats have rolled out committee assignments that consolidate two existing committees tasked with dealing with land use issues. The new Housing & Local Government Committee will be chaired by Senator…",
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/11/Screenshot-2026-11-26-11.29.17-AM-1.png"
-  },
-  {
-   "id": "bloomberg-business:TP7T87WWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Storm-Delayed Thanksgiving Parade Begins, Power Outages, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/storm-delayed-thanksgiving-parade-begins-power-outages-more",
-   "date": "2026-11-28T13:52:55.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "planetizen:138950 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "Data centers need power – lower income, rural residents pay the price",
-   "link": "https://www.planetizen.com/news/2026/11/138950-data-centers-need-power-lower-income-rural-residents-pay-price",
-   "date": "2026-11-28T13:00:00.000Z",
-   "summary": "This story was originally published by the Cornell Chronicle . As the engines of artificial intelligence , large data centers can consume as much power as medium-sized cities, straining grids and prompting expensive upgrades to U.S. energy infrastructure. New research finds that residents, and especially lower-income…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2774669719.jpg.webp?itok=INrHwnus"
-  },
-  {
-   "id": "bloomberg-business:TP7PTEWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Postponed Macy's Parade Kicks Off Today, East Coast Outages",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/postponed-macy-s-parade-kicks-off-today-east-coast-outages",
-   "date": "2026-11-28T12:39:14.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004099291",
-   "feed": "wsj-business",
-   "title": "Americans Have More Riding on the Stock Market Than Ever",
-   "link": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=pls_whats_news_us_business_f",
-   "date": "2026-11-28T12:02:00.000Z",
-   "summary": "Plus, a family feud as big as Texas hangs over Houston’s NFL team, and inside China’s $4 billion secondhand luxury boom.",
-   "image": "https://images.wsj.net/im-01144362"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004098625",
-   "feed": "wsj-business",
-   "title": "The Newsletter Bonanza Is Slowing Down",
-   "link": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a?mod=pls_whats_news_us_business_f",
-   "date": "2026-11-28T12:00:00.000Z",
-   "summary": "Substack is losing executives and top talent, while upstart Beehiiv missed its third-quarter revenue target.",
-   "image": "https://images.wsj.net/im-96838030"
-  },
-  {
-   "id": "bloomberg-business:TP7N47WWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Power Outages Linger on East Coast, Macy's Parade Back On, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-11-28/power-outages-linger-on-east-coast-macy-s-parade-back-on-more",
-   "date": "2026-11-28T11:40:55.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
   },
   {
    "id": "morning-brew:https://www.morningbrew.com/stories/us-roads-have-a-big-problem",
@@ -661,15 +778,6 @@
    "image": "https://img.semafor.com/f31d1372c15f84d524ed792a820712a51953a848-1267x847.jpg"
   },
   {
-   "id": "planetizen:138952 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "MBTA Green Line project moved to next phrase of CIG program",
-   "link": "https://www.planetizen.com/news/2026/11/138952-mbta-green-line-project-moved-next-phrase-cig-program",
-   "date": "2026-11-27T14:00:00.000Z",
-   "summary": "As part of the project, the MBTA will purchase 56 light-rail vehicles, modify 27 stations and upgrade power and legacy signal systems. The Federal Transit Authority has approved the Massachusetts Bay Transportation Authority’s Green Line extension to move forward into the engineering phase of the Capital Investment…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_1544572859.jpg.webp?itok=-nDLMfED"
-  },
-  {
    "id": "urbanist:6b0733b024dbb40001eef899",
    "feed": "urbanist",
    "title": "Manion Task Force Calls for Changes to Involuntary Treatment",
@@ -731,15 +839,6 @@
    "date": "2026-11-27T13:09:43.000Z",
    "summary": "Proposed new US tariffs triggered a backlash among allies and rivals alike, threatening renewed trade tensions with superpower rival China ahead of another leaders’ summit in two weeks. Many US trading partners are already frustrated over alleged Chinese overcapacity, which they say is driving surging exports that…",
    "image": "https://img.semafor.com/e561abf78aac70c0806014835bdfe8dd8b668cc2-5504x3664.jpg"
-  },
-  {
-   "id": "planetizen:138951 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "22-mile pedestrian and bike path to encircle Atlanta by 2030",
-   "link": "https://www.planetizen.com/news/2026/11/138951-22-mile-pedestrian-and-bike-path-encircle-atlanta-2030",
-   "date": "2026-11-27T13:00:00.000Z",
-   "summary": "The Atlanta Beltline secured the final section of land rights last month. The Atlanta Beltline, a 22-mile pedestrian and bicycle path encircling the city, will be complete by 2030, its president and CEO, Clyde Higgs, told Smart Cities Dive. The project secured the final section of land rights last month. When…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/eastside-trail-2021_1280x960.webp?itok=JCUnAy_W"
   },
   {
    "id": "cascadepbs:6aff7f31f4524500019fcc9c",
@@ -976,15 +1075,6 @@
    "image": "https://img.semafor.com/d705af62a715ae328701b61617d6119aa839b373-5320x3992.png"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
-   "feed": "nytimes-business",
-   "title": "Flights at Miami Airport Are Disrupted After FedEx Jet Overshoots Runway",
-   "link": "https://www.nytimes.com/2026/11/26/us/fedex-plane-miami-airport.html",
-   "date": "2026-11-26T15:20:30.000Z",
-   "summary": "The plane overran a runway after landing at Miami International Airport on Wednesday, and stopped near a fence. FedEx said there were no injuries.",
-   "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26xp-fedex-jpfq/26xp-fedex-jpfq-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/11/26/business/holiday-shopping-ai-agents.html",
    "feed": "nytimes-business",
    "title": "Who Picked This Gift? My A.I. Holiday Shopper.",
@@ -1019,15 +1109,6 @@
    "date": "2026-11-26T14:50:28.000Z",
    "summary": "Many Democratic plans are unlikely to become law under President Trump. But the party is still grappling with the difficult budget math of its agenda.",
    "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27dc-dem-agenda--01-wzbj/27dc-dem-agenda--01-wzbj-mediumSquareAt3X-v2.jpg"
-  },
-  {
-   "id": "planetizen:138953 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "Army detonates nearly 5 tons of lead in Iowa",
-   "link": "https://www.planetizen.com/news/2026/11/138953-army-detonates-nearly-5-tons-lead-iowa",
-   "date": "2026-11-26T14:00:00.000Z",
-   "summary": "Smoke wafts up from the detonation site. After days of delays and public outcry, the U.S. Army has detonated almost 5 tons of lead azide in Iowa, CNN reports. The Federal Emergency Management Agency asked people within 20 miles of the detonation who had not evacuated to shelter in place until further notice.…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/Screenshot%202026-11-25%20at%2012.44.22%E2%80%AFPM.png.webp?itok=u5iQU5Jy"
   },
   {
    "id": "semafor:https://www.semafor.com/article/11/26/2026/what-to-watch-for-as-volatility-in-markets-spikes",
@@ -1075,15 +1156,6 @@
    "image": "https://img.semafor.com/da4206af1b9cedf56353f3f4ab098ba3cb50ebb8-5500x3445.jpg"
   },
   {
-   "id": "planetizen:138943 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "Golden Girls bills could bring together older and younger roommates",
-   "link": "https://www.planetizen.com/news/2026/11/138943-golden-girls-bills-could-bring-together-older-and-younger-roommates",
-   "date": "2026-11-26T13:00:00.000Z",
-   "summary": "Twenty-five-year-old Regnar Madarang rents and lives with Eileen and Gary Ruppel, who are in their 70s, in Palo Alto, California, through a homesharing agreement. | Photo courtesy of Regnar Madarang This story was originally published in Stateline , which reports on the big challenges that cross state borders.…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/image0-1-2048x1536.jpeg.webp?itok=lD3M7D5Q"
-  },
-  {
    "id": "stb:https://seattletransitblog.com/?p=151088",
    "feed": "stb",
    "title": "Elevated line to Ballard",
@@ -1118,15 +1190,6 @@
    "date": "2026-11-26T10:02:12.000Z",
    "summary": "The Topolino is so small it’s street-legal only on roads with low speed limits. The electric motor is tiny, and the range is limited. But there’s still lots to like.",
    "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26Biz-Wheels-Fiat-01-kfjv/26Biz-Wheels-Fiat-01-kfjv-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/11/26/business/huawei-trump-china-ai.html",
-   "feed": "nytimes-business",
-   "title": "Trump Tried to Cripple Huawei. Now It Is Central to China’s A.I. Push.",
-   "link": "https://www.nytimes.com/2026/11/26/business/huawei-trump-china-ai.html",
-   "date": "2026-11-26T10:01:56.000Z",
-   "summary": "As China’s access to Nvidia’s advanced chips shrinks, Huawei is becoming increasingly indispensable to Beijing despite a wide technological gap with its American rival.",
-   "image": "https://static01.nyt.com/images/2026/11/25/multimedia/Biz-China-Huawei-03-wcft/Biz-China-Huawei-03-wcft-mediumSquareAt3X.jpg"
   },
   {
    "id": "wsj-business:WP-WSJ-0004096810",
@@ -1181,15 +1244,6 @@
    "date": "2026-11-25T18:41:00.000Z",
    "summary": "The sale was initially sparked after the Trump administration slapped sanctions on Lukoil assets to pressure Moscow in negotiations over the war in Ukraine.",
    "image": "https://images.wsj.net/im-31563309"
-  },
-  {
-   "id": "planetizen:138948 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "Mamdani to replace Rikers Island with four borough-based jails",
-   "link": "https://www.planetizen.com/news/2026/11/138948-mamdani-replace-rikers-island-four-borough-based-jails",
-   "date": "2026-11-25T17:00:00.000Z",
-   "summary": "Rikers Island has long been infamous for violence and abuse. New York City Mayor Zohran Mamdani plans to shut down NYC’s Rikers Island jail in 2032, and replace it with “borough-based” jails in Manhattan, Brooklyn, Queens, and the Bronx, Connor Greene writes for Time Magazine. Rikers Island has long been infamous for…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2489871101.jpg.webp?itok=F2pxtwDB"
   },
   {
    "id": "smartcities:https://www.smartcitiesdive.com/news/atlanta-beltline-affordable-housing-land-rights/875715/",
@@ -1345,15 +1399,6 @@
    "image": "https://images.wsj.net/im-73100472"
   },
   {
-   "id": "wsj-business:WP-WSJ-0004090926",
-   "feed": "wsj-business",
-   "title": "When Do China’s Look-Alike SUVs Become Illegal Copycats?",
-   "link": "https://www.wsj.com/business/autos/when-do-chinas-look-alike-suvs-become-illegal-copycats-65498462?mod=pls_whats_news_us_business_f",
-   "date": "2026-11-25T02:00:00.000Z",
-   "summary": "Jaguar Land Rover is testing whether European carmakers can use intellectual-property laws to protect their home turf from Chinese rivals.",
-   "image": "https://images.wsj.net/im-35561079"
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004092847",
    "feed": "wsj-business",
    "title": "This Century-Old NYC Grocery Store Is Closing. Even Its Famous Customers Couldn’t Save It.",
@@ -1370,15 +1415,6 @@
    "date": "2026-11-24T22:14:00.000Z",
    "summary": "The apparel retailer said quarterly retail segment same-store sales rose 4.4%, compared with 8% growth a year earlier.",
    "image": "https://images.wsj.net/im-68925063"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004092269",
-   "feed": "wsj-business",
-   "title": "HP Offers ‘Prudent’ Guidance Amid Rising Memory Costs",
-   "link": "https://www.wsj.com/business/earnings/hp-offers-prudent-guidance-amid-rising-memory-costs-37c67b9d?mod=pls_whats_news_us_business_f",
-   "date": "2026-11-24T21:23:00.000Z",
-   "summary": "The company posted a profit of $769 million in the fiscal fourth quarter and said it is taking a conservative approach to guidance amid high memory and storage costs.",
-   "image": "https://images.wsj.net/im-131128"
   },
   {
    "id": "urbanist:6b04e758b06e0a00012c06b9",
@@ -1775,15 +1811,6 @@
    "date": "2026-11-16T00:00:00.000Z",
    "summary": "Four ways states can stop subsidizing fragility and give cities room to build wealth and capacity.",
    "image": "https://cdn.prod.website-files.com/6800fb077920f4ca34c37030/6af77d0bf07ea04f6f1f915c_cover%20photo%20(1)%20(2).avif"
-  },
-  {
-   "id": "stb:https://seattletransitblog.com/?p=150861",
-   "feed": "stb",
-   "title": "Sunday Movie: Subway Timelines",
-   "link": "https://seattletransitblog.com/2026/11/15/sunday-movie-subway-timelines/",
-   "date": "2026-11-15T11:00:00.000Z",
-   "summary": "The Metro Liner YouTube channel has timeline animations of various cities’ subway network expansions. Today we’ll feature the Paris Metro and RER: Other cities include the New York City Subway, Vancouver Skytrain, Chicago L, Los Angeles Metro, DC Metro, Toronto Subway, London Underground and friends, London future,…",
-   "image": ""
   },
   {
    "id": "strongtowns:https://www.strongtowns.org/journal/2026-11-13-what-do-we-mean-when-we-say-housing-has-value",
