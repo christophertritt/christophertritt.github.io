@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:52:59.697Z",
+ "updated": "2026-12-13T14:14:08.378Z",
  "feeds": [
   {
    "id": "planetizen",
@@ -98,7 +98,7 @@
    "color": "#1f1f1f",
    "topic": "Business & finance",
    "ok": true,
-   "count": 19
+   "count": 15
   },
   {
    "id": "morning-brew",
@@ -120,6 +120,96 @@
   }
  ],
  "items": [
+  {
+   "id": "bloomberg-business:TPZIT1UT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Leaders Head to Miami for G20 Summit, Trump-Xi Meeting, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-13/leaders-head-to-miami-for-g20-summit-trump-xi-meeting-more",
+   "date": "2026-12-13T13:00:37.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TPVL73N3N0A400",
+   "feed": "bloomberg-business",
+   "title": "Emerging-Market Bonds Can Return at Least 10% in 2027, Banks Say",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-13/emerging-market-bonds-can-return-at-least-10-in-2027-banks-say",
+   "date": "2026-12-13T13:00:00.000Z",
+   "summary": "Emerging-market bonds are on track to outperform their developed-market peers for a sixth straight year, and some of Wall Street’s biggest banks expect double-digit returns on local-currency debt in 2027.",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TPZENYWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Trump to Welcome Leaders for G20 Summit, Israeli Protests, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-13/trump-to-welcome-leaders-for-g20-summit-israeli-protests-more",
+   "date": "2026-12-13T11:31:10.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004115579",
+   "feed": "wsj-business",
+   "title": "One Company Has Cracked the Code to Selling Luxury Online",
+   "link": "https://www.wsj.com/business/retail/one-company-has-cracked-the-code-to-selling-luxury-online-4d69fc84?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-13T10:30:00.000Z",
+   "summary": "Online bargains for luxury goods are getting harder to find while this retailer is keeping things high-end.",
+   "image": "https://images.wsj.net/im-21843779"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004131691",
+   "feed": "wsj-business",
+   "title": "‘Dunesday’ Is Coming and Movie Theaters Are Preparing for an Invasion",
+   "link": "https://www.wsj.com/business/dunesday-is-coming-and-movie-theaters-are-preparing-for-an-invasion-2ad52356?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-13T10:30:00.000Z",
+   "summary": "Cinemas are hiring extra staff, testing equipment and ordering “massive quantities” of popcorn. “Sometimes I cry in the shower when I think about it.”",
+   "image": "https://images.wsj.net/im-42406219"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html",
+   "feed": "nytimes-business",
+   "title": "Teens’ Retort to All Things Untrue or Uncool: ‘That’s A.I.’",
+   "link": "https://www.nytimes.com/2026/12/13/business/thats-ai-teens.html",
+   "date": "2026-12-13T10:00:39.000Z",
+   "summary": "Facing the disruptions of artificial intelligence, young people are turning the technology into a punchline.",
+   "image": "https://static01.nyt.com/images/2026/12/13/business/13shoptalk-thatsAI-illo/13shoptalk-thatsAI-illo-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html",
+   "feed": "nytimes-business",
+   "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too",
+   "link": "https://www.nytimes.com/2026/12/13/business/magnum-ice-cream-unilever-ben-and-jerrys.html",
+   "date": "2026-12-13T10:00:34.000Z",
+   "summary": "Peter ter Kulve, the chief executive of the Magnum Ice Cream Company, the world’s largest ice cream company, on keeping frozen treats in demand despite rising GLP-1 use and what he really thinks about the fight with Ben & Jerry’s.",
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13biz-corneroffice-magnum-01-wkzb/13biz-corneroffice-magnum-01-wkzb-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
+   "feed": "nytimes-business",
+   "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
+   "link": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
+   "date": "2026-12-13T10:00:29.000Z",
+   "summary": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use artificial intelligence tools to supercharge their tactics.",
+   "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13biz-holiday-fraud-cgtk/13biz-holiday-fraud-cgtk-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "stb:https://seattletransitblog.com/?p=151506",
+   "feed": "stb",
+   "title": "Sunday Movie: Good Things in Denver",
+   "link": "https://seattletransitblog.com/2026/12/13/sunday-movie-good-things-in-denver/",
+   "date": "2026-12-13T08:46:36.000Z",
+   "summary": "Exploring Denver transit. (Transit Tangents) Denver has 15-minute commuter rail, light rail, BRT with center lanes, a huge local-bus station colocated with the multimodal train station, a 5-minute free bus route along a walkable transit mall, pedestrianized blocks that look like Barcelona superblocks, several TOD…",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+   "feed": "nytimes-business",
+   "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+   "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+   "date": "2026-12-13T08:20:03.000Z",
+   "summary": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
+   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/11biz-ireland-econ-01-hlfc/11biz-ireland-econ-01-hlfc-mediumSquareAt3X.jpg"
+  },
   {
    "id": "morning-brew:https://www.morningbrew.com/stories/the-best-gift-is-experience",
    "feed": "morning-brew",
@@ -319,15 +409,6 @@
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/olympia-capitol-dome-by-doug-trumm-20241129-1-.jpg"
   },
   {
-   "id": "bloomberg-business:TPXRCKUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Senate Prevents Shutdown, Ukraine Skeptical of Ceasefire, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-12/senate-prevents-shutdown-ukraine-skeptical-of-ceasefire-more",
-   "date": "2026-12-12T14:09:57.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
    "id": "planetizen:139046 at https://www.planetizen.com",
    "feed": "planetizen",
    "title": "How much power do WA data centers use? How much water? The state doesn’t know, report finds",
@@ -343,15 +424,6 @@
    "link": "https://www.bloomberg.com/news/articles/2026-12-12/luigi-mangione-deserves-life-term-for-ceo-assassination-us-says",
    "date": "2026-12-12T13:56:11.000Z",
    "summary": "Luigi Mangione should spend the rest of his life in prison for assassinating UnitedHealth Group Inc. executive Brian Thompson to make an ideological point in a killing that was akin to terrorism, federal prosecutors said.",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TPXOU8O32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Govt Shutdown Averted, Putin, Zelenskyy Back 'Holiday Ceasefire'",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-12/govt-shutdown-averted-putin-zelenskyy-back-holiday-ceasefire",
-   "date": "2026-12-12T13:15:44.000Z",
-   "summary": "Source: Bloomberg, 0:00",
    "image": ""
   },
   {
@@ -380,33 +452,6 @@
    "date": "2026-12-12T12:30:02.000Z",
    "summary": "The software that runs modern civilization is showing its age. AI is about to put it to the ultimate test. Recent cyberattacks have disrupted and compromised dozens of services and companies around the world, grounding airlines, taking bank accounts offline, and unnerving US government agencies including the NSA.…",
    "image": "https://img.semafor.com/3f6618c310018c7608681ba1b318f25046c358de-1920x1080.jpg"
-  },
-  {
-   "id": "bloomberg-business:TPXKJLWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Senate Averts Shutdown, Putin to Loom Over Trump’s G20, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-12/senate-averts-shutdown-putin-to-loom-over-trump-s-g20-more",
-   "date": "2026-12-12T11:42:57.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TPWFWPT9NJLV00",
-   "feed": "bloomberg-business",
-   "title": "State of Distressed: Kirkland’s Sussberg on Debtor Aims, Tactics",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-12/state-of-distressed-kirkland-s-sussberg-on-debtor-aims-tactics",
-   "date": "2026-12-12T11:00:00.000Z",
-   "summary": "“It’s a complete judgment call as far as litigating with somebody that you know is completely wrong [versus] trying to settle for an amount that makes sense under the circumstances and... that’s lower than your out-of-pocket costs to go litigate,” observes Josh Sussberg, partner in Kirkland & Ellis’s restructuring…",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TPXH1CKIJH8G00",
-   "feed": "bloomberg-business",
-   "title": "China Warns US Automakers Including GM Over Proposed Car Ban",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/china-warns-us-automakers-including-gm-over-proposed-car-ban",
-   "date": "2026-12-12T10:58:44.000Z",
-   "summary": "China‘s Commerce Ministry said it recently called in General Motors Co. and other US automakers over proposed legislation restricting Chinese vehicles, warning them against actions that could harm bilateral trade relations.",
-   "image": ""
   },
   {
    "id": "wsj-business:WP-WSJ-0004135171",
@@ -463,15 +508,6 @@
    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-passports-tgwk/11xp-passports-tgwk-mediumSquareAt3X.jpg"
   },
   {
-   "id": "bloomberg-business:TPVPX0T9NJLT00",
-   "feed": "bloomberg-business",
-   "title": "Spain’s Next Government Set to Hold Up the UK-EU Gibraltar Deal",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/spain-s-next-government-set-to-hold-up-the-uk-eu-gibraltar-deal",
-   "date": "2026-12-12T08:30:00.000Z",
-   "summary": "Spain’s incoming government plans to reassess agreements between the European Union and the UK over Gibraltar, potentially complicating the ratification of a treaty to nail down the territory’s post-Brexit status.",
-   "image": ""
-  },
-  {
    "id": "morning-brew:https://www.morningbrew.com/stories/nyc-amazons-delivery-network-of-subcontractors",
    "feed": "morning-brew",
    "title": "NYC set to overhaul Amazon’s delivery network of subcontractors",
@@ -488,15 +524,6 @@
    "date": "2026-12-12T05:03:00.000Z",
    "summary": "Morning Brew Inc. The beautiful game is headed to the same place where strangers fall in love sight unseen. Netflix reportedly won the US rights to stream the 2030 and 2034 men’s FIFA World Cups for ~$4 billion, snatching the tournament away from Fox and securing its status as a major player in live sports. Netflix…",
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-11/image-9d523b80ff77558a798fa343390f70a8d160fefe-1500x1000-jpg/MBD-NetflixWorldCup-1226.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004136704",
-   "feed": "wsj-business",
-   "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-   "link": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-12T04:39:00.000Z",
-   "summary": "Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank’s Masayoshi Son.",
-   "image": "https://images.wsj.net/im-99603823"
   },
   {
    "id": "cascadepbs:6b1cb8bcf452450001aafa93",
@@ -679,15 +706,6 @@
    "image": "https://www.cascadepbs.org/content/images/2026/12/northwest-explorer-s01e13.jpg"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-   "feed": "nytimes-business",
-   "title": "What to Know About the U.S. Blockade of Cuba",
-   "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-   "date": "2026-12-11T21:37:04.000Z",
-   "summary": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
-   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-Cuba-WTK-bptw/11int-Cuba-WTK-bptw-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
    "feed": "nytimes-business",
    "title": "Oil Prices Drop to Lowest Level in Months",
@@ -776,24 +794,6 @@
    "date": "2026-12-11T18:14:15.000Z",
    "summary": "The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.",
    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cook-lvfb/11dc-cook-lvfb-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
-   "feed": "nytimes-business",
-   "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
-   "link": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
-   "date": "2026-12-11T17:56:09.000Z",
-   "summary": "A proposed change to the chip maker’s business is meant to address national security concerns. But its effect on data center buyers of its process is unclear.",
-   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11db-huang-bftk/11db-huang-bftk-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "bloomberg-business:TPW2JBT9NJLS00",
-   "feed": "bloomberg-business",
-   "title": "German Finance Minister to Give Up SPD Party Leadership",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-11/german-finance-minister-to-give-up-spd-party-leadership",
-   "date": "2026-12-11T17:34:05.000Z",
-   "summary": "German Finance Minister Lars Klingbeil said he won’t run for reelection as head of the co-governing Social Democrats, increasing the risk of instability in Chancellor Friedrich Merz’s coalition government.",
-   "image": ""
   },
   {
    "id": "wsj-business:WP-WSJ-0004134216",
@@ -886,15 +886,6 @@
    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11Trav-Carnival-Pollution-wkgz/11Trav-Carnival-Pollution-wkgz-mediumSquareAt3X.jpg"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
-   "feed": "nytimes-business",
-   "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
-   "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
-   "date": "2026-12-11T15:53:44.000Z",
-   "summary": "U.S. companies have helped fire up an economic and immigration boom, leaving Ireland’s leaders racing to fill gaps in housing, roads and other infrastructure.",
-   "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-ireland-econ-01-hlfc/11biz-ireland-econ-01-hlfc-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "smartcities:https://www.smartcitiesdive.com/news/security-concerns-limit-official-ai-use-by-arkansas-local-governments-but/877085/",
    "feed": "smartcities",
    "title": "Security concerns limit official AI use by Arkansas local governments, but informal use is common: survey",
@@ -974,15 +965,6 @@
    "date": "2026-12-11T14:03:00.000Z",
    "summary": "Volkswagen’s supervisory board will decide whether to back the construction of a new U.S. factory for its Audi brand before Christmas, according to spokesperson for the German auto group.",
    "image": "https://images.wsj.net/im-94573080"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
-   "feed": "nytimes-business",
-   "title": "Donating to Charity Has an Added Bonus This Year: A Tax Deduction",
-   "link": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
-   "date": "2026-12-11T14:00:05.000Z",
-   "summary": "People who don’t itemize have been unable in recent years to claim a deduction for contributions. But the 2025 tax law changed that. Itemizers also face new rules.",
-   "image": "https://static01.nyt.com/images/2026/12/11/business/11biz-adviser/11biz-adviser-mediumSquareAt3X.png"
   },
   {
    "id": "urbanist:6b18cd34d4825c0001198f29",
@@ -1334,15 +1316,6 @@
    "date": "2026-12-10T09:48:00.000Z",
    "summary": "The broadcasters set out a plan to join forces in a deal that would value M6 at $2.1 billion, years after a prior tie-up attempt fell through.",
    "image": "https://images.wsj.net/im-75114129"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004129881",
-   "feed": "wsj-business",
-   "title": "Munich Re Expects Net Profit to Fall Next Year",
-   "link": "https://www.wsj.com/business/earnings/munich-re-expects-net-profit-to-fall-next-year-c1843e42?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-10T07:01:00.000Z",
-   "summary": "The expected fall comes as the German reinsurance group focuses on defending profitability from earnings pressure in its key property-and-casualty reinsurance segment.",
-   "image": "https://images.wsj.net/im-418611"
   },
   {
    "id": "morning-brew:https://www.morningbrew.com/stories/fed-raises-interest-rates",
@@ -1838,15 +1811,6 @@
    "date": "2026-11-29T11:00:00.000Z",
    "summary": "Vancouver built the perfect metro — why won’t anybody else? (Classy Whale) Running up to every 2 minutes, mostly elevated, automated. The first half describes the Expo Line and even shorter trains for the Canada Line. The second half explores the question. A movie about ALWEG, the manufacturer of the Seattle…",
    "image": ""
-  },
-  {
-   "id": "stb:https://seattletransitblog.com/?p=151168",
-   "feed": "stb",
-   "title": "Friday Roundtable: Holiday Buses and Trains",
-   "link": "https://seattletransitblog.com/2026/11/27/friday-roundtable-holiday-buses-and-trains/",
-   "date": "2026-11-27T13:45:00.000Z",
-   "summary": "MEHVA and the Mt. Rainier Scenic Railroad have seasonal trips to celebrate the holidays on historic transit vehicles. (MEHVA and Mt. Rainier Scenic Railroad) The holiday season is upon us and there are few better ways to celebrate than on board a historic transit vehicle. This year, the Metro Employees Historic…",
-   "image": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/11/image-14.png?resize=525%2C381&#038;ssl=1"
   },
   {
    "id": "strongtowns:https://www.strongtowns.org/journal/2026-11-23-the-grind",
