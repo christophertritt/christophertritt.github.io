@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:57:06.376Z",
+ "updated": "2026-12-20T19:10:09.748Z",
  "feeds": [
   {
    "id": "planetizen",
@@ -98,7 +98,7 @@
    "color": "#1f1f1f",
    "topic": "Business & finance",
    "ok": true,
-   "count": 18
+   "count": 15
   },
   {
    "id": "morning-brew",
@@ -121,6 +121,240 @@
  ],
  "items": [
   {
+   "id": "urbanist:6b26ccc33ba4a10001240aa5",
+   "feed": "urbanist",
+   "title": "Op-Ed: It’s Time to Dramatically Increase the Parking Lot Tax",
+   "link": "https://www.theurbanist.org/op-ed-its-time-to-dramatically-increase-the-parking-lot-tax/",
+   "date": "2026-12-20T18:41:30.000Z",
+   "summary": "The City of Seattle is raising its parking tax rate from 14.5% to 17%, after Mayor Katie Wilson’s budget proposal included the hike to help close a large budget gap. Let’s go much further and raise it to 35%. This will raise badly needed funds for implementing a progressive policy agenda, while disincentivizing the…",
+   "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/data-src-image-4e9f477a-d2d3-4829-a26c-91456b846853-1-.jpeg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "feed": "nytimes-business",
+   "title": "Cancer Research Has Been Disrupted Under Trump",
+   "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "date": "2026-12-20T18:38:26.000Z",
+   "summary": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+   "image": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQCVF9O2LL3500",
+   "feed": "bloomberg-business",
+   "title": "Senate Passes Chip Export Controls, Trump to Host New Israeli PM",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-20/senate-passes-chip-export-controls-trump-to-host-new-israeli-pm",
+   "date": "2026-12-20T18:01:57.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+   "feed": "nytimes-business",
+   "title": "‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews",
+   "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+   "date": "2026-12-20T17:48:15.000Z",
+   "summary": "The Marvel movie collected $365 million in North America, probably cannibalizing ticket sales for “Dune: Part Three,” which nonetheless had a sizable $78 million debut.",
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004149995",
+   "feed": "wsj-business",
+   "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
+   "link": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-20T17:35:00.000Z",
+   "summary": "The most commercially successful producer in modern Hollywood history wants to revamp the Marvel Cinematic Universe.",
+   "image": "https://images.wsj.net/im-35124657"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004139409",
+   "feed": "wsj-business",
+   "title": "First, Don’t Bury Anyone Alive—U.S. Firm Comes to Grips With Its New Congo Mine",
+   "link": "https://www.wsj.com/business/first-dont-bury-anyone-aliveu-s-firm-gets-to-grips-with-its-new-congo-mine-33fcecac?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-20T17:00:00.000Z",
+   "summary": "To get its new copper-and-cobalt mine running safely, Virtus Minerals wants to relocate unauthorized workers, using a new approach: talking.",
+   "image": "https://images.wsj.net/im-33317277"
+  },
+  {
+   "id": "bloomberg-business:TQCOJGO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Chip Export Controls Pass Senate, Vance Booed During Speech",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-20/chip-export-controls-pass-senate-vance-booed-during-speech",
+   "date": "2026-12-20T15:33:16.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQCO9DWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Bloomberg This Weekend: Trump's Lame Duck 2027 (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-20/bloomberg-this-weekend-trump-s-lame-duck-2027-podcast",
+   "date": "2026-12-20T15:27:13.000Z",
+   "summary": "Source: Bloomberg, 29:11",
+   "image": ""
+  },
+  {
+   "id": "planetizen:139090 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "Gas-powered US data centers to create more annual pollution than all of Germany",
+   "link": "https://www.planetizen.com/news/2026/12/139090-gas-powered-us-data-centers-create-more-annual-pollution-all-germany",
+   "date": "2026-12-20T15:00:00.000Z",
+   "summary": "A gas-fired power plant in England. Data center developers across the United States are planning to build at least 130 gas-fired power plants to fuel their infrastructure: a new analysis has found the plants will emit as much plant-heating pollution as the entirety of Canada or Germany, Oliver Milman writes for the…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2834838223.jpg.webp?itok=8RKnse9X"
+  },
+  {
+   "id": "planetizen:139088 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "Mamdani's funding for parks falls short of campaign promise",
+   "link": "https://www.planetizen.com/news/2026/12/139088-mamdanis-funding-parks-falls-short-campaign-promise",
+   "date": "2026-12-20T14:20:00.000Z",
+   "summary": "Adam Ganser, the director of New Yorkers For Parks, said parks in more affluent neighborhoods with conservancies end up in much better shape than the parks solely reliant on city funding. New Yorkers For Parks sent a letter to New York City Mayor Zohrnan Mamdani on Wednesday, calling for the mayor to fulfil his…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2686506807.jpg.webp?itok=_UCpp6tG"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+   "feed": "nytimes-business",
+   "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+   "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+   "date": "2026-12-20T14:15:01.000Z",
+   "summary": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "planetizen:139087 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "NYC looks to fill 'The Hole'",
+   "link": "https://www.planetizen.com/news/2026/12/139087-nyc-looks-fill-hole",
+   "date": "2026-12-20T14:00:00.000Z",
+   "summary": "A flooded area on one of New York City's Jewel Streets. Living on one of New York City's Jewel Streets may sound idyllic — until it starts to rain. The tiny enclave those streets rest on was built on meadowland and marsh, and much of it remains up to 10 feet below grade and lacks comprehensive sewer and storm…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/jewel-streets-flooding-conditions.jpg.webp?itok=DNmR6QjQ"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004150563",
+   "feed": "wsj-business",
+   "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+   "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-20T14:00:00.000Z",
+   "summary": "The fight over the estate of Ondo Finance founder Nate Allman has pitted his family, former colleagues and friends against one another.",
+   "image": "https://images.wsj.net/im-36609654"
+  },
+  {
+   "id": "bloomberg-business:TQCK3LO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Senate Passes Chip Export Controls, Sports Bill, Vance Heckled",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-20/senate-passes-chip-export-controls-sports-bill-vance-heckled",
+   "date": "2026-12-20T13:57:21.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQ92T4KK3NY800",
+   "feed": "bloomberg-business",
+   "title": "What’s Happening in EM: 2027 Bond Outlook (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-20/what-s-happening-in-em-2027-bond-outlook-podcast",
+   "date": "2026-12-20T13:30:00.000Z",
+   "summary": "This week, GMO’s head of emerging-market debt Tina Vandersteel joins Vinicius Andrade to discuss why she expects a rebound in local-currency debt in 2027 and her highest-conviction trades for the year ahead.",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQCGWHUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Senate Passes Slew of Late-Night Legislation, Vance Speech Booed",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-20/senate-passes-slew-of-late-night-legislation-vance-speech-booed",
+   "date": "2026-12-20T12:48:17.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+   "feed": "nytimes-business",
+   "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+   "link": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+   "date": "2026-12-20T12:13:04.000Z",
+   "summary": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20bizsun-retiring-forced-out-01-mvtc/20bizsun-retiring-forced-out-01-mvtc-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQCDBAO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Senate Passes College Sports Bill, Vance Battles Hecklers, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-20/senate-passes-college-sports-bill-vance-battles-hecklers-more",
+   "date": "2026-12-20T11:30:46.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "stb:https://seattletransitblog.com/?p=151921",
+   "feed": "stb",
+   "title": "Sunday Movie: Chicago Transit Reform",
+   "link": "https://seattletransitblog.com/2026/12/20/sunday-movie-chicago-transit-reform/",
+   "date": "2026-12-20T11:00:00.000Z",
+   "summary": "Chicago looks to Munich and Berlin to design an integrated regional transit authority like a German Verkehrsverbund. (Car Free Keith) It will oversee CTA, Metra, and Pace service planning and budgets; fix bad transfers; rationalize services that compete with each other; develop land around stations to defray transit…",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004154111",
+   "feed": "wsj-business",
+   "title": "America Is Obsessed With Protein. These Charts Show Meatpackers Are Missing Out.",
+   "link": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-20T10:30:00.000Z",
+   "summary": "Consumption of key meats is rising, even as prices swell. Yet the companies that slaughter and process hogs, cattle and chickens are barely scraping by.",
+   "image": "https://images.wsj.net/im-55542489"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004155161",
+   "feed": "wsj-business",
+   "title": "Nike’s Comeback Remains a Shot in the Dark",
+   "link": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-20T10:30:00.000Z",
+   "summary": "The sportswear company has its sights set on an eventual turnaround, but its plans are light on details.",
+   "image": "https://images.wsj.net/im-96259087"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
+   "feed": "nytimes-business",
+   "title": "Do My Colleagues Want to Ruin My Health?",
+   "link": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
+   "date": "2026-12-20T10:01:44.000Z",
+   "summary": "Plus: Surprise days off and a co-worker who throws herself a party.",
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20bizsun-workfriend-kcvl/20bizsun-workfriend-kcvl-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "feed": "nytimes-business",
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "date": "2026-12-20T10:00:39.000Z",
+   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "morning-brew:https://www.morningbrew.com/stories/ai-toys-face-bans-for-telling-chilling-tales",
+   "feed": "morning-brew",
+   "title": "AI toys face bans for telling chilling tales",
+   "link": "https://www.morningbrew.com/stories/ai-toys-face-bans-for-telling-chilling-tales?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-12-20T06:01:00.000Z",
+   "summary": "Contixo It’s not ideal to discover that the adorable stuffed animal your five-year-old snuggles with for most of the day is secretly teaching them about vaping, sexual assault, and firing squads. But many widely available AI-powered plushies are guilty of just that. Testing by NBC News and several nonprofits revealed…",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=156;0;156;0/https://storage.morningbrew.com/image/2026-12-18/image-c4d974579fe90a0098b10d2f5561d65273ece174-3000x2000-jpg/MBD-SundaySpecial-ToyBrew-AIToys-1226.jpg"
+  },
+  {
+   "id": "morning-brew:https://www.morningbrew.com/stories/adults-eclipse-children-as-primary-toy-recipients",
+   "feed": "morning-brew",
+   "title": "Adults eclipse children as primary toy recipients",
+   "link": "https://www.morningbrew.com/stories/adults-eclipse-children-as-primary-toy-recipients?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-12-20T06:01:00.000Z",
+   "summary": "Chelsea Guglielmino/Getty Images The characters in the next Toy Story sequel might be competing to impress a 33-year-old Andy. Spurred by nostalgia, social media, and collector hobbyism, grown-ups are increasingly lining their shelves with Pokémon cards, Lego sets, Funko’s Pop! figurines, Monchhichis, and…",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=311;0;311;0/https://storage.morningbrew.com/image/2026-12-18/image-b0d2392bb0d52531247c3ce2de18550bb526af66-5835x3904-jpg/GettyImages-2177194681.jpg"
+  },
+  {
+   "id": "morning-brew:https://www.morningbrew.com/stories/some-of-the-biggest-toy-stores-are-betting-on-irl-shopping",
+   "feed": "morning-brew",
+   "title": "Some of the biggest toy stores are betting on IRL shopping",
+   "link": "https://www.morningbrew.com/stories/some-of-the-biggest-toy-stores-are-betting-on-irl-shopping?utm_source=&utm_medium=syndication&utm_campaign=feed",
+   "date": "2026-12-20T06:01:00.000Z",
+   "summary": "Michael Simon/Getty Images After an online retailer-induced slow death about a decade ago, two of the biggest IRL toy stores seem to be mounting a comeback. Toys “R” Us massively increased its footprint this year, bringing its locations to more than 160. Some of the stores have expanded beyond selling just toys, with…",
+   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=255;0;255;0/https://storage.morningbrew.com/image/2026-12-18/image-c82a7032345920c9fbbea939e0a84feb7ad6faa0-5301x3492-jpg/GettyImages-2306115481.jpg"
+  },
+  {
    "id": "bloomberg-business:TQ60BGT96OSL00",
    "feed": "bloomberg-business",
    "title": "Packages Handled by UniUni Left Languishing Ahead of Christmas",
@@ -137,15 +371,6 @@
    "date": "2026-12-20T01:36:29.000Z",
    "summary": "Source: Bloomberg, 5:08",
    "image": ""
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004149995",
-   "feed": "wsj-business",
-   "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
-   "link": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-20T01:00:00.000Z",
-   "summary": "The most commercially successful producer in modern Hollywood history wants to revamp the Marvel Cinematic Universe.",
-   "image": "https://images.wsj.net/im-35124657"
   },
   {
    "id": "bloomberg-business:TQBI5IO32FWG00",
@@ -193,15 +418,6 @@
    "image": ""
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-   "feed": "nytimes-business",
-   "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-   "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-   "date": "2026-12-19T21:38:35.000Z",
-   "summary": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
-   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "bloomberg-business:TQBAIGUT4Z5S00",
    "feed": "bloomberg-business",
    "title": "Iraq Tempts Exxon, Chevron with Oil Riches, Trump Warns S. Korea",
@@ -247,42 +463,6 @@
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/data-src-image-7b54612c-b298-474b-b92b-bcfb5dad77d5-1-.png"
   },
   {
-   "id": "bloomberg-business:TQAZY0UT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Iraq Tempts Exxon, Chevron With Oil Riches, Trump Warns S. Korea",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea",
-   "date": "2026-12-19T17:44:24.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQAX7UWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Trump Threatens Korean Troop Withdrawl, Iraq Lures Big Oil, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/trump-threatens-korean-troop-withdrawl-iraq-lures-big-oil-more",
-   "date": "2026-12-19T16:45:30.000Z",
-   "summary": "Source: Bloomberg, 6:15",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQAV42KIJH8Y00",
-   "feed": "bloomberg-business",
-   "title": "Brokers Are Selling a Chance to Collect Google’s Monopoly Money",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-19/brokers-are-selling-a-chance-to-collect-google-s-monopoly-money",
-   "date": "2026-12-19T16:00:02.000Z",
-   "summary": "Seaport Global is one firm selling claims tied to the search giant’s loss of an antitrust case",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQATBSWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Trump Refers to China as Top Chipmaker (Podcast)",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/trump-refers-to-china-as-top-chipmaker-podcast",
-   "date": "2026-12-19T15:21:28.000Z",
-   "summary": "Source: Bloomberg, 33:49",
-   "image": ""
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
    "feed": "nytimes-business",
    "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
@@ -290,15 +470,6 @@
    "date": "2026-12-19T14:45:52.000Z",
    "summary": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-mangione-uhc-wqft/18met-mangione-uhc-wqft-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "bloomberg-business:TQAR8CWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Trump Threatens S. Korea Over Trade, US Marines Heading to Cuba",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/trump-threatens-s-korea-over-trade-us-marines-heading-to-cuba",
-   "date": "2026-12-19T14:36:12.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
   },
   {
    "id": "semafor:https://www.semafor.com/article/12/18/2026/the-silver-lining-lending-playbook",
@@ -346,60 +517,6 @@
    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19DB-Weather-jzvb/19DB-Weather-jzvb-mediumSquareAt3X.jpg"
   },
   {
-   "id": "bloomberg-business:TPBLGSKGZAIU00",
-   "feed": "bloomberg-business",
-   "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/florida-s-small-businesses-are-going-bankrupt-at-a-record-pace",
-   "date": "2026-12-19T13:00:00.000Z",
-   "summary": "Florida is leading a nationwide surge in small-business bankruptcy filings, as years of rising costs, high interest rates and labor shortages take a toll on mom-and-pop businesses.",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQ96VOT96OSK00",
-   "feed": "bloomberg-business",
-   "title": "Tech Disruptors: Inside CES 2027 With CTA CEO Kinsey Fabrizio",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/tech-disruptors-inside-ces-2027-with-cta-ceo-kinsey-fabrizio",
-   "date": "2026-12-19T13:00:00.000Z",
-   "summary": "CES 2027 could mark a shift from AI hype to real-world adoption across consumer devices, digital health, robotics and mobility. Consumer Technology Association CEO Kinsey Fabrizio joins the Tech Disruptors podcast host Bloomberg Intelligence tech analyst Woo Jin Ho to preview the technologies and trends likely to…",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQALXJWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "US Sending Marines to Cuba, Trump Pushes S. Korea on Trade, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/us-sending-marines-to-cuba-trump-pushes-s-korea-on-trade-more",
-   "date": "2026-12-19T12:41:43.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004155543",
-   "feed": "wsj-business",
-   "title": "Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide",
-   "link": "https://www.wsj.com/business/corporate-america-scrambles-as-cyberattacks-disrupt-businesses-worldwide-7311e099?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-19T11:49:00.000Z",
-   "summary": "Plus, the U.S. will send Marines to Guantanamo Bay for a military exercise, and meet Tesla’s first Cybercab buyers.",
-   "image": "https://images.wsj.net/im-56996991"
-  },
-  {
-   "id": "bloomberg-business:TQAI7IO32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Trump Threatens to Pull Troops from Korea, Send Marines to Cuba",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/trump-threatens-to-pull-troops-from-korea-send-marines-to-cuba",
-   "date": "2026-12-19T11:21:18.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQAFBHKK3NY800",
-   "feed": "bloomberg-business",
-   "title": "Fire Breaks Out at Safran Site in North East France, AFP Reports",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/fire-breaks-out-at-safran-site-in-north-east-france-afp-reports",
-   "date": "2026-12-19T10:39:29.000Z",
-   "summary": "A fire broke out Saturday at a Safran SA site in Molsheim, in eastern France, classified as a high-risk site under the Seveso label, Agence France-Presse reported on Saturday, citing local authorities.",
-   "image": ""
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004155140",
    "feed": "wsj-business",
    "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
@@ -431,7 +548,7 @@
    "feed": "nytimes-business",
    "title": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
    "link": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html",
-   "date": "2026-12-19T10:00:11.000Z",
+   "date": "2026-12-19T10:00:12.000Z",
    "summary": "Under Hillary Super, the lingerie brand is attempting a gymnastic feat: returning to its roots while disavowing them.",
    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/18bizsun-victorias-secret-lede-tfmg/18bizsun-victorias-secret-lede-tfmg-mediumSquareAt3X.jpg"
   },
@@ -479,15 +596,6 @@
    "date": "2026-12-19T02:00:23.000Z",
    "summary": "In the closing hours of the 119th Congress, President Trump faced a major rebuke from members of his own party. A bill designed to force the release of more Jeffrey Epstein records became law Thursday, overriding Trump’s last-minute veto. That same day, Trump’s commerce secretary faced a firing squad of questions…",
    "image": "https://www.cascadepbs.org/content/images/2026/12/906016d7-26e7-4968-a5d1-3b044642bc62.JPG"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004153922",
-   "feed": "wsj-business",
-   "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
-   "link": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-19T02:00:00.000Z",
-   "summary": "Executives are hiring negotiators and printing crucial records on paper amid increasing hacks.",
-   "image": "https://images.wsj.net/im-56996991"
   },
   {
    "id": "cascadepbs:6b25e536f452450001ac8556",
@@ -623,15 +731,6 @@
    "date": "2026-12-18T22:24:00.000Z",
    "summary": "Find insight on Uber, and more in the latest Market Talks covering basic materials.",
    "image": "https://images.wsj.net/im-57450854"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "feed": "nytimes-business",
-   "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-   "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-   "date": "2026-12-18T22:19:43.000Z",
-   "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
-   "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg"
   },
   {
    "id": "cascadepbs:6b25e530f452450001ac8535",
@@ -787,6 +886,15 @@
    "image": "https://imgproxy.divecdn.com/MQwuDN6sZkFcxbVDacWvinXIYSXG1yqcC-qAecD1XI0/g:nowe:0:459/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI1MTIzMV9Dcm9zc2xha2VfUFJPLVBCLTAwMDEuanBn.webp"
   },
   {
+   "id": "smartcities:https://www.smartcitiesdive.com/news/eviction-prevention-city-programs-boston-philadelphia/886307/",
+   "feed": "smartcities",
+   "title": "How 2 cities are bolstering eviction prevention",
+   "link": "https://www.smartcitiesdive.com/news/eviction-prevention-city-programs-boston-philadelphia/886307/",
+   "date": "2026-12-18T16:08:01.000Z",
+   "summary": "Philadelphia and Boston are working with tenants and landlords to resolve issues ahead of court filings.",
+   "image": "https://imgproxy.divecdn.com/FxWKgQPkRBFBnnCOBRzy5xbJFmXe9zrRb-rym5lW-cE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDY4ODQ5MzI4LmpwZw==.webp"
+  },
+  {
    "id": "wsj-business:WP-WSJ-0004154066",
    "feed": "wsj-business",
    "title": "Beyond Meat Founder Ethan Brown Ousted as President, CEO",
@@ -794,6 +902,15 @@
    "date": "2026-12-18T16:04:00.000Z",
    "summary": "Beyond Meat said its financial and operational performance hasn’t met expectations, and that its board believed it was time for a change in leadership.",
    "image": "https://images.wsj.net/im-38064018"
+  },
+  {
+   "id": "smartcities:https://www.smartcitiesdive.com/news/houstons-new-ice-policy-triggers-federal-lawsuit/886302/",
+   "feed": "smartcities",
+   "title": "Houston’s new ICE policy triggers federal lawsuit",
+   "link": "https://www.smartcitiesdive.com/news/houstons-new-ice-policy-triggers-federal-lawsuit/886302/",
+   "date": "2026-12-18T15:48:26.000Z",
+   "summary": "A U.S. attorney called Houston’s policy the start of “a new campaign of local-government rebellion against federal law enforcement,” and the Justice Department vowed to bring more lawsuits.",
+   "image": "https://imgproxy.divecdn.com/yuZ-4Sw9sTRZ523kawFBQks9IEKqoXRCCQGaMwyxXF0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTE3NzI1MjI4LmpwZw==.webp"
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
@@ -821,15 +938,6 @@
    "date": "2026-12-18T15:38:30.000Z",
    "summary": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-arbitrators-sidebar-khwq/00dc-arbitrators-sidebar-khwq-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-   "feed": "nytimes-business",
-   "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
-   "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-   "date": "2026-12-18T15:35:06.000Z",
-   "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
-   "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg"
   },
   {
    "id": "semafor:https://www.semafor.com/article/12/18/2026/africas-infrastructure-future-cant-depend-on-private-capital",
@@ -922,15 +1030,6 @@
    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18db-lutnick-tgjp/18db-lutnick-tgjp-mediumSquareAt3X-v2.jpg"
   },
   {
-   "id": "planetizen:139094 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "How temporary architecture is cooling down the 'infrastructural sarcophagus'",
-   "link": "https://www.planetizen.com/features/139094-how-temporary-architecture-cooling-down-infrastructural-sarcophagus",
-   "date": "2026-12-18T13:00:00.000Z",
-   "summary": "9 minutes",
-   "image": ""
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004150956",
    "feed": "wsj-business",
    "title": "Schumer Demands StubHub Reverse New Arbitration Rules",
@@ -1003,15 +1102,6 @@
    "image": "https://img.semafor.com/18ec43ddb9ab0209093f2c0fae2c67df262db505-4967x3312.jpg"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-   "feed": "nytimes-business",
-   "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-   "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-   "date": "2026-12-18T11:54:02.000Z",
-   "summary": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
-   "image": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg"
-  },
-  {
    "id": "semafor:emafor.com/article/12/18/2026/big-tech-firms-bet-on-widening-ai-agent-use-as-meta-rolls-out-muse-to-enterprise-customers",
    "feed": "semafor",
    "title": "Meta to roll out Muse agents to enterprise customers",
@@ -1039,15 +1129,6 @@
    "image": "https://img.semafor.com/d3f7a3363657068479be0a979ca339d8b2333462-2048x1365.jpg"
   },
   {
-   "id": "wsj-business:WP-WSJ-0004151794",
-   "feed": "wsj-business",
-   "title": "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
-   "link": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-18T10:30:00.000Z",
-   "summary": "Companies that handle “last-mile” deliveries are in the crosshairs of a bill that the mayor and city council say will make workers and streets safer.",
-   "image": "https://images.wsj.net/im-00500710"
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004151575",
    "feed": "wsj-business",
    "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
@@ -1064,24 +1145,6 @@
    "date": "2026-12-18T10:05:00.000Z",
    "summary": "Streetsblog provides high-quality journalism and analysis for free — which is something to be celebrated in an era of paywalls. Once a year, we ask for your tax-deductible donations to support our reporters and editors as they advance the movement to end car dependency in our communities. If you already support our…",
    "image": "https://usa.streetsblog.org/wp-content/uploads/sites/10/2026/12/central-park-west-bike-lane-with-5th-ave-sign2.jpg?w=1024"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
-   "feed": "nytimes-business",
-   "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
-   "link": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
-   "date": "2026-12-18T10:00:50.000Z",
-   "summary": "Arbitration firms earn billions settling medical billing disputes. They ignore federal rules and systematically favor doctors, The Times found.",
-   "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00dc-arbitrators-top-gtlq/00dc-arbitrators-top-gtlq-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/18/arts/television/sports-documentaries.html",
-   "feed": "nytimes-business",
-   "title": "Michael Jordan Started a TV Arms Race. The Stockpiles Are Shrinking.",
-   "link": "https://www.nytimes.com/2026/12/18/arts/television/sports-documentaries.html",
-   "date": "2026-12-18T10:00:07.000Z",
-   "summary": "The demand for sports documentaries has slowed since streaming services were first enticed by the success of “The Last Dance,” about the Chicago Bulls dynasty.",
-   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-sports-docs-vlkf/18cul-sports-docs-vlkf-mediumSquareAt3X.jpg"
   },
   {
    "id": "semafor:https://www.semafor.com/article/12/18/2026/trump-hosts-south-koreas-lee-in-palm-beach",
@@ -1237,15 +1300,6 @@
    "image": "https://images.wsj.net/im-67056245"
   },
   {
-   "id": "planetizen:139086 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "He turned a vacant Philly lot into a garden. The city bulldozed it",
-   "link": "https://www.planetizen.com/news/2026/12/139086-he-turned-vacant-philly-lot-garden-city-bulldozed-it",
-   "date": "2026-12-17T17:00:00.000Z",
-   "summary": "Philadelphia Land Stewards Union volunteer training. One morning in mid-October, North Philly resident Juan Colón Rodriguez found that city workers bulldozing the garden he had tended for over 20 years. Rodriguez had created the garden in a vacant lot next to his property. The city workers came on orders from the…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/july-2025-volunteer-training.jpeg%20copy.jpg.webp?itok=fyuGpIj4"
-  },
-  {
    "id": "smartcities:https://www.smartcitiesdive.com/news/intercity-bus-outlook-greyhound-flixbus/886101/",
    "feed": "smartcities",
    "title": "Intercity bus ridership grows with low fares, newer buses, station upgrades",
@@ -1253,24 +1307,6 @@
    "date": "2026-12-17T16:34:00.000Z",
    "summary": "As cities including Boston, Chicago, Cleveland and Philadelphia upgrade their intercity bus terminals, “bus lines have found the right formula,” an industry expert says.",
    "image": "https://imgproxy.divecdn.com/UxGB_RfALjnVk1cd-hRfMMuzgk5p0vM_rzVYaDUakhA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8xMTA0MjAyNV9Tb3V0aFN0YXRpb25CdXNzVGVybWluYWxfNTE2MDguanBn.webp"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004150207",
-   "feed": "wsj-business",
-   "title": "Audi to Build ‘Rugged’ SUV in South Carolina in Bid for American Buyers",
-   "link": "https://www.wsj.com/business/autos/audi-to-build-rugged-suv-in-south-carolina-in-bid-for-american-buyers-22810733?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-17T16:15:00.000Z",
-   "summary": "The German automaker will use Scout Motors’ factory for a new model before its new Georgia plant opens.",
-   "image": "https://images.wsj.net/im-98531762"
-  },
-  {
-   "id": "planetizen:139085 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "In 'unprecedented' move, MBTA may take full control of the commuter rail",
-   "link": "https://www.planetizen.com/news/2026/12/139085-unprecedented-move-mbta-may-take-full-control-commuter-rail",
-   "date": "2026-12-17T16:00:00.000Z",
-   "summary": "Outwardly, the MBTA is still considering three private operators who submitted bids for the commuter rail system. The Massachusetts Bay Transit Authority is days away from choosing its next private operator for the region's commuter rail — and in an \"unprecedented\" move, may not choose anyone at all, writes Diti…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2608922591.jpg.webp?itok=ZkHfeuou"
   },
   {
    "id": "urbanist:6b221acd63e6d80001e3c5d8",
@@ -1570,24 +1606,6 @@
    "image": "https://imgproxy.divecdn.com/e9Tdzjr09itHbjB7i6sFLgsU0Wxc8WrTFFvSrS_MCXk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS81NTY4OTgxOTYwMV8zOWFlOWZmN2FhX28uanBn.webp"
   },
   {
-   "id": "smartcities:https://www.smartcitiesdive.com/news/single-staircase-provisions-in-road-to-housing-act-remain-intact-for-now/877225/",
-   "feed": "smartcities",
-   "title": "Single-staircase provisions in ROAD to Housing Act remain intact — for now",
-   "link": "https://www.smartcitiesdive.com/news/single-staircase-provisions-in-road-to-housing-act-remain-intact-for-now/877225/",
-   "date": "2026-12-14T15:57:37.000Z",
-   "summary": "Several firefighter groups oppose the building code reform aimed at reducing housing construction costs.",
-   "image": "https://imgproxy.divecdn.com/Xi4ni7M3QZRR7MqUIC0m4HNDz014XLxYewttcMd64DY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xODE5NTY5NzEyLmpwZw==.webp"
-  },
-  {
-   "id": "smartcities:https://www.smartcitiesdive.com/news/no-more-ndas-cities-demand-transparency-as-data-center-backlash-grows/877197/",
-   "feed": "smartcities",
-   "title": "No more NDAs: Cities demand transparency as data center backlash grows",
-   "link": "https://www.smartcitiesdive.com/news/no-more-ndas-cities-demand-transparency-as-data-center-backlash-grows/877197/",
-   "date": "2026-12-14T14:38:30.000Z",
-   "summary": "Major developers are dropping nondisclosure agreements as local officials are centering community concerns in data center negotiations, panelists said at the National League of Cities summit.",
-   "image": "https://imgproxy.divecdn.com/IvRWA4iDUithspjOaTqaloK3hx4CzuIIVgZWBPoQxCo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkyMjM1Njc1LmpwZw==.webp"
-  },
-  {
    "id": "urbanist:6b1ae36b63af990001d176a1",
    "feed": "urbanist",
    "title": "'We've Got to Make Some Decisions': A Chat with SDOT's Next Permanent Head",
@@ -1741,15 +1759,6 @@
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=104;0;103;0/https://storage.morningbrew.com/image/2026-12-10/image-38d9aee5a097a638e40902ecf7958380ab159c2d-1994x1329-jpg/MBD-JPMorganPyramid-1226.jpg"
   },
   {
-   "id": "morning-brew:https://www.morningbrew.com/stories/consumer-prices-dropped-last-month-but",
-   "feed": "morning-brew",
-   "title": "Consumer prices dropped last month, but…",
-   "link": "https://www.morningbrew.com/stories/consumer-prices-dropped-last-month-but?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-12-11T05:01:00.000Z",
-   "summary": "Nick Iluzada US consumer prices are looking a lot like that second sip of coffee: a little cooler, but still way too hot to enjoy. Yesterday, the Bureau of Labor Statistics reported that the consumer price index (CPI) declined 0.1% in November, marking its first drop since June. But when investors got a look under…",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=156;0;156;0/https://storage.morningbrew.com/image/2026-08-12/image-ca8e3e53e30e49a8307b6fdf2b7896651fde3bc8-3000x2000-png/MBD_20260812_INFLATIONGAS_NI_01.png"
-  },
-  {
    "id": "strongtowns:https://www.strongtowns.org/journal/2026-12-11-who-will-walk-beneath-these-trees",
    "feed": "strongtowns",
    "title": "Who Will Walk Beneath These Trees?",
@@ -1777,33 +1786,6 @@
    "image": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/IMG_5133.jpg?resize=525%2C350&#038;ssl=1"
   },
   {
-   "id": "morning-brew:https://www.morningbrew.com/stories/fed-raises-interest-rates",
-   "feed": "morning-brew",
-   "title": "Fed raises interest rates a quarter of a percentage point",
-   "link": "https://www.morningbrew.com/stories/fed-raises-interest-rates?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-12-10T06:14:00.000Z",
-   "summary": "Morning Brew Inc., Photo: Brendan Smialowski/Getty Images After weeks of data reports hinting that the US was due for another rate hike, the Fed delivered one yesterday. The central bank increased interest rates by a quarter of a percentage point, increasing the target range to 4%–4.25%. This came as no surprise to…",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=156;0;156;0/https://storage.morningbrew.com/image/2026-12-09/image-3b0fc423dadd4c0642dfcadfb96aa21ea3a811ae-3000x2000-jpg/MBD-FedHike-1226.jpg"
-  },
-  {
-   "id": "morning-brew:https://www.morningbrew.com/stories/car-companies-are-doing-away-with-spare-tires",
-   "feed": "morning-brew",
-   "title": "Car companies are doing away with spare tires",
-   "link": "https://www.morningbrew.com/stories/car-companies-are-doing-away-with-spare-tires?utm_source=&utm_medium=syndication&utm_campaign=feed",
-   "date": "2026-12-10T05:03:00.000Z",
-   "summary": "Niv Bavarsky If you encounter a flat tire while driving, don’t just assume there’s a replacement in your trunk, because more and more car companies are eschewing spare tires on newer models, the Wall Street Journal reported yesterday. The 2025 model year marked the first time a majority of new vehicles lacked a spare…",
-   "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=78;0;78;0/https://storage.morningbrew.com/image/2026-12-09/image-b0ab47447189392da7488571f88163fcfe2a0285-1500x1000-jpg/MBD_12092026_SpareTire_01.jpg"
-  },
-  {
-   "id": "urbanist:6b19a78931d7bf0001c80a71",
-   "feed": "urbanist",
-   "title": "Wilson Looks for Next Chief for Troubled Seattle Police Department",
-   "link": "https://www.theurbanist.org/wilson-looks-for-next-chief-for-troubled-seattle-police-department/",
-   "date": "2026-12-09T20:28:43.000Z",
-   "summary": "Last week, Seattle Mayor Katie Wilson announced the three finalists for a new Chief of Police for the Seattle Police Department (SPD). The list includes two candidates with SPD ties – James Britt, SPD East Precinct Captain, and Eric Greening, former SPD Assistant Chief of Police. The third finalist is Kevin Hall, the…",
-   "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/data-src-image-49520855-bc3f-45a7-a41e-85ffc5182360-1-1-.jpeg"
-  },
-  {
    "id": "stb:https://seattletransitblog.com/?p=151520",
    "feed": "stb",
    "title": "Midweek Roundup: all-star lineup",
@@ -1820,15 +1802,6 @@
    "date": "2026-12-09T00:00:00.000Z",
    "summary": "Unlike much of our municipal infrastructure, trees become more productive with time. What can we learn from them?",
    "image": "https://cdn.prod.website-files.com/6800fb077920f4ca34c37030/6b12030029bb0e86833d8df9_cover%20photo%20(1)%20(4).avif"
-  },
-  {
-   "id": "stb:https://seattletransitblog.com/?p=151539",
-   "feed": "stb",
-   "title": "Ballard Link Extension DEIS released early",
-   "link": "https://seattletransitblog.com/2026/12/08/ballard-link-extension-deis-released-early/",
-   "date": "2026-12-08T13:00:00.000Z",
-   "summary": "Sound Transit updated the potential design of a potential moveable bridge over Salmon Bay to accommodate megayachts based on feedback from the Coast Guard (Sound Transit). The “Preferred Alignment” would tunnel under Salmon Bay to the southwest corner of 15th and Market. The long-delayed Draft Environmental Impact…",
-   "image": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/image-3.png?resize=525%2C267&#038;ssl=1"
   },
   {
    "id": "humantransit:https://humantransit.org/?p=33809",
