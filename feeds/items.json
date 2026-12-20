@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:01:49.821Z",
+ "updated": "2026-12-20T05:57:06.376Z",
  "feeds": [
   {
    "id": "planetizen",
@@ -98,7 +98,7 @@
    "color": "#1f1f1f",
    "topic": "Business & finance",
    "ok": true,
-   "count": 20
+   "count": 18
   },
   {
    "id": "morning-brew",
@@ -120,6 +120,114 @@
   }
  ],
  "items": [
+  {
+   "id": "bloomberg-business:TQ60BGT96OSL00",
+   "feed": "bloomberg-business",
+   "title": "Packages Handled by UniUni Left Languishing Ahead of Christmas",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/packages-handled-by-uniuni-left-languishing-ahead-of-christmas",
+   "date": "2026-12-20T04:09:28.000Z",
+   "summary": "At least 100,000 packages are stranded at warehouses around the country just days before Christmas, creating a logistical nightmare for both holiday shoppers and online brands.",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQBLSTWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Iraq Lures Big Oil, Fed to Look Beyond Moderation, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-20/iraq-lures-big-oil-fed-to-look-beyond-moderation-more",
+   "date": "2026-12-20T01:36:29.000Z",
+   "summary": "Source: Bloomberg, 5:08",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004149995",
+   "feed": "wsj-business",
+   "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
+   "link": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-20T01:00:00.000Z",
+   "summary": "The most commercially successful producer in modern Hollywood history wants to revamp the Marvel Cinematic Universe.",
+   "image": "https://images.wsj.net/im-35124657"
+  },
+  {
+   "id": "bloomberg-business:TQBI5IO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Iraq Tempts Exxon, Chevron with Oil Riches, Trump Warns S. Korea",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-20/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea",
+   "date": "2026-12-20T00:17:42.000Z",
+   "summary": "Source: Bloomberg, 5:07",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQBHO5O32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Weekend Law: Mangione, Fed Officer Charged & Dua Lipa (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-20/weekend-law-mangione-fed-officer-charged-dua-lipa-podcast",
+   "date": "2026-12-20T00:07:17.000Z",
+   "summary": "Source: Bloomberg, 37:51",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQBEM3V84D8G00",
+   "feed": "bloomberg-business",
+   "title": "Iraq Lures Big Oil, Trump Threatens Korean Troop Withdrawal,More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-lures-big-oil-trump-threatens-korean-troop-withdrawal-more-mxv0txuc",
+   "date": "2026-12-19T23:01:15.000Z",
+   "summary": "Source: Bloomberg, 5:41",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQBDG0UT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Bloomberg Law: Dua Lipa Versus Samsung (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-19/bloomberg-law-dua-lipa-versus-samsung-podcast",
+   "date": "2026-12-19T22:36:00.000Z",
+   "summary": "Source: Bloomberg, 17:44",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+   "feed": "nytimes-business",
+   "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+   "link": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+   "date": "2026-12-19T21:40:28.000Z",
+   "summary": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+   "feed": "nytimes-business",
+   "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+   "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+   "date": "2026-12-19T21:38:35.000Z",
+   "summary": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQBAIGUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Iraq Tempts Exxon, Chevron with Oil Riches, Trump Warns S. Korea",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea-mxuxo0v1",
+   "date": "2026-12-19T21:32:40.000Z",
+   "summary": "Source: Bloomberg, 5:41",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQB6F2XVHD6O00",
+   "feed": "bloomberg-business",
+   "title": "Iraq Lures Big Oil, Trump Threatens Korean Troop Withdrawal,More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-lures-big-oil-trump-threatens-korean-troop-withdrawal-more",
+   "date": "2026-12-19T20:04:14.000Z",
+   "summary": "Source: Bloomberg, 4:53",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+   "feed": "nytimes-business",
+   "title": "Holiday Catalogs Don’t Have Prices. Why?",
+   "link": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+   "date": "2026-12-19T19:20:42.000Z",
+   "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19Biz-Catalog-Prices-01-bpcq/19Biz-Catalog-Prices-01-bpcq-mediumSquareAt3X.jpg"
+  },
   {
    "id": "wsj-business:WP-WSJ-0004154769",
    "feed": "wsj-business",
@@ -164,15 +272,6 @@
    "date": "2026-12-19T16:00:02.000Z",
    "summary": "Seaport Global is one firm selling claims tied to the search giant’s loss of an antitrust case",
    "image": ""
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-   "feed": "nytimes-business",
-   "title": "Holiday Catalogs Don’t Have Prices. Why?",
-   "link": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
-   "date": "2026-12-19T15:23:08.000Z",
-   "summary": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
-   "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19Biz-Catalog-Prices-01-bpcq/19Biz-Catalog-Prices-01-bpcq-mediumSquareAt3X.jpg"
   },
   {
    "id": "bloomberg-business:TQATBSWWD62O00",
@@ -355,24 +454,6 @@
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=342;0;342;0/https://storage.morningbrew.com/image/2026-12-18/image-8cc1e263827abf090e31ec9913ecdd48c8ce5de1-6592x4392-jpg/GettyImages-2309692489.jpg"
   },
   {
-   "id": "bloomberg-business:TQ9ZBKWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Mangione Gets 35 Years, Amazon to Back PA Nuclear Project, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/mangione-gets-35-years-amazon-to-back-pa-nuclear-project-more",
-   "date": "2026-12-19T04:33:20.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQ9X50WWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/mangione-gets-35-years-maduro-betting-case-conviction-more-mxtvkjgo",
-   "date": "2026-12-19T03:46:12.000Z",
-   "summary": "Source: Bloomberg, 5:23",
-   "image": ""
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
    "feed": "nytimes-business",
    "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
@@ -380,24 +461,6 @@
    "date": "2026-12-19T03:21:01.000Z",
    "summary": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-faa-ai-lgpq/18dc-faa-ai-lgpq-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "bloomberg-business:TQ9V5HUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/mangione-gets-35-years-maduro-betting-case-conviction-more-mxtu1d4b",
-   "date": "2026-12-19T03:03:17.000Z",
-   "summary": "Source: Bloomberg, 6:08",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQ9SIPO32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Luigi Mangione Gets 35 Years, Conviction in Maduro Betting Case",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/luigi-mangione-gets-35-years-conviction-in-maduro-betting-case",
-   "date": "2026-12-19T02:06:25.000Z",
-   "summary": "Source: Bloomberg, 5:54",
-   "image": ""
   },
   {
    "id": "cascadepbs:6b25ec3af452450001ac862d",
@@ -490,33 +553,6 @@
    "image": "https://www.cascadepbs.org/content/images/2026/12/d14b3eae-731f-460d-b619-0b383ad0838e.jpg"
   },
   {
-   "id": "bloomberg-business:TQ9Q09O32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/mangione-gets-35-years-maduro-betting-case-conviction-more",
-   "date": "2026-12-19T01:12:09.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQ9PG2KIJH8H00",
-   "feed": "bloomberg-business",
-   "title": "G20 Puts US-China Friendship on Display as Trade Risks Loom",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-19/g20-puts-us-china-friendship-on-display-as-trade-risks-loom",
-   "date": "2026-12-19T01:00:02.000Z",
-   "summary": "The warmth on display at the G20 belies growing protectionism in Washington that could hurt the region’s trade.",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQ9N7ZUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Luigi Mangione Gets 35 Years,Maduro Betting Case Conviction,More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-19/luigi-mangione-gets-35-years-maduro-betting-case-conviction-more",
-   "date": "2026-12-19T00:11:59.000Z",
-   "summary": "Source: Bloomberg, 5:54",
-   "image": ""
-  },
-  {
    "id": "cascadepbs:6b25cc1df452450001ac8301",
    "feed": "cascadepbs",
    "title": "December 18, 2026 - PBS News Hour full episode",
@@ -524,15 +560,6 @@
    "date": "2026-12-19T00:00:32.000Z",
    "summary": "",
    "image": "https://www.cascadepbs.org/content/images/2026/12/91192eac-6638-4106-b36a-7db5846a577b.jpg"
-  },
-  {
-   "id": "bloomberg-business:TQ9MD1O2LL3500",
-   "feed": "bloomberg-business",
-   "title": "Bloomberg Hot Pursuit: Ultan Guilfoyle (Podcast)",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-18/bloomberg-hot-pursuit-ultan-guilfoyle-podcast",
-   "date": "2026-12-18T23:53:25.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
@@ -571,15 +598,6 @@
    "image": "https://images.wsj.net/im-49032439"
   },
   {
-   "id": "bloomberg-business:TQ9KYSO32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Mangione Gets 35 Years, Maduro Betting Case Conviction, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-18/mangione-gets-35-years-maduro-betting-case-conviction-more",
-   "date": "2026-12-18T23:23:16.000Z",
-   "summary": "Source: Bloomberg, 5:23",
-   "image": ""
-  },
-  {
    "id": "cascadepbs:6b25bc4df452450001ac814c",
    "feed": "cascadepbs",
    "title": "Out & Back: Season 5 Preview Screening",
@@ -587,15 +605,6 @@
    "date": "2026-12-18T23:08:58.000Z",
    "summary": "Join Cascade PBS for an exclusive sneak preview of Season 5 of Out & Back with Alison Mariella Désir , along with a screening of a special edition of the show. The evening will feature a panel discussion and conversation with Alison and special guests. Celebrate the return of Out & Back and enjoy a behind-the-scenes…",
    "image": "https://www.cascadepbs.org/content/images/2026/12/Yw48bryC53BsU82z8QoxyGZRykzKpR6L8MBt1SrT-1.jpg"
-  },
-  {
-   "id": "bloomberg-business:TQ9K22UT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Bloomberg Money: December 18th, 2026 (Podcast)",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-18/bloomberg-money-december-18th-2026-podcast",
-   "date": "2026-12-18T23:03:38.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
   },
   {
    "id": "cascadepbs:6b25bafcf452450001ac80e0",
@@ -641,15 +650,6 @@
    "date": "2026-12-18T22:00:26.000Z",
    "summary": "Does it feel like all the businesses and products you love are getting... worse? There may be an economic reason for that.",
    "image": "https://www.cascadepbs.org/content/images/2026/12/5aa739b9-62d3-4705-be17-609d77e515e7.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004155041",
-   "feed": "wsj-business",
-   "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony",
-   "link": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-18T21:41:00.000Z",
-   "summary": "The move to block dozens of firms from doing business with U.S. companies comes as the Commerce Department Secretary Howard Lutnick faces pressure over chip smuggling.",
-   "image": "https://images.wsj.net/im-70450023"
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
@@ -704,15 +704,6 @@
    "date": "2026-12-18T18:31:31.000Z",
    "summary": "The News Earlier this year, a New York-based private equity firm launched a plan that would allow it to cut through the US regulatory morass and nationwide political pushback facing large data centers by instead retrofitting more than 300 existing self-storage facilities across 33 states, stuffing them with AI…",
    "image": "https://img.semafor.com/4210055eab451a660957056588b5e1f2802a8b1e-5500x3667.jpg"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
-   "feed": "nytimes-business",
-   "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
-   "link": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
-   "date": "2026-12-18T17:42:22.000Z",
-   "summary": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
-   "image": ""
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
@@ -789,20 +780,11 @@
   {
    "id": "smartcities:https://www.smartcitiesdive.com/news/8-transit-openings-fewer-to-come/886231/",
    "feed": "smartcities",
-   "title": "Only 8 transit projects opened in 2026",
+   "title": "Few transit projects opened in 2026, and the federal funding picture remains bleak, researcher says",
    "link": "https://www.smartcitiesdive.com/news/8-transit-openings-fewer-to-come/886231/",
    "date": "2026-12-18T16:28:00.000Z",
-   "summary": "With a bleak outlook for federal transit funding, fewer openings may be the new norm, Urban Institute’s Yonah Freemark said.",
+   "summary": "A “relatively low number of transit projects opening in the U.S.” may be the new norm, Urban Institute’s Yonah Freemark said.",
    "image": "https://imgproxy.divecdn.com/MQwuDN6sZkFcxbVDacWvinXIYSXG1yqcC-qAecD1XI0/g:nowe:0:459/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI1MTIzMV9Dcm9zc2xha2VfUFJPLVBCLTAwMDEuanBn.webp"
-  },
-  {
-   "id": "smartcities:https://www.smartcitiesdive.com/news/eviction-prevention-city-programs-boston-philadelphia/886307/",
-   "feed": "smartcities",
-   "title": "How 2 cities are bolstering eviction prevention",
-   "link": "https://www.smartcitiesdive.com/news/eviction-prevention-city-programs-boston-philadelphia/886307/",
-   "date": "2026-12-18T16:08:01.000Z",
-   "summary": "Philadelphia and Boston are working with tenants and landlords to resolve issues ahead of court filings.",
-   "image": "https://imgproxy.divecdn.com/FxWKgQPkRBFBnnCOBRzy5xbJFmXe9zrRb-rym5lW-cE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMDY4ODQ5MzI4LmpwZw==.webp"
   },
   {
    "id": "wsj-business:WP-WSJ-0004154066",
@@ -812,15 +794,6 @@
    "date": "2026-12-18T16:04:00.000Z",
    "summary": "Beyond Meat said its financial and operational performance hasn’t met expectations, and that its board believed it was time for a change in leadership.",
    "image": "https://images.wsj.net/im-38064018"
-  },
-  {
-   "id": "smartcities:https://www.smartcitiesdive.com/news/houstons-new-ice-policy-triggers-federal-lawsuit/886302/",
-   "feed": "smartcities",
-   "title": "Houston’s new ICE policy triggers federal lawsuit",
-   "link": "https://www.smartcitiesdive.com/news/houstons-new-ice-policy-triggers-federal-lawsuit/886302/",
-   "date": "2026-12-18T15:48:26.000Z",
-   "summary": "A U.S. attorney called Houston’s policy the start of “a new campaign of local-government rebellion against federal law enforcement,” and the Justice Department vowed to bring more lawsuits.",
-   "image": "https://imgproxy.divecdn.com/yuZ-4Sw9sTRZ523kawFBQks9IEKqoXRCCQGaMwyxXF0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTE3NzI1MjI4LmpwZw==.webp"
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
@@ -1154,15 +1127,6 @@
    "date": "2026-12-18T09:19:00.000Z",
    "summary": "Akzo is only considering a deal with a private-equity group for its European vehicle-refinishing business rather than looking at industry peers, CEO Greg Poux-Guillaume said.",
    "image": "https://images.wsj.net/im-39049183"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
-   "feed": "nytimes-business",
-   "title": "Japan Declares Its Deflationary Days Over",
-   "link": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
-   "date": "2026-12-18T07:50:02.000Z",
-   "summary": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.",
-   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18Biz-Japan-BOJ-01-vkgb/18Biz-Japan-BOJ-01-vkgb-mediumSquareAt3X.jpg"
   },
   {
    "id": "morning-brew:https://www.morningbrew.com/stories/unverified-videos-of-openais-new-flagship-model-creating-privacy-headaches",
@@ -1604,6 +1568,24 @@
    "date": "2026-12-14T16:15:00.000Z",
    "summary": "Some work may be halted on highways, bridges and transit projects until Congress passes multiyear surface transportation legislation, industry leaders say.",
    "image": "https://imgproxy.divecdn.com/e9Tdzjr09itHbjB7i6sFLgsU0Wxc8WrTFFvSrS_MCXk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS81NTY4OTgxOTYwMV8zOWFlOWZmN2FhX28uanBn.webp"
+  },
+  {
+   "id": "smartcities:https://www.smartcitiesdive.com/news/single-staircase-provisions-in-road-to-housing-act-remain-intact-for-now/877225/",
+   "feed": "smartcities",
+   "title": "Single-staircase provisions in ROAD to Housing Act remain intact — for now",
+   "link": "https://www.smartcitiesdive.com/news/single-staircase-provisions-in-road-to-housing-act-remain-intact-for-now/877225/",
+   "date": "2026-12-14T15:57:37.000Z",
+   "summary": "Several firefighter groups oppose the building code reform aimed at reducing housing construction costs.",
+   "image": "https://imgproxy.divecdn.com/Xi4ni7M3QZRR7MqUIC0m4HNDz014XLxYewttcMd64DY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xODE5NTY5NzEyLmpwZw==.webp"
+  },
+  {
+   "id": "smartcities:https://www.smartcitiesdive.com/news/no-more-ndas-cities-demand-transparency-as-data-center-backlash-grows/877197/",
+   "feed": "smartcities",
+   "title": "No more NDAs: Cities demand transparency as data center backlash grows",
+   "link": "https://www.smartcitiesdive.com/news/no-more-ndas-cities-demand-transparency-as-data-center-backlash-grows/877197/",
+   "date": "2026-12-14T14:38:30.000Z",
+   "summary": "Major developers are dropping nondisclosure agreements as local officials are centering community concerns in data center negotiations, panelists said at the National League of Cities summit.",
+   "image": "https://imgproxy.divecdn.com/IvRWA4iDUithspjOaTqaloK3hx4CzuIIVgZWBPoQxCo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkyMjM1Njc1LmpwZw==.webp"
   },
   {
    "id": "urbanist:6b1ae36b63af990001d176a1",
