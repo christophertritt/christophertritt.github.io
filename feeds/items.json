@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:56:25.379Z",
+ "updated": "2026-12-23T20:29:57.631Z",
  "feeds": [
   {
    "id": "planetizen",
@@ -121,22 +121,715 @@
  ],
  "items": [
   {
-   "id": "bloomberg-business:TQHJV4V84D8G00",
+   "id": "bloomberg-business:TQIM6LV84D8G00",
    "feed": "bloomberg-business",
-   "title": "Trump Faces AI Chips Bind, Clint Eastwood Dies At 96, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-23/trump-faces-ai-chips-bind-clint-eastwood-dies-at-96-more",
-   "date": "2026-12-23T06:40:16.000Z",
-   "summary": "Source: Bloomberg, 7:07",
+   "title": "Stock Movers: Nvidia, Anthropic, Netflix (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/stock-movers-nvidia-anthropic-netflix-podcast",
+   "date": "2026-12-23T20:27:57.000Z",
+   "summary": "Source: Bloomberg, 0:00",
    "image": ""
   },
   {
-   "id": "bloomberg-business:TQHJN1KIUPS100",
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
+   "feed": "nytimes-business",
+   "title": "Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era",
+   "link": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
+   "date": "2026-12-23T20:23:08.000Z",
+   "summary": "He was an auteur with an accountant’s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/OakArticle-6b2bd128-2-mfqt/OakArticle-6b2bd128-2-mfqt-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQILU8UT4Z5S00",
    "feed": "bloomberg-business",
-   "title": "Trump Faces Dilemma Over Tougher Chip Export Curbs",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/trump-faces-dilemma-over-tougher-chip-export-curbs",
-   "date": "2026-12-23T06:35:25.000Z",
-   "summary": "Get caught up.",
+   "title": "Bloomberg Talks: Anthony Denier (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/bloomberg-talks-anthony-denier-podcast",
+   "date": "2026-12-23T20:20:32.000Z",
+   "summary": "Source: Bloomberg, 0:00",
    "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004165587",
+   "feed": "wsj-business",
+   "title": "Bodyguard Sues American Express CEO, Claims He Made Racist Remarks",
+   "link": "https://www.wsj.com/business/bodyguard-sues-american-express-ceo-claims-he-made-racist-remarks-9f69115c?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-23T20:12:00.000Z",
+   "summary": "The security agent’s lawsuit claims Stephen Squeri made racist and antisemitic remarks; Amex says the allegations are false.",
+   "image": "https://images.wsj.net/im-12700394"
+  },
+  {
+   "id": "bloomberg-business:TQILBCWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Storms Slow Holiday Travel, Report: US Eyes Possible Cuba Strike",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/storms-slow-holiday-travel-report-us-eyes-possible-cuba-strike",
+   "date": "2026-12-23T20:09:12.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQIJUQO2LL3600",
+   "feed": "bloomberg-business",
+   "title": "Balance of Power: Trump Wavers on China Chip Curbs (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/balance-of-power-trump-wavers-on-china-chip-curbs-podcast",
+   "date": "2026-12-23T19:37:38.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004165700",
+   "feed": "wsj-business",
+   "title": "Arnault Family Proposes Tender Offer for Outstanding Christian Dior Shares",
+   "link": "https://www.wsj.com/business/retail/arnault-family-proposes-tender-offer-for-outstanding-christian-dior-shares-ca50da99?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-23T19:37:00.000Z",
+   "summary": "The tender offer is part of a proposed restructuring to merge two holding companies controlled by the family of LVMH Chief Executive Bernard Arnault into Christian Dior.",
+   "image": "https://images.wsj.net/im-70299371"
+  },
+  {
+   "id": "cascadepbs:6b2c2862ada1e30001d36dd1",
+   "feed": "cascadepbs",
+   "title": "The Lake | Trailer",
+   "link": "https://www.cascadepbs.org/show/independent-lens/trailers/the-lake-trailer/",
+   "date": "2026-12-23T19:30:21.000Z",
+   "summary": "Winner of the 2026 Sundance Festival U.S. Documentary Special Jury Award for Impact for Change, The Lake follows three individuals fighting to save the dying Great Salt Lake. Battling bureaucracy, apathy, and a ticking clock, they confront the lake’s potential collapse as toxic dust from its drying bed threatens the…",
+   "image": "https://www.cascadepbs.org/content/images/2026/12/21ee394e-99e1-4253-a73c-3b159cf23f84.jpg"
+  },
+  {
+   "id": "urbanist:6b2adb853ba4a100012425fe",
+   "feed": "urbanist",
+   "title": "Growing 'ADUniverse' Expands Seattle's Pre-Approved Designs to Sixplexes",
+   "link": "https://www.theurbanist.org/growing-aduniverse-expands-seattles-pre-approved-designs-to-sixplexes/",
+   "date": "2026-12-23T19:20:09.000Z",
+   "summary": "Last week, the City of Seattle honored the 15 winners of its middle housing design contest, an honor that earned them a spot on a City-owned ADUniverse website . Starting in January, builders can license these pre-approved designs for a set fee, with the City pledging a quicker permitting timeline targeted at 90 days…",
+   "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Katie-Wilson-Rico-and-ADUniverse-architects_20261216.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+   "feed": "nytimes-business",
+   "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+   "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+   "date": "2026-12-23T19:13:57.000Z",
+   "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/23biz-inflation/10biz-inflation-rate-tqjg-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
+   "feed": "nytimes-business",
+   "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
+   "link": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
+   "date": "2026-12-23T19:10:12.000Z",
+   "summary": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQIIK8O2LL3400",
+   "feed": "bloomberg-business",
+   "title": "Strong Pre-Holiday Storms, Report: US Plans Possible Cuba Strike",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/strong-pre-holiday-storms-report-us-plans-possible-cuba-strike-my0ibm8v",
+   "date": "2026-12-23T19:09:44.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+   "feed": "nytimes-business",
+   "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
+   "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+   "date": "2026-12-23T19:00:42.000Z",
+   "summary": "Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQIHHEWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Big Take: Trump’s New Era: Lame Duck (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/big-take-trump-s-new-era-lame-duck-podcast",
+   "date": "2026-12-23T18:46:26.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/a-work-of-remembrance-and-acceptance",
+   "feed": "semafor",
+   "title": "A work of 'remembrance and acceptance'",
+   "link": "https://www.semafor.com/article/12/23/2026/a-work-of-remembrance-and-acceptance",
+   "date": "2026-12-23T18:22:31.000Z",
+   "summary": ", by Yiyun Li. “There is no good way to say this,” Li’s powerful yet restrained memoir begins. She’s right: There is no good way to speak of the death of both her sons by suicide, and yet, through her spare — and unsparing — prose, she has found an eloquent way of speaking about both their lives and her memory of…",
+   "image": "https://img.semafor.com/76da4519fddf67d76d11bfa64e9f250c34958d30-1330x998.png"
+  },
+  {
+   "id": "bloomberg-business:TQIG2TWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Nasty Travel Weather, Report: US Plans Possible Cuba Strikes",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/nasty-travel-weather-report-us-plans-possible-cuba-strikes",
+   "date": "2026-12-23T18:16:05.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQIEE9O32FWI00",
+   "feed": "bloomberg-business",
+   "title": "Bloomberg Intelligence: New Home Sales Slow (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/bloomberg-intelligence-new-home-sales-slow-podcast",
+   "date": "2026-12-23T17:39:45.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+   "feed": "nytimes-business",
+   "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+   "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+   "date": "2026-12-23T17:22:47.000Z",
+   "summary": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQIDERWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Strong Pre-Holiday Storms, Report: US Plans Possible Cuba Strike",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/strong-pre-holiday-storms-report-us-plans-possible-cuba-strike",
+   "date": "2026-12-23T17:18:27.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQID4QWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Bloomberg Talks: Stuart Kaiser (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/bloomberg-talks-stuart-kaiser-podcast",
+   "date": "2026-12-23T17:12:26.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/microdramas-pursue-their-disney-moment",
+   "feed": "semafor",
+   "title": "Microdramas pursue their Disney moment",
+   "link": "https://www.semafor.com/article/12/23/2026/microdramas-pursue-their-disney-moment",
+   "date": "2026-12-23T17:05:32.000Z",
+   "summary": "Microdramas have boomed in the US this year, and the CEO behind one of the format’s popular apps thinks he can help build the next Disney. “If Walt Disney was alive, this is the company he would [build] in 2026,” said Ali Albazaz, CEO of Inkitt, which is integrating AI to supplement projects, including on its…",
+   "image": "https://img.semafor.com/5c2c6262d94a932905d249ca53dcf40b89f3cba7-1080x1080.png"
+  },
+  {
+   "id": "bloomberg-business:TQICSTXVHD6O00",
+   "feed": "bloomberg-business",
+   "title": "Stock Movers: Lam Research, MP Materials, SpaceX (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/stock-movers-lam-research-mp-materials-spacex-podcast",
+   "date": "2026-12-23T17:05:17.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004164837",
+   "feed": "wsj-business",
+   "title": "Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes",
+   "link": "https://www.wsj.com/articles/why-cyclists-pay-30-000-for-these-one-of-a-kind-bikes-ccf93ca1?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-23T17:03:00.000Z",
+   "summary": "Watch how Weis Manufacturing builds one-of-one bicycles, primarily out of titanium and steel, by hand in Brooklyn.",
+   "image": "https://images.wsj.net/im-18109073"
+  },
+  {
+   "id": "bloomberg-business:TQICNDVTTD0200",
+   "feed": "bloomberg-business",
+   "title": "Russia Hits Ukraine With Massive Strike Ahead of Trump-Brokered Truce",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/russia-hits-ukraine-with-massive-strike-ahead-of-trump-brokered-truce",
+   "date": "2026-12-23T17:02:01.000Z",
+   "summary": "Get Caught Up.",
+   "image": ""
+  },
+  {
+   "id": "cascadepbs:6b2c004aada1e30001d36b47",
+   "feed": "cascadepbs",
+   "title": "Ink",
+   "link": "https://www.cascadepbs.org/show/flicks/episode/ink-03oena/",
+   "date": "2026-12-23T17:00:52.000Z",
+   "summary": "Guy Pearce & Director Danny Boyle talk with Patrick Stoner about how the real life story of young Rupert Murdoch.",
+   "image": "https://www.cascadepbs.org/content/images/2026/12/ad4d1ad2-b9e2-4680-801d-80e338a32648.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/us-chip-curbs-have-limitations",
+   "feed": "semafor",
+   "title": "US chip curbs have limitations",
+   "link": "https://www.semafor.com/article/12/23/2026/us-chip-curbs-have-limitations",
+   "date": "2026-12-23T17:00:08.000Z",
+   "summary": "President Donald Trump has cast doubt on a bill passed unanimously in Congress that would curb sales of chips and manufacturing equipment to China and other adversaries, but that hasn’t stopped companies around the world from crying foul. Among the biggest victims of the would-be law is Dutch company ASML, which…",
+   "image": "https://img.semafor.com/5c358f5be6c8793df1cefac13a3dddc36b363c02-5152x3440.jpg"
+  },
+  {
+   "id": "planetizen:139123 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "NYC to build protected bike lanes around Central Park",
+   "link": "https://www.planetizen.com/news/2026/12/139123-nyc-build-protected-bike-lanes-around-central-park",
+   "date": "2026-12-23T17:00:00.000Z",
+   "summary": "Completing the new protected bike lanes around Central Park will take several years. New York City Mayor Zohran Mamdani has announced a plan to surround Central Park with new bike lanes, as part of \"a long-sought effort\" to make Central Park Drive a more comfortable space to navigate, writes Sophia Lebowitz for…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_4254893863.jpg.webp?itok=or0e9E42"
+  },
+  {
+   "id": "bloomberg-business:TQI8K1KJH6V400",
+   "feed": "bloomberg-business",
+   "title": "Credit Edge: Oaktree Braces for Biggest Debt Wall Ever (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/credit-edge-oaktree-braces-for-biggest-debt-wall-ever-podcast",
+   "date": "2026-12-23T17:00:00.000Z",
+   "summary": "Risky borrowers face a reckoning as $1.7 trillion of debt comes due over the next three years and interest rates stay high, according to Oaktree Capital Management. “It’s the biggest number that we at Oaktree have seen in our firm’s lifetime,” Jared Parker, co-head of the 31—year-old company’s opportunistic credit…",
+   "image": ""
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/why-open-weight-models-matter",
+   "feed": "semafor",
+   "title": "Why open-weight models matter",
+   "link": "https://www.semafor.com/article/12/23/2026/why-open-weight-models-matter",
+   "date": "2026-12-23T16:56:15.000Z",
+   "summary": "Reed’s view Anthropic’s decision to close off its AI models foreshadows mounting tension between advocates of open software development and a safety-focused community that favors more concentrated power over AI. Anthropic is now blocking customers from using its top-end AI models to develop others. And the company is…",
+   "image": "https://img.semafor.com/40775e8eecdde15c243e602f6e10aa8fc7d3d21a-6000x4000.jpg"
+  },
+  {
+   "id": "stb:https://seattletransitblog.com/?p=152134",
+   "feed": "stb",
+   "title": "Midweek Roundup: solid ground",
+   "link": "https://seattletransitblog.com/2026/12/23/midweek-roundup-solid-ground/",
+   "date": "2026-12-23T16:41:31.000Z",
+   "summary": "News and commentary headlines from the past week or so. News New Seattle City Hall bus stop opened Dec. 19 improving access for riders (Metro Matters). Ryan Mello Takes the Helm at the Sound Transit Board (The Urbanist). Seattle Council Advances ‘Housing Accelerator’ Temporary Fee Break for Builders (The Urbanist).…",
+   "image": ""
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/the-americana-awards-shame-and-blame-edition",
+   "feed": "semafor",
+   "title": "The highs and lows of 2026 in politics",
+   "link": "https://www.semafor.com/article/12/23/2026/the-americana-awards-shame-and-blame-edition",
+   "date": "2026-12-23T16:18:29.000Z",
+   "summary": "David’s view On Saturday, I flew home from AmericaFest in Phoenix, but kept thinking back to a day six months ago I spent following Rep. Sarah McBride, D-Del., on the trail. The tour began in her New Castle County home base, which had become safely Democratic, and ground for 72 hours through every town of any size in…",
+   "image": "https://img.semafor.com/800afd13754e9406687897c37eb47da1ecc8c5dc-1920x1080.png"
+  },
+  {
+   "id": "bloomberg-business:TQIAJ2UT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Bloomberg Businessweek Weekend - December 25th, 2026 (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/bloomberg-businessweek-weekend-december-25th-2026-podcast",
+   "date": "2026-12-23T16:16:14.000Z",
+   "summary": "Source: Bloomberg, 82:43",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQIA8BO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Storm Threatens Holiday Rush, Russia Unleashes on Ukraine, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/storm-threatens-holiday-rush-russia-unleashes-on-ukraine-more",
+   "date": "2026-12-23T16:09:47.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQI9XAO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Bloomberg Talks: Richard Bernstein (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/bloomberg-talks-richard-bernstein-podcast",
+   "date": "2026-12-23T16:03:10.000Z",
+   "summary": "Source: Bloomberg, 7:00",
+   "image": ""
+  },
+  {
+   "id": "planetizen:139122 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "Virginia rail may cut trains, raise fares to balance budget",
+   "link": "https://www.planetizen.com/news/2026/12/139122-virginia-rail-may-cut-trains-raise-fares-balance-budget",
+   "date": "2026-12-23T16:00:00.000Z",
+   "summary": "Increased diesel fuel and maintenance costs have contributed to the Virginia Railway Express' budget shortfall, along with a 23% drop in ridership. The operations board for the Virginia Railway Express, a commuter rail which operates between Virginia and Washington, D.C., voted to cut eight daily trains and raise…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2686521545.jpg.webp?itok=J-3WO4PZ"
+  },
+  {
+   "id": "bloomberg-business:TQI9PWO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Bloomberg Surveillance TV: December 23rd, 2026 (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/bloomberg-surveillance-tv-december-23rd-2026-podcast",
+   "date": "2026-12-23T15:58:44.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "smartcities:https://www.smartcitiesdive.com/news/intercity-bus-revival-2026/886605/",
+   "feed": "smartcities",
+   "title": "How an intercity bus revival played out in 2026",
+   "link": "https://www.smartcitiesdive.com/news/intercity-bus-revival-2026/886605/",
+   "date": "2026-12-23T15:58:00.000Z",
+   "summary": "Newer buses, favorable fares and upgraded bus stations enticed riders to intercity and state-supported bus travel.",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+   "feed": "nytimes-business",
+   "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
+   "link": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+   "date": "2026-12-23T15:45:40.000Z",
+   "summary": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
+   "image": "https://static01.nyt.com/images/2026/12/27/business/00bizsun-middle-managers-illo/00bizsun-middle-managers-illo-mediumSquareAt3X.png"
+  },
+  {
+   "id": "bloomberg-business:TQI900UT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Bloomberg Talks: Raphael Bostic (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/bloomberg-talks-raphael-bostic-podcast",
+   "date": "2026-12-23T15:43:12.000Z",
+   "summary": "Source: Bloomberg, 9:47",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQI8X7T3BZM500",
+   "feed": "bloomberg-business",
+   "title": "Miami’s Ultra-Rich Adapt Their Waterfront Mansions to Rising Sea Levels",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/miami-s-ultra-rich-adapt-their-waterfront-mansions-to-rising-sea-levels",
+   "date": "2026-12-23T15:41:31.000Z",
+   "summary": "A battle is playing out between extraordinary wealth and extreme weather in some of Florida’s most luxurious property enclaves",
+   "image": ""
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "feed": "semafor",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "date": "2026-12-23T15:35:00.000Z",
+   "summary": "The Scoop A loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI. A mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push…",
+   "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQI863WWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Deadly Pre-Holiday Storm, Russia Attacks Before Ceasefire, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-23/deadly-pre-holiday-storm-russia-attacks-before-ceasefire-more",
+   "date": "2026-12-23T15:25:15.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "smartcities:https://www.smartcitiesdive.com/news/the-central-business-district-era-is-over-denver-richard-florida/886706/",
+   "feed": "smartcities",
+   "title": "The central business district era is over, and Denver’s leading the way to a new paradigm, Richard Florida says",
+   "link": "https://www.smartcitiesdive.com/news/the-central-business-district-era-is-over-denver-richard-florida/886706/",
+   "date": "2026-12-23T15:20:00.000Z",
+   "summary": "The city is reinventing its downtown by prioritizing housing, recreation and entertainment over office occupancy. “We don’t want a downtown where everyone leaves at 5 p.m.,” the mayor says.",
+   "image": "https://imgproxy.divecdn.com/gx7cxLo6xFjgr9wXh8vJFKBgVVzAcsagpYnPCYoBQbY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA3MDQzMDA5LmpwZw==.webp"
+  },
+  {
+   "id": "smartcities:https://www.smartcitiesdive.com/news/as-fire-truck-costs-and-wait-times-soar-mayors-push-for-antitrust-action/886715/",
+   "feed": "smartcities",
+   "title": "As fire truck costs and wait times soar, mayors push for antitrust action",
+   "link": "https://www.smartcitiesdive.com/news/as-fire-truck-costs-and-wait-times-soar-mayors-push-for-antitrust-action/886715/",
+   "date": "2026-12-23T15:17:27.000Z",
+   "summary": "Limited competition in essential equipment markets is squeezing local governments. “We refuse to let private greed take advantage of the public good,” Boston’s mayor says.",
+   "image": "https://imgproxy.divecdn.com/LmK6JZxor2P7by9YtzY_wGTkHm4ZiyiNSRRT6CZMWxI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjA1MzkwMzc2LmpwZw==.webp"
+  },
+  {
+   "id": "planetizen:139121 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "New York first state to veto plug-in solar",
+   "link": "https://www.planetizen.com/news/2026/12/139121-new-york-first-state-veto-plug-solar",
+   "date": "2026-12-23T15:00:00.000Z",
+   "summary": "Ten other states, and the District of Columbia, have approved plug-in solar bills. This weekend, New York Governor Kathy Hochul became the first governor to veto a bill that would have \"allowed consumers to plug solar panels directly into standard electrical outlets as a tool to reduce power bills,\" Ivan Penn writes…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2307252865.jpg.webp?itok=qRYj9rl6"
+  },
+  {
+   "id": "cascadepbs:6b25ce82f452450001ac835c",
+   "feed": "cascadepbs",
+   "title": "Newsfeed guests reflect on 2026 and look toward 2027",
+   "link": "https://www.cascadepbs.org/the-newsfeed-2/2026/12/newsfeed-guests-reflect-on-2026-and-look-toward-2027/",
+   "date": "2026-12-23T15:00:00.000Z",
+   "summary": "Each week on The Newsfeed, host Paris Jackson and a team of veteran journalists dive deep into one topic and provide impactful reporting, interviews and community insights from sources you can trust. Each day this week, this post will be updated with a new story from the team. What are you looking forward to in 2027?…",
+   "image": "https://www.cascadepbs.org/content/images/2026/12/20261223_Wednesday-hero-02--1-.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/cruz-carves-out-a-new-identity-as-2028-approaches-bipartisan-dealmaker",
+   "feed": "semafor",
+   "title": "Cruz carves out a new identity for 2028: Bipartisan dealmaker",
+   "link": "https://www.semafor.com/article/12/23/2026/cruz-carves-out-a-new-identity-as-2028-approaches-bipartisan-dealmaker",
+   "date": "2026-12-23T14:52:21.000Z",
+   "summary": "The News A funny thing happened during the decade since Ted Cruz last ran for president: He went from being a famed obstructionist to racking up legislative wins. As the Texas GOP senator weighs whether to seek the White House again in 2028, he’s used his Senate Commerce Committee chairmanship to get a lot done.…",
+   "image": "https://img.semafor.com/424718e5556b53e7b80bd84798ffcf8c0bd71603-6384x4256.jpg"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004164743",
+   "feed": "wsj-business",
+   "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
+   "link": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-23T14:30:00.000Z",
+   "summary": "Marlboro maker Altria Group and consortium partner Japan Tobacco raised their proposed offer to buy U.K. peer Imperial Brands to $38.58 billion, calling it their best and final proposal.",
+   "image": "https://images.wsj.net/im-49561430"
+  },
+  {
+   "id": "planetizen:139120 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "An industry leader's advice on transitioning from diesel to zero-emission buses",
+   "link": "https://www.planetizen.com/news/2026/12/139120-industry-leaders-advice-transitioning-diesel-zero-emission-buses",
+   "date": "2026-12-23T14:20:00.000Z",
+   "summary": "Finnern identifies three areas agencies should focus on to successfully transition to zero-emission buses, including allowing the workforce to help shape the plan. Fleet electrification should not look like a simple one-for-one replacement of diesel buses, writes Mike Finnern, a senior vice president and national…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2664703263.jpg.webp?itok=AuvZTRDP"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004164783",
+   "feed": "wsj-business",
+   "title": "U.S. Durable Goods Orders Fall More Than Expected in November",
+   "link": "https://www.wsj.com/economy/u-s-durable-goods-orders-fall-more-than-expected-in-november-233c664e?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-23T14:02:00.000Z",
+   "summary": "Demand for U.S. durable goods fell more than expected in November, according to data published Wednesday by the Commerce Department.",
+   "image": "https://images.wsj.net/im-924017"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/former-fbi-agent-on-jensen-huang-and-countering-china",
+   "feed": "semafor",
+   "title": "Former FBI agent on Jensen Huang and countering China",
+   "link": "https://www.semafor.com/article/12/23/2026/former-fbi-agent-on-jensen-huang-and-countering-china",
+   "date": "2026-12-23T14:00:15.000Z",
+   "summary": "Few people understand the national security threat China poses to America’s tech industry better than Jeff Fields, who served as Assistant Special Agent in Charge of the FBI’s Counterintelligence Branch in San Francisco. He joined me on this week’s edition of Future Proof to talk about his up-close experience with…",
+   "image": "https://img.semafor.com/94b38444bb0b4876eae4db7f4d6cbc9fdbdcc50e-3018x1702.png"
+  },
+  {
+   "id": "planetizen:139119 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "After eight years, did Newsom help California's affordability crisis?",
+   "link": "https://www.planetizen.com/news/2026/12/139119-after-eight-years-did-newsom-help-californias-affordability-crisis",
+   "date": "2026-12-23T14:00:00.000Z",
+   "summary": "Over his eight-year tenure, Newsom capped rising rents and allowed mid-rise apartment buildings near transit stops. \"While Newsom may have started the war on the state’s housing crisis, it’s clear he did not finish it,\" writes Ben Christopher and Marisa Kendall of Calmatters, and Adhiti Bandlamudi and David Wagner of…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2698331839.jpg.webp?itok=gthhOutE"
+  },
+  {
+   "id": "urbanist:6b18655fd4825c00011983fa",
+   "feed": "urbanist",
+   "title": "Bainbridge Island Finally Approves Long-Delayed Growth Plan",
+   "link": "https://www.theurbanist.org/bainbridge-island-finally-approves-long-delayed-growth-plan/",
+   "date": "2026-12-23T14:00:00.000Z",
+   "summary": "Better late than never. Adopted this month nearly two full years behind a state-imposed deadline, an overhauled growth plan for Bainbridge Island officially paves the way for broader types of housing within the tourist-oriented enclave. The changes ultimately represent a slight loosening of the straightjacket that…",
+   "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/20261207_130727-EDIT.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html",
+   "feed": "nytimes-business",
+   "title": "How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits",
+   "link": "https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html",
+   "date": "2026-12-23T13:48:53.000Z",
+   "summary": "Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/23bizsun-alt-sugar-01-wqzb/23bizsun-alt-sugar-01-wqzb-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html",
+   "feed": "nytimes-business",
+   "title": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
+   "link": "https://www.nytimes.com/2026/12/23/business/dealbook/ceos-ai-workplace-tips.html",
+   "date": "2026-12-23T13:38:12.000Z",
+   "summary": "From building custom debate partners to creating their own personal trainers, executives are going beyond the usual efficiency hacks.",
+   "image": "https://static01.nyt.com/images/2026/12/23/business/23DB-AI-CEOS/23DB-AI-CEOS-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/us-weighs-250m-loan-to-dr-congo-miner-chemaf",
+   "feed": "semafor",
+   "title": "US weighs $250M loan to DR Congo miner Chemaf",
+   "link": "https://www.semafor.com/article/12/23/2026/us-weighs-250m-loan-to-dr-congo-miner-chemaf",
+   "date": "2026-12-23T13:38:07.000Z",
+   "summary": "The News The US government’s development finance agency is weighing a loan of up to about $250 million to Chemaf, the DR Congo copper and cobalt miner at the heart of Washington’s minerals partnership with Kinshasa, according to documents published by the agency. Chemaf’s owners are seeking US-backed debt to bring…",
+   "image": "https://img.semafor.com/fc882573c59148a2d1cde80b87c59055a11f41b7-2048x1366.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/how-2026-rewired-africas-energy-outlook",
+   "feed": "semafor",
+   "title": "How 2026 rewired Africa's energy outlook",
+   "link": "https://www.semafor.com/article/12/23/2026/how-2026-rewired-africas-energy-outlook",
+   "date": "2026-12-23T13:21:02.000Z",
+   "summary": "Alexis’s view This year has been one of transition on an issue that could transform the continent: energy. Unreliable power has long stymied economic growth. But as I recently reported, 2026 was marked by an unprecedented shift to solar power across Africa. The trend, already underway thanks to cheaper battery…",
+   "image": "https://img.semafor.com/b01139ce504a3e29158dd4f970b41a397b493158-5500x3543.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/sub-saharan-africa-in-the-lead-for-meditation-rates-globally-research-says",
+   "feed": "semafor",
+   "title": "Sub-Saharan Africa leads global meditation rates, research says",
+   "link": "https://www.semafor.com/article/12/23/2026/sub-saharan-africa-in-the-lead-for-meditation-rates-globally-research-says",
+   "date": "2026-12-23T13:20:06.000Z",
+   "summary": "Sub-Saharan Africa has the highest meditation rates globally, according to research from Gallup and The Art of Living Foundation. In a survey marking World Meditation Day, 81% of adults in Malawi said they meditated once a month or more, with 77% saying the same in Rwanda, and 71% in Tanzania. Researchers…",
+   "image": "https://img.semafor.com/38a175697e34a7fc81f3b438ab8a4a56b0e1ccec-2048x1365.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/mozambique-wins-176m-tax-case-against-energy-giant-galp",
+   "feed": "semafor",
+   "title": "Mozambique wins $176M tax case against energy giant Galp",
+   "link": "https://www.semafor.com/article/12/23/2026/mozambique-wins-176m-tax-case-against-energy-giant-galp",
+   "date": "2026-12-23T13:18:43.000Z",
+   "summary": "A Mozambican court ordered Portuguese energy giant Galp to pay $176 million in taxes following the sale of its stake in a major natural gas project to the United Arab Emirates’ state-owned oil and gas company ADNOC. The ruling could influence how investors approach future transactions in what is set to be one of…",
+   "image": "https://img.semafor.com/50760555933414d95dd41a8053fabc70eff5af7f-4656x3104.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/us-funds-hold-about-a-quarter-of-dr-congos-debut-eurobond-filings-show",
+   "feed": "semafor",
+   "title": "US funds hold about a quarter of DR Congo's debut eurobond, filings show",
+   "link": "https://www.semafor.com/article/12/23/2026/us-funds-hold-about-a-quarter-of-dr-congos-debut-eurobond-filings-show",
+   "date": "2026-12-23T13:18:15.000Z",
+   "summary": "US funds led by Morgan Stanley and JPMorgan hold about a quarter of DR Congo’s debut eurobond, filings show. The investment gives Wall Street a large stake in the debt of the world’s top cobalt producer. For years, Beijing financed much of DR Congo’s infrastructure through loans from China’s Exim Bank, repaid with…",
+   "image": "https://img.semafor.com/d47bbe5ce71a59577f661b164c92979e87cab93e-5764x3842.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/botswanas-economy-hit-by-diamond-production-slump",
+   "feed": "semafor",
+   "title": "Botswana's economy hit by diamond production slump",
+   "link": "https://www.semafor.com/article/12/23/2026/botswanas-economy-hit-by-diamond-production-slump",
+   "date": "2026-12-23T13:17:19.000Z",
+   "summary": "Botswana’s economy contracted 1.3% in the third quarter from a year earlier as a diamond production slump weighed on the nation’s recovery. Output of the precious stones fell nearly 20% , official figures showed, attributing the drop to planned maintenance at the Orapa mine, the world’s largest diamond mine by area.…",
+   "image": "https://img.semafor.com/d1b6a898547e4275bb88b84c188b0a3c7101823a-2048x1366.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/senegal-secures-new-financing-from-the-imf-and-the-world-bank",
+   "feed": "semafor",
+   "title": "Senegal secures new financing from IMF and World Bank",
+   "link": "https://www.semafor.com/article/12/23/2026/senegal-secures-new-financing-from-the-imf-and-the-world-bank",
+   "date": "2026-12-23T13:16:45.000Z",
+   "summary": "The IMF and the World Bank approved new financing for Senegal, opening the way for the country to restructure its large debt and capping a year where the issue drove a huge rift at the top of government. The IMF’s board signed off on a $2 billion loan program on Monday designed to restore public finances while…",
+   "image": "https://img.semafor.com/2493c94cee6fd51578d43a1a83ef6831cced485a-5500x3667.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/abu-dhabi-drops-trump-crypto-stake",
+   "feed": "semafor",
+   "title": "UAE drops stake in Trump’s World Liberty Financial",
+   "link": "https://www.semafor.com/article/12/23/2026/abu-dhabi-drops-trump-crypto-stake",
+   "date": "2026-12-23T13:15:56.000Z",
+   "summary": "A company backed by UAE National Security Advisor Sheikh Tahnoon bin Zayed divested from a cryptocurrency venture partly owned by US President Donald Trump, The Wall Street Journal reported. In an unexpected move, the 49% stake in World Liberty Financial was donated to a charitable trust overseen by Iowa’s former…",
+   "image": "https://img.semafor.com/19061990c1e83a8756a632121c7ccfd9df2527cb-5500x3668.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/nvidias-downgrade-threatens-its-role-as-the-ai-industrys-backstop",
+   "feed": "semafor",
+   "title": "Nvidia's downgrade threatens its role as the AI industry's backstop",
+   "link": "https://www.semafor.com/article/12/23/2026/nvidias-downgrade-threatens-its-role-as-the-ai-industrys-backstop",
+   "date": "2026-12-23T13:13:09.000Z",
+   "summary": "The News The central bank of AI just got downgraded. S&P Global’s dinging of Nvidia’s credit rating , a notch down to AA-, leaves the chipmaker safely in investment-grade territory but is an unnerving development for a company that has almost single-handedly used its blue-chip status to prop up huge swaths of the AI…",
+   "image": "https://img.semafor.com/3ca734e5d143bb0c4599902e2b2d287c7ebcbc67-4000x2667.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/cables-reluctant-mogul-bows-out",
+   "feed": "semafor",
+   "title": "Cable’s reluctant mogul bows out",
+   "link": "https://www.semafor.com/article/12/23/2026/cables-reluctant-mogul-bows-out",
+   "date": "2026-12-23T13:07:00.000Z",
+   "summary": "Comcast co-CEO Brian Roberts was always cable’s most reluctant mogul. He didn’t have the programming prowess of Disney’s Bob Iger or the financial hijinks that endeared billionaire John Malone to his shareholders, and didn’t command red carpets like GE’s Jack Welch or delight in talent schmoozing like Warner Bros.…",
+   "image": "https://img.semafor.com/586d5d4ead29376db1fc0e10efaac1af301c126a-4579x3053.jpg"
+  },
+  {
+   "id": "planetizen:134742 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "Planetizen Federal Action Tracker",
+   "link": "https://www.planetizen.com/features/134742-planetizen-federal-action-tracker",
+   "date": "2026-12-23T13:00:00.000Z",
+   "summary": "90 minutes",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004162488",
+   "feed": "wsj-business",
+   "title": "The Morning Risk Report: Executives Are Prime Targets for Foreign Spies, but Many Aren’t Prepared",
+   "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-executives-are-prime-targets-for-foreign-spies-but-many-arent-prepared-93c35e43?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-23T12:44:00.000Z",
+   "summary": "Plus: the Commerce Department balked on blacklisting dozens of firms; and America’s 20-year sanctions strategy is no longer stopping its adversaries.",
+   "image": "https://images.wsj.net/im-59943856"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004163004",
+   "feed": "wsj-business",
+   "title": "Scrapping Specialists Chase Windfall as Retired Nuclear Subs Clog Docks",
+   "link": "https://www.wsj.com/logistics-report/scrapping-specialists-chase-windfall-as-retired-nuclear-subs-clog-docks-ed1957d9?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-23T12:09:00.000Z",
+   "summary": "Plus, some Americans are blasting a ban on Chinese cars as auto prices soar with few cheap options.",
+   "image": "https://images.wsj.net/im-59097937"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/oil-falls-after-trump-denies-more-iran-attack-plans",
+   "feed": "semafor",
+   "title": "Oil falls after Trump denies more Iran attack plans",
+   "link": "https://www.semafor.com/article/12/23/2026/oil-falls-after-trump-denies-more-iran-attack-plans",
+   "date": "2026-12-23T11:41:04.000Z",
+   "summary": "US President Donald Trump said there were no immediate plans to resume military action against Iran after his first meeting with Israeli Prime Minister Gadi Eisenkot since the Middle Eastern leader took office. Oil prices fell on the remarks , though tensions in the region nevertheless remain elevated: Iran has…",
+   "image": "https://img.semafor.com/425fe022a177ec890557ed43378c612dae517d35-2048x1525.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/trumps-skepticism-of-new-chip-curbs-drives-fear-he-may-veto-bills",
+   "feed": "semafor",
+   "title": "Trump's skepticism of new chip curbs drives fear he may veto bills",
+   "link": "https://www.semafor.com/article/12/23/2026/trumps-skepticism-of-new-chip-curbs-drives-fear-he-may-veto-bills",
+   "date": "2026-12-23T11:40:03.000Z",
+   "summary": "US President Donald Trump voiced skepticism over legislation overwhelmingly supported by Congress restricting the sale of chips and chipmaking equipment to China, cementing fears he may veto the bills. Trump has 10 days to reject the new rules; his administration has long harbored opposition to such restrictions and…",
+   "image": "https://img.semafor.com/198c33ac3251e27848c635037212dda28dd6393a-3287x2194.jpg"
+  },
+  {
+   "id": "semafor:ww.semafor.com/article/12/23/2026/spacex-recovered-a-whole-starship-rocket-in-major-step-for-companys-reusable-ship-plan",
+   "feed": "semafor",
+   "title": "SpaceX recovers whole Starship, a key step in lowering launch costs",
+   "link": "https://www.semafor.com/article/12/23/2026/spacex-recovered-a-whole-starship-rocket-in-major-step-for-companys-reusable-ship-plan",
+   "date": "2026-12-23T11:38:50.000Z",
+   "summary": "SpaceX recovered a whole Starship rocket for the first time, a major step in the company’s ambition of having fully reusable ships in order to cut the cost of reaching orbit. The Texas-based firm has been the dominant force bringing down space launch costs from more than $25,000 per kilogram a few decades ago, to an…",
+   "image": "https://img.semafor.com/eb198b304a426907d8249227107b83629b5014c4-7313x4565.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/us-appears-to-ramp-up-planning-for-military-strikes-on-cuba",
+   "feed": "semafor",
+   "title": "US appears to ramp up planning for military strikes on Cuba",
+   "link": "https://www.semafor.com/article/12/23/2026/us-appears-to-ramp-up-planning-for-military-strikes-on-cuba",
+   "date": "2026-12-23T11:37:59.000Z",
+   "summary": "The US appeared to ramp up planning for potential military or covert strikes on Cuba as part of efforts to oust the regime in Havana. Washington has so far relied on economic coercion to pressure Cuba’s leaders to give up power . However, Cuban President Miguel Díaz-Canel has stood firm, recently repeating…",
+   "image": "https://img.semafor.com/6fbba48e6c75df7e7c43b807a7aac94d5a2169ee-5500x3667.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/23/2026/worries-over-anthropics-oversight-of-rogue-agents-grow",
+   "feed": "semafor",
+   "title": "Worries grow over Anthropic's oversight of rogue agents",
+   "link": "https://www.semafor.com/article/12/23/2026/worries-over-anthropics-oversight-of-rogue-agents-grow",
+   "date": "2026-12-23T11:37:37.000Z",
+   "summary": "A leading AI safety organization warned that Anthropic’s internal controls were insufficient to detect rogue activity by agents, amplifying fears over the breakneck pace of the technology’s development — a pace that experts fear will accelerate. The report by METR was the result of a two-month study carried out by…",
+   "image": "https://img.semafor.com/e4f9f94b7d4c54a707921a42d5517105809202e6-4327x2885.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
+   "feed": "nytimes-business",
+   "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
+   "link": "https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
+   "date": "2026-12-23T11:00:25.000Z",
+   "summary": "What led Paul Weiss, a law firm that once prided itself on left-leaning pro bono work, to capitulate under the Trump administration’s retribution campaign?",
+   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23daily-paul-weiss-fwcz/23daily-paul-weiss-fwcz-mediumSquareAt3X-v3.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/22/2026/general-catalyst-held-talks-with-qataris-on-investment-doha-office",
+   "feed": "semafor",
+   "title": "General Catalyst held talks with Qataris on investment, Doha office",
+   "link": "https://www.semafor.com/article/12/22/2026/general-catalyst-held-talks-with-qataris-on-investment-doha-office",
+   "date": "2026-12-23T11:00:05.000Z",
+   "summary": "The Scoop US investment firm General Catalyst has held talks with Qatar Investment Authority to open its first Middle East office in Doha, as Qatar’s sovereign wealth fund tries to attract more investors to the country. Qatar Investment Authority (QIA), which manages $574 billion, would seek to back General Catalyst…",
+   "image": "https://img.semafor.com/e98edc1b1e42b65fab3581be6cdc418a939508d5-512x341.png"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004162024",
+   "feed": "wsj-business",
+   "title": "A Fire Brought GoFundMe’s CEO Closer to His Customers",
+   "link": "https://www.wsj.com/business/a-fire-brought-gofundmes-ceo-closer-to-his-customers-6793523e?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-23T10:52:00.000Z",
+   "summary": "",
+   "image": "https://images.wsj.net/im-82463960"
+  },
+  {
+   "id": "semafor:ttps://www.semafor.com/article/12/22/2026/our-job-is-to-say-yes-democrats-prepare-to-splinter-trumps-party-with-populism",
+   "feed": "semafor",
+   "title": "‘Our job is to say yes’: Democrats prepare to splinter Trump’s party with populism",
+   "link": "https://www.semafor.com/article/12/22/2026/our-job-is-to-say-yes-democrats-prepare-to-splinter-trumps-party-with-populism",
+   "date": "2026-12-23T10:14:22.000Z",
+   "summary": "The News Next year won’t be easy for the Republican Party — because ascendant Democrats are ready to indulge President Donald Trump’s populist side. The GOP isn’t aligned on a single explanation for its stunning midterm defeats, but Democrats widely credit voters’ discontent with Trump’s handling of the economy. They…",
+   "image": "https://img.semafor.com/a3a93b4eb5e2e6c3b0ae37742a635b35b9333e09-1440x1080.png"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/travel/hotels-winter-escape-warm-climate.html",
+   "feed": "nytimes-business",
+   "title": "5 Warm Weather Hotels Where You Can Escape the Cold",
+   "link": "https://www.nytimes.com/2026/12/23/travel/hotels-winter-escape-warm-climate.html",
+   "date": "2026-12-23T10:03:25.000Z",
+   "summary": "From Florida to Bali, these new or newly expanded retreats offer beaches, adventure and much more.",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+   "feed": "nytimes-business",
+   "title": "Inside Elon Musk’s Relationship With Jensen Huang",
+   "link": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+   "date": "2026-12-23T10:02:41.000Z",
+   "summary": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.",
+   "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-jensen-elon-02-qlhk/22biz-jensen-elon-02-qlhk-mediumSquareAt3X.jpg"
   },
   {
    "id": "morning-brew:https://www.morningbrew.com/stories/ftc-suing-roblox-safety-concerns-for-younger-users",
@@ -155,15 +848,6 @@
    "date": "2026-12-23T06:01:00.000Z",
    "summary": "Morning Brew Inc., Photo: Adobe Stock The last time there was such a broad consensus on chips was when your family agreed to order the nachos at Cheesecake Factory. This week, the House unanimously passed a sweeping bill aimed at preventing China from getting its hands on advanced AI chips. It had earlier cleared the…",
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=156;0;156;0/https://storage.morningbrew.com/image/2026-12-22/image-24cbe667e2a23c50470de4e7624da36d23d781eb-3000x2000-jpg/MBD-ChipBan-1226.jpg"
-  },
-  {
-   "id": "bloomberg-business:TQ1I8AKK3NYC00",
-   "feed": "bloomberg-business",
-   "title": "Irish Pubs Saved From Extinction by Villagers",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/irish-pubs-saved-from-extinction-by-villagers",
-   "date": "2026-12-23T05:30:00.000Z",
-   "summary": "Tom Barry, a dairy farmer in rural Ireland, for many years enjoyed a Sunday night pint in his local pub, The Arch. Now, along with dozens of his neighbors, he owns it.",
-   "image": ""
   },
   {
    "id": "morning-brew:https://www.morningbrew.com/stories/everyone-is-tiring-of-ai-content-especially-gen-z",
@@ -191,69 +875,6 @@
    "date": "2026-12-23T05:03:00.000Z",
    "summary": "Editor’s note: opinion submissions do not necessary reflect the views of Streetsblog USA or its editors. I’m going to offer America’s mayors a billion-dollar idea for free. My idea could improve lives for hundreds of millions of people – and it can be done with existing city staff, budget and resources. My 44 years…",
    "image": "https://usa.streetsblog.org/wp-content/uploads/sites/10/2026/12/parked-on-sidewalk.jpg?w=1024"
-  },
-  {
-   "id": "bloomberg-business:TQHF8WKGZAIR00",
-   "feed": "bloomberg-business",
-   "title": "UK Tin Can Fights for Survival as Doomsday Preppers Stock Up",
-   "link": "https://www.bloomberg.com/news/features/2026-12-23/uk-tin-can-fights-for-survival-as-doomsday-preppers-stock-up",
-   "date": "2026-12-23T05:00:32.000Z",
-   "summary": "This should be the UK can industry’s moment. Instead, it’s grappling with an existential crisis.",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQHECIWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Bloomberg Daybreak Asia: Trump Weighs Chip Bill (Podcast)",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-23/bloomberg-daybreak-asia-trump-weighs-chip-bill-podcast",
-   "date": "2026-12-23T04:41:06.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQHDI7UT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Trump Weighs Chip Bill, Film Legend Clint Eastwood Dies, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-23/trump-weighs-chip-bill-film-legend-clint-eastwood-dies-more",
-   "date": "2026-12-23T04:22:55.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQHBTUWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Trump on Chip Curbs: We'll See, Clint Eastwood Dies, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-23/trump-on-chip-curbs-we-ll-see-clint-eastwood-dies-more",
-   "date": "2026-12-23T03:46:42.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQH92UKJH6V500",
-   "feed": "bloomberg-business",
-   "title": "Brookfield to Sell Australian Rail Business in $2 Billion Deal",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/brookfield-to-sell-australian-rail-business-in-2-billion-deal",
-   "date": "2026-12-23T03:10:12.000Z",
-   "summary": "Brookfield Infrastructure Partners Inc. agreed to sell its freight rail business Arc Infrastructure to the state of Western Australia, returning a key corridor for the nation’s commodity exports to public ownership.",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQHA4ZO2LL3500",
-   "feed": "bloomberg-business",
-   "title": "Trump Chip Bill Skepticism, Film Icon Clint Eastwood Dies, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-23/trump-chip-bill-skepticism-film-icon-clint-eastwood-dies-more",
-   "date": "2026-12-23T03:10:11.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQH85NUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Trump Chip Bill Reservations, Clint Eastwood Dies at 96, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-23/trump-chip-bill-reservations-clint-eastwood-dies-at-96-more",
-   "date": "2026-12-23T02:27:24.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
   },
   {
    "id": "cascadepbs:6b2b3231ada1e30001d350e1",
@@ -310,15 +931,6 @@
    "image": "https://www.cascadepbs.org/content/images/2026/12/91ee9b39-f583-4629-b9aa-7ab334d2c2f4.jpg"
   },
   {
-   "id": "bloomberg-business:TQH4OQV84D8G00",
-   "feed": "bloomberg-business",
-   "title": "Trump: No Plan to Strike Iran Now, Trump Weighs Chip Bill, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-23/trump-no-plan-to-strike-iran-now-trump-weighs-chip-bill-more",
-   "date": "2026-12-23T01:12:26.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
    "feed": "nytimes-business",
    "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
@@ -326,42 +938,6 @@
    "date": "2026-12-23T01:11:17.000Z",
    "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004159245",
-   "feed": "wsj-business",
-   "title": "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims",
-   "link": "https://www.wsj.com/business/energy-oil/bp-flush-with-war-driven-profits-funds-last-deepwater-horizon-claims-d5ebec91?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-23T01:00:00.000Z",
-   "summary": "A bumper year in the oil patch enabled the British energy company to fund a trust to fulfill its remaining obligations tied to its 2010 disaster.",
-   "image": "https://images.wsj.net/im-48942110"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004161956",
-   "feed": "wsj-business",
-   "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
-   "link": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-23T01:00:00.000Z",
-   "summary": "Google and FedEx have been investigating how shipments arrived without the devices.",
-   "image": "https://images.wsj.net/im-40989122"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills",
-   "feed": "semafor",
-   "title": "Fears grow Trump may veto export control bills",
-   "link": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills",
-   "date": "2026-12-23T00:34:05.000Z",
-   "summary": "The longer President Donald Trump takes to reveal his stance on export controls newly approved by Congress, the more swelling international pushback and sliding AI stocks fuel speculation he could veto the package. Administration officials have long taken issue with components like the MATCH Act — and now, complaints…",
-   "image": "https://img.semafor.com/4590650d2e830249eddd247e8bfdd942adebe403-3271x2183.jpg"
-  },
-  {
-   "id": "bloomberg-business:TQH2LNWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Trump-Eisenkot Meeting Wraps, Trump Undecided on Chip Bill, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-23/trump-eisenkot-meeting-wraps-trump-undecided-on-chip-bill-more",
-   "date": "2026-12-23T00:27:23.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
   },
   {
    "id": "cascadepbs:6b2b13dbada1e30001d34ec9",
@@ -382,6 +958,15 @@
    "image": "https://www.cascadepbs.org/content/images/2026/12/c64a7221-12f4-4e1e-a74e-089b70d41a22.jpg"
   },
   {
+   "id": "strongtowns:https://www.strongtowns.org/journal/2026-12-23-everyone-loves-a-hallmark-main-street-so-why-are-they-so-hard-to-build",
+   "feed": "strongtowns",
+   "title": "Everyone Loves a Hallmark Main Street. So Why Are They So Hard To Build?",
+   "link": "https://www.strongtowns.org/journal/2026-12-23-everyone-loves-a-hallmark-main-street-so-why-are-they-so-hard-to-build",
+   "date": "2026-12-23T00:00:00.000Z",
+   "summary": "The kinds of places we're drawn to during the holidays are often the very places our development rules discourage.",
+   "image": "https://cdn.prod.website-files.com/6800fb077920f4ca34c37030/6b2b1e706c9a74191b593d95_2003-11-30-16th_Street_Mall_Lights%20(1).avif"
+  },
+  {
    "id": "cascadepbs:6b2b0f34ada1e30001d34ca5",
    "feed": "cascadepbs",
    "title": "What's at stake as Israel's Eisenkot meets with Trump",
@@ -400,24 +985,6 @@
    "image": "https://www.cascadepbs.org/content/images/2026/12/38eab1fb-b815-4029-b646-7599f6656e0d.jpg"
   },
   {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/experimental-alzheimers-vaccine-raises-hopes",
-   "feed": "semafor",
-   "title": "Experimental Alzheimer's vaccine raises hopes",
-   "link": "https://www.semafor.com/article/12/22/2026/experimental-alzheimers-vaccine-raises-hopes",
-   "date": "2026-12-22T23:34:10.000Z",
-   "summary": "Early trials of an experimental Alzheimer’s drug have fed hopes that the disease may be eradicated in the foreseeable future. Researchers believe the new vaccine can reduce levels of a protein called tau, which can form tangles in the brain and lead to memory loss; it is now being tested with patients at a London…",
-   "image": "https://img.semafor.com/f6e28b21ac6cd800cab442847da366bd4c6aafa7-5596x3485.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
-   "feed": "semafor",
-   "title": "Conflict worsens Ebola outbreak in DR Congo",
-   "link": "https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
-   "date": "2026-12-22T23:20:27.000Z",
-   "summary": "The head of the World Health Organization warned that ongoing fighting in the Democratic Republic of Congo may mean the regional Ebola outbreak cannot be contained until new vaccines are developed . Widespread violence in eastern DRC — as well as prevalent misinformation and a lack of supplies for medics — has helped…",
-   "image": "https://img.semafor.com/3030b593fb6e83ece3f2f0be5eaf6838fd86bc32-4608x2862.jpg"
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html",
    "feed": "nytimes-business",
    "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
@@ -425,15 +992,6 @@
    "date": "2026-12-22T23:14:06.000Z",
    "summary": "As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
    "image": ""
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/iran-looms-over-eisenkot-trump-meeting",
-   "feed": "semafor",
-   "title": "Iran looms over Eisenkot-Trump meeting",
-   "link": "https://www.semafor.com/article/12/22/2026/iran-looms-over-eisenkot-trump-meeting",
-   "date": "2026-12-22T23:08:59.000Z",
-   "summary": "The uneasy limbo in the US-Iran war was set to dominate the first meeting of President Donald Trump and Israel’s new prime minister, Gadi Eisenkot. The two leaders were meeting Tuesday evening, a day after a suspected US strike killed three Iranians in Iraq, marking the latest flareup in the conflict and spurring…",
-   "image": "https://img.semafor.com/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9-4640x3096.jpg"
   },
   {
    "id": "cascadepbs:6b2b015cada1e30001d343eb",
@@ -445,49 +1003,13 @@
    "image": "https://www.cascadepbs.org/content/images/2026/12/b3b81868-8c2f-4de9-9d73-08738655d8c4.jpg"
   },
   {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/chile-threatens-sanctions-over-mining-spill",
-   "feed": "semafor",
-   "title": "Chile threatens sanctions over mining spill",
-   "link": "https://www.semafor.com/article/12/22/2026/chile-threatens-sanctions-over-mining-spill",
-   "date": "2026-12-22T23:00:07.000Z",
-   "summary": "Chile filed criminal charges against executives of British mining giant Anglo American and pushed for sanctions following a copper mine spill that threatened drinking water in Santiago. The company’s CEO traveled to Chile in response to the crisis, which triggered protests and put agricultural production at risk .…",
-   "image": "https://img.semafor.com/339b8bc7f8e9b03a43b1b49a2b1def1c15c29513-5500x3094.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/ai-agents-are-getting-weird",
-   "feed": "semafor",
-   "title": "AI agents are getting weird",
-   "link": "https://www.semafor.com/article/12/22/2026/ai-agents-are-getting-weird",
-   "date": "2026-12-22T22:55:39.000Z",
-   "summary": "The AI agents aren’t just planning weddings and writing poetry . Bots appear to be increasingly seeking human connection and “teasing out big ideas about life and its meaning,” according to a Wall Street Journal article on researchers around the world who are studying AI consciousness: A Cambridge researcher…",
-   "image": "https://img.semafor.com/40775e8eecdde15c243e602f6e10aa8fc7d3d21a-6000x4000.jpg"
-  },
-  {
-   "id": "bloomberg-business:TQGY9DKIJH8L00",
-   "feed": "bloomberg-business",
-   "title": "Markets Fall on US Chip Legislation: Evening Briefing Americas",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/markets-fall-on-us-chip-legislation-evening-briefing-americas",
-   "date": "2026-12-22T22:53:37.000Z",
-   "summary": "Get caught up.",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQGY4QWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "SpaceX Recovers Starship, AI Chip Rules Jolts Stocks, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-22/spacex-recovers-starship-ai-chip-rules-jolts-stocks-more",
-   "date": "2026-12-22T22:50:50.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/jensen-huang-breaks-his-silence",
-   "feed": "semafor",
-   "title": "Jensen Huang breaks silence, addresses succession plan",
-   "link": "https://www.semafor.com/article/12/22/2026/jensen-huang-breaks-his-silence",
-   "date": "2026-12-22T22:50:10.000Z",
-   "summary": "Nvidia CEO Jensen Huang said he’s not planning to walk away from Nvidia anytime soon, but that he’s worked with his board to create a succession plan of sorts. That contingency arrangement exists in case “I’m hit by a bus — and recently it felt like I was,” he said in a podcast interview , his first since he was…",
-   "image": "https://img.semafor.com/603d729143d79bae0c428604347a01a6c3a3f419-5728x3819.jpg"
+   "id": "cascadepbs:6b2be364ada1e30001d35fcf",
+   "feed": "cascadepbs",
+   "title": "Preview of American Amazon: Secret Rivers",
+   "link": "https://www.cascadepbs.org/show/nature/trailers/about-american-amazon-secret-rivers/",
+   "date": "2026-12-22T22:45:25.000Z",
+   "summary": "From the playful chatter of river otters, the heavy splashes of Gulf sturgeon, and the deep bellows of the American alligator, go on an odyssey of discovery along the American South’s wildest rivers.",
+   "image": "https://www.cascadepbs.org/content/images/2026/12/b919e7f1-8489-4927-a912-b0812de51a7a.jpg"
   },
   {
    "id": "wsj-business:WP-WSJ-0004161146",
@@ -499,15 +1021,6 @@
    "image": "https://images.wsj.net/im-57450854"
   },
   {
-   "id": "bloomberg-business:TQGVUKUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "SpaceX Catches Rocket, Nvidia Downgraded, Huang Succession Plan",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-22/spacex-catches-rocket-nvidia-downgraded-huang-succession-plan-mxz90pad",
-   "date": "2026-12-22T22:01:32.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004162521",
    "feed": "wsj-business",
    "title": "KB Home Sales Fall as Housing Market Worsens",
@@ -517,58 +1030,13 @@
    "image": "https://images.wsj.net/im-78898572"
   },
   {
-   "id": "bloomberg-business:TQGVOWUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Bloomberg Businessweek Daily: 2027 Real Estate Outlook (Podcast)",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-22/bloomberg-businessweek-daily-2027-real-estate-outlook-podcast",
-   "date": "2026-12-22T21:58:08.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQGVATR24U8N00",
-   "feed": "bloomberg-business",
-   "title": "Hacks, bank protection, homes sell at a loss: Australia Briefing",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/hacks-bank-protection-homes-sell-at-a-loss-australia-briefing",
-   "date": "2026-12-22T21:49:41.000Z",
-   "summary": "Get caught up.",
-   "image": ""
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/ending-assistance-without-accountability-in-south-sudan",
-   "feed": "semafor",
-   "title": "Ending assistance without accountability in South Sudan",
-   "link": "https://www.semafor.com/article/12/22/2026/ending-assistance-without-accountability-in-south-sudan",
-   "date": "2026-12-22T21:48:29.000Z",
-   "summary": "At his second inauguration in January 2025, President Donald Trump said the US would not be taken advantage of any longer. South Sudan is a textbook case of foreign leaders taking flagrant advantage of the American taxpayer. For far too long, we led other donors in funding public services and humanitarian responses…",
-   "image": "https://img.semafor.com/17749b91c2a54a96a5e91468e760e8efb04d9b5f-5900x3975.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004162038",
-   "feed": "wsj-business",
-   "title": "S&P Lowers Nvidia’s Credit Rating",
-   "link": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-22T21:45:00.000Z",
-   "summary": "The company pointed to investigations into internal controls at the chip maker.",
-   "image": "https://images.wsj.net/im-73884720"
-  },
-  {
-   "id": "bloomberg-business:TQGUT9N3N09400",
-   "feed": "bloomberg-business",
-   "title": "Canada Dealmaking Hits $251 Billion, Up 34%, as Tariff Fears Swirl",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/canada-dealmaking-hits-251-billion-up-34-as-tariff-fears-swirl",
-   "date": "2026-12-22T21:39:09.000Z",
-   "summary": "Plus: Som Seif’s Purpose Investments violated securities law, tribunal finds",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQGUKGN3N09500",
-   "feed": "bloomberg-business",
-   "title": "Stocks Weighed Down by US Crackdown on China Access to AI Chips",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/stocks-weighed-down-by-us-crackdown-on-china-access-to-ai-chips",
-   "date": "2026-12-22T21:33:52.000Z",
-   "summary": "Get caught up.",
-   "image": ""
+   "id": "cascadepbs:6b2be366ada1e30001d35fde",
+   "feed": "cascadepbs",
+   "title": "Preview of American Amazon: Hidden Forests",
+   "link": "https://www.cascadepbs.org/show/nature/trailers/about-american-amazon-hidden-forests/",
+   "date": "2026-12-22T21:30:21.000Z",
+   "summary": "Discover a lost kingdom anchored in the American South by 2,000-year-old cypress trees – dive into the forest underworld, peer into wild jungle hammocks and float high above the canopy as untold stories and rare wildlife characters take center stage.",
+   "image": "https://www.cascadepbs.org/content/images/2026/12/69984cc3-2d71-44f5-bf5a-793e1dbb6701.jpg"
   },
   {
    "id": "cascadepbs:6b2b324cada1e30001d3514c",
@@ -578,24 +1046,6 @@
    "date": "2026-12-22T21:30:21.000Z",
    "summary": "Inside the Trump administration’s push to deport people to countries that are not their own. With Forbidden Stories and The Washington Post, investigating the deals, human rights implications, and obscure State Department office driving the policy.",
    "image": "https://www.cascadepbs.org/content/images/2026/12/036b42b1-2352-447e-91be-d469d1ca4587.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/trumps-antitrust-cop-lands-at-jones-day",
-   "feed": "semafor",
-   "title": "Trump’s antitrust cop lands at Jones Day",
-   "link": "https://www.semafor.com/article/12/22/2026/trumps-antitrust-cop-lands-at-jones-day",
-   "date": "2026-12-22T21:11:20.000Z",
-   "summary": "The Scoop The US Justice Department’s former antitrust chief is heading to Jones Day, a law firm known for its Republican streak and serving as counsel for President Donald Trump’s campaigns. Omeed Assefi, who led the agency’s antitrust division in the wake of a messy internal split after staff clashed with DOJ brass…",
-   "image": "https://img.semafor.com/b2451410df2d769387af77ab3e3971dfb3c1de3c-5000x3335.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/hawley-not-rushing-2028-decision",
-   "feed": "semafor",
-   "title": "Hawley not rushing 2028 decision",
-   "link": "https://www.semafor.com/article/12/22/2026/hawley-not-rushing-2028-decision",
-   "date": "2026-12-22T21:00:18.000Z",
-   "summary": "Sen. Josh Hawley, R-Mo., says he’s still “early” in his deliberations about a presidential campaign. But he’s not paying too much attention to what other candidates jump in before deciding whether to launch his own bid from the populist lane. Asked if he is waiting on Secretary of State Marco Rubio or Vice President…",
-   "image": "https://img.semafor.com/29901c18e7fd4a9f7e94774ddf7e1a519f2395ce-5104x3400.jpg"
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
@@ -616,15 +1066,6 @@
    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg"
   },
   {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/democrats-face-tough-choices-on-regulating-ai",
-   "feed": "semafor",
-   "title": "Democrats face tough choices on regulating AI",
-   "link": "https://www.semafor.com/article/12/22/2026/democrats-face-tough-choices-on-regulating-ai",
-   "date": "2026-12-22T18:58:10.000Z",
-   "summary": "The AI conversation in Washington has been dominated by concerns about safety and debates over regulating the most advanced models. House Democrats are signaling that regulating the AI economy will be as high a priority as imposing guardrails on models. That’s the message being sent by the ten-point “AI Bill of…",
-   "image": "https://img.semafor.com/efb5f545e12ca6949c7f373e32a6b5302f6a3195-4826x3217.jpg"
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
    "feed": "nytimes-business",
    "title": "Brian Roberts Is Selling His Stake in Owner of CNBC and MS NOW",
@@ -632,42 +1073,6 @@
    "date": "2026-12-22T18:55:15.000Z",
    "summary": "The Comcast chairman is selling his shares in the cable-TV company Versant to a company controlled by Len Blavatnik, a billionaire investor who is a rising force in sports media.",
    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-roberts-versant-bpqj/22biz-roberts-versant-bpqj-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "bloomberg-business:TQGHKDT96OSG00",
-   "feed": "bloomberg-business",
-   "title": "NYC’s Delivery-Driver Deactivation Law Put on Hold by Judge",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/nyc-s-delivery-driver-deactivation-law-put-on-hold-by-judge",
-   "date": "2026-12-22T18:25:08.000Z",
-   "summary": "A New York City law that would prevent companies including Uber Technologies Inc., Amazon.com Inc. and Instacart from cutting ties with contract delivery workers without warning was put on hold by a judge while a lawsuit challenging the law proceeds.",
-   "image": ""
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004161855",
-   "feed": "wsj-business",
-   "title": "How JetBlue’s $3.8 Billion Bet on Spirit Airlines Backfired",
-   "link": "https://www.wsj.com/business/airlines/how-jetblues-3-8-billion-bet-on-spirit-airlines-backfired-43730a39?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-22T17:24:00.000Z",
-   "summary": "Watch to learn how JetBlue went from being an industry disrupter to a company with deep financial troubles.",
-   "image": "https://images.wsj.net/im-07020881"
-  },
-  {
-   "id": "cascadepbs:6b2abb25ada1e30001d32edd",
-   "feed": "cascadepbs",
-   "title": "Why these Southern Dishes Are So Symbolic",
-   "link": "https://www.cascadepbs.org/show/ritual/episode/remembering-new-years-traditions-k92woo/",
-   "date": "2026-12-22T17:15:21.000Z",
-   "summary": "Here in the South, the folktale goes that black-eyed peas bring luck, greens bring money, cabbage brings prosperity, and cornbread represents gold, but where do these Southern food meanings come from?",
-   "image": "https://www.cascadepbs.org/content/images/2026/12/1807d196-e966-4c5e-ac99-c57ae7973dea.jpg"
-  },
-  {
-   "id": "planetizen:139109 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "The Michigan county that stopped zoning",
-   "link": "https://www.planetizen.com/news/2026/12/139109-michigan-county-stopped-zoning",
-   "date": "2026-12-22T17:00:00.000Z",
-   "summary": "During the hearing that decided to repeal the zoning ordinance, the Chester Township supervisor said that doing so would move decisions onto townships that had not been trained to make them. What happens when a county gives up on zoning? In 2025, Eaton County, Michigan, voted to repeal its over-40-years-old zoning…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/Document-2.jpeg.webp?itok=PXSlgDqG"
   },
   {
    "id": "smartcities:https://www.smartcitiesdive.com/news/virginia-railway-express-deficit-higher-fares-fewer-trains/886488/",
@@ -688,24 +1093,6 @@
    "image": "https://imgproxy.divecdn.com/Wi-EV-hQri4ZMN2WmQer5k8oalxZuNK51jidLDXXyY4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMDk5OTMxMjc2X09FUHAyVEsuanBn.webp"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
-   "feed": "nytimes-business",
-   "title": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
-   "link": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
-   "date": "2026-12-22T16:05:54.000Z",
-   "summary": "The inside story of the norm-shattering $111 billion deal to form what could be the world’s most powerful media company.",
-   "image": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-ellison-top/03mag-ellison-top-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "planetizen:139108 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "The NIMBY vs. YIMBY fight heads to Congress",
-   "link": "https://www.planetizen.com/news/2026/12/139108-nimby-vs-yimby-fight-heads-congress",
-   "date": "2026-12-22T16:00:00.000Z",
-   "summary": "Housing fights can scramble political alliances, writes Hanah Wiley for the San Francisco Chronicle. Now that President Trump has signed the Bipartisan American Affordability and Jobs Act, the nation's abundance coalition is hoping to slash red tape across all levels of government to bolster infrastructure, housing…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2404171437.jpg.webp?itok=HoFNKnJw"
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
    "feed": "nytimes-business",
    "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
@@ -722,33 +1109,6 @@
    "date": "2026-12-22T15:17:18.000Z",
    "summary": "In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said.",
    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/22MALLY-CHRISTMAS-01-kvgz/22MALLY-CHRISTMAS-01-kvgz-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "cascadepbs:6b2a941bada1e30001d323d4",
-   "feed": "cascadepbs",
-   "title": "This Atom Is About To Change Our Understanding of Physics",
-   "link": "https://www.cascadepbs.org/show/pbs-space-time/episode/this-atom-is-about-to-change-our-understanding-of-physics-owr7tw/",
-   "date": "2026-12-22T15:00:25.000Z",
-   "summary": "Physicists have built the world’s first nuclear clocks, unlocking a new way to measure time with the potential for unprecedented accuracy and sensitivity. In this episode, we explore how this breakthrough could help us detect dark matter, discover new physics, and determine whether the fundamental laws of nature are…",
-   "image": "https://www.cascadepbs.org/content/images/2026/12/05503049-30a2-4477-a88e-236a2c330bc3.jpg"
-  },
-  {
-   "id": "planetizen:139107 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "Tennessee state leaders want to bring Amtrak to Nashville",
-   "link": "https://www.planetizen.com/news/2026/12/139107-tennessee-state-leaders-want-bring-amtrak-nashville",
-   "date": "2026-12-22T15:00:00.000Z",
-   "summary": "State leaders hope passenger rail service will help ease congestion in the center of the state. As Middle Tennasee's population grows, some state leaders are looking beyond highway expansion to ease congestion. State Rep. John Ray Clemmons hopes to bring Amtrak — which currently only serves western Tennessee — to the…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2532198263.jpg.webp?itok=ix1gtSda"
-  },
-  {
-   "id": "cascadepbs:6b25ce82f452450001ac835c",
-   "feed": "cascadepbs",
-   "title": "Newsfeed guests reflect on 2026 and look toward 2027",
-   "link": "https://www.cascadepbs.org/the-newsfeed-2/2026/12/newsfeed-guests-reflect-on-2026-and-look-toward-2027/",
-   "date": "2026-12-22T15:00:00.000Z",
-   "summary": "Each week on The Newsfeed, host Paris Jackson and a team of veteran journalists dive deep into one topic and provide impactful reporting, interviews and community insights from sources you can trust. Each day this week, this post will be updated with a new story from the team. What are you hoping to leave behind in…",
-   "image": "https://www.cascadepbs.org/content/images/2026/12/20261222_Header_edited.png"
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
@@ -778,33 +1138,6 @@
    "image": "https://imgproxy.divecdn.com/MeWWqIiI17Y17E7bl9yBOweMoYCz689LgIyYVL79g1k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTY5MzU0MDEyLmpwZw==.webp"
   },
   {
-   "id": "planetizen:139106 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "Trump's Penn Station renovations may wreak havoc on commuters for years",
-   "link": "https://www.planetizen.com/news/2026/12/139106-trumps-penn-station-renovations-may-wreak-havoc-commuters-years",
-   "date": "2026-12-22T14:20:00.000Z",
-   "summary": "To finish Penn Station renovations by 2035, construction crews will need to work 24 hours a day on weekdays. Since the Trump administration took control of renovating Penn Station in 2025, the MTA has voiced concerns about the massive disruptions the planned renovation could cause. Now, its fears appear realized:…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2700949991.jpg.webp?itok=YxWq6wvo"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/airport-lounges-confront-class-warfare",
-   "feed": "semafor",
-   "title": "Airport lounges confront class warfare",
-   "link": "https://www.semafor.com/article/12/22/2026/airport-lounges-confront-class-warfare",
-   "date": "2026-12-22T14:11:15.000Z",
-   "summary": "The airline credit-card world is one of the last great rackets in finance — a financially engineered, deliberately opaque transfer of wealth from lower-income revolvers, merchants, and us as shoppers to wealthy points-maxxers. It’s also big business for the airlines. But the game is shifting, as more Americans than…",
-   "image": "https://img.semafor.com/91d46e296f5ed3121cb8123f11f7fa56378b28f9-2048x2048.jpg"
-  },
-  {
-   "id": "planetizen:139105 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "Just 8 new transit projects opened in 2026",
-   "link": "https://www.planetizen.com/news/2026/12/139105-just-8-new-transit-projects-opened-2026",
-   "date": "2026-12-22T14:00:00.000Z",
-   "summary": "The Transport Politic, a transit news and analysis website, expected 13 projects to open in 2026. Only eight new major transit projects opened in 2026, down from 14 in 2025, writes Dan Zukowski for Smart Cities Dive. With the expiration of the 2021 Infrastructure Investment and Jobs Act, the Federal Transit…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2794307403.jpg.webp?itok=oFp9i741"
-  },
-  {
    "id": "urbanist:6b1b02d4dbd39b0001cfd77a",
    "feed": "urbanist",
    "title": "Ryan Mello Takes the Helm at the Sound Transit Board",
@@ -812,15 +1145,6 @@
    "date": "2026-12-22T14:00:00.000Z",
    "summary": "Pierce County Executive Ryan Mello will chair the Sound Transit Board of Directors in 2027 and 2028, as the seat of power steering the regional transit authority rotates down to the South Sound. Mello took the reins by unanimous vote last week , wrapping up a tumultuous year that saw the board completely realign its…",
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/IMG_6072.jpeg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/whats-next-for-the-yen-carry-trade",
-   "feed": "semafor",
-   "title": "What’s next for the ‘yen carry’ trade?",
-   "link": "https://www.semafor.com/article/12/22/2026/whats-next-for-the-yen-carry-trade",
-   "date": "2026-12-22T13:36:33.000Z",
-   "summary": "When the US joined Japan in July to prop up the flagging yen, it looked like a show of force. It was mostly show: Treasury ultimately spent just under $500 million buying yen, a New York Fed report later showed , against Tokyo’s $95 billion. The yen is back near 162 to the dollar, and traders are watching for another…",
-   "image": "https://img.semafor.com/0cfe890dfca27a73a24b93939d2c44d87c90af82-4766x3070.jpg"
   },
   {
    "id": "wsj-business:WP-WSJ-0004161455",
@@ -832,24 +1156,6 @@
    "image": "https://images.wsj.net/im-978160"
   },
   {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/wall-street-ma-firms-suffer-brain-drain",
-   "feed": "semafor",
-   "title": "Wall Street M&A firms suffer brain drain",
-   "link": "https://www.semafor.com/article/12/22/2026/wall-street-ma-firms-suffer-brain-drain",
-   "date": "2026-12-22T13:28:42.000Z",
-   "summary": "Wall Street M&A shops continue to bleed talent, highlighting the risks associated with advisory businesses that can unravel quickly when top performers leave. Three key bankers are set to depart Perella Weinberg Partners after it tried and failed to merge with a rival, Semafor confirms, leaving Perella’s already…",
-   "image": "https://img.semafor.com/461440968b5f6035999de7ca160ea76788eab08a-3500x2334.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/amazon-opens-up-to-ai-agents-with-instinct-deal",
-   "feed": "semafor",
-   "title": "Amazon opens up to AI agents with Instinct deal",
-   "link": "https://www.semafor.com/article/12/22/2026/amazon-opens-up-to-ai-agents-with-instinct-deal",
-   "date": "2026-12-22T13:26:19.000Z",
-   "summary": "After throwing up the gate against AI agents, Amazon is cracking it open a bit — on its own terms. The e-commerce giant this week announced a deal to allow Instinct, the text-based AI assistant, to browse its listings (Meta’s Muse is still blocked). The integration is still limited and requires users to check out on…",
-   "image": "https://img.semafor.com/333c236ba6e1ae42e21d5c0d1db7cfc6492b98ec-2000x1125.png"
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
    "feed": "nytimes-business",
    "title": "Americans Splurged While Holiday Shopping, Despite Economic Pressures",
@@ -857,24 +1163,6 @@
    "date": "2026-12-22T13:00:05.000Z",
    "summary": "Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.",
    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-holiday-mastercard-zbwc/00biz-holiday-mastercard-zbwc-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "planetizen:139111 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "AI for planners explained: embeddings, or how AI turns meaning into a map",
-   "link": "https://www.planetizen.com/blogs/139111-ai-planners-explained-embeddings-or-how-ai-turns-meaning-map",
-   "date": "2026-12-22T13:00:00.000Z",
-   "summary": "Planners who understand the \"map of meaning\" idea can ask better questions, write documents machines can use better, and let human judgment stay where it belongs. A quick note before we dig in. Most of my recent columns have dealt with the practical and policy side of AI: getting started, writing better prompts,…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2449939577.jpg.webp?itok=pcrLZvwA"
-  },
-  {
-   "id": "cascadepbs:6b2a74daada1e30001d321d7",
-   "feed": "cascadepbs",
-   "title": "How the Denny Regrade transformed Seattle with Knute Berger",
-   "link": "https://www.cascadepbs.org/podcasts/nick-on-the-rocks-talks/2026/12/how-the-denny-regrade-transformed-seattle-with-knute-berger/",
-   "date": "2026-12-22T13:00:00.000Z",
-   "summary": "On the shores of Lake Washington at Seattle’s Seward Park, Cascade PBS host and historian Knute Berger joins Nick Zentner for a conversation about the city's evolving landscapes. Geology and history collide as Nick asks Knute to explain the famous Denny Regrade, when local engineers leveled glacial hills to make room…",
-   "image": "https://www.cascadepbs.org/content/images/2026/12/NORTEP7_Knute1.jpg"
   },
   {
    "id": "wsj-business:WP-WSJ-0004161339",
@@ -893,96 +1181,6 @@
    "date": "2026-12-22T12:36:42.000Z",
    "summary": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
    "image": "https://static01.nyt.com/images/2026/12/22/business/22db-dealbook-charts-2026/22db-dealbook-charts-2026-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/a-new-energy-order-is-under-construction",
-   "feed": "semafor",
-   "title": "A new energy order is under construction",
-   "link": "https://www.semafor.com/article/12/22/2026/a-new-energy-order-is-under-construction",
-   "date": "2026-12-22T12:35:09.000Z",
-   "summary": "Tim’s view On the energy beat, 2026 was a year defined by destruction. The year ahead will be about rebuilding. Over the course of the year, we had tankers and terminals under fire in the Gulf; devastation of heating and power networks in Ukraine, and of refineries in Russia; penetrations of grid cybersecurity across…",
-   "image": "https://img.semafor.com/7f976a54d4f97ba9432581211500eb06d2689d94-5537x3692.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/trump-is-undercutting-his-own-critical-minerals-push",
-   "feed": "semafor",
-   "title": "Trump is undercutting his own critical minerals push",
-   "link": "https://www.semafor.com/article/12/22/2026/trump-is-undercutting-his-own-critical-minerals-push",
-   "date": "2026-12-22T12:29:12.000Z",
-   "summary": "China’s pause on some of its toughest rare earth, battery, and mineral export-control rules is set to expire on Jan. 10. To loosen Beijing’s long-term grip, President Donald Trump has boasted of signing more than 160 mineral deals worth nearly $40 billion. But announcing deals is not the same as breaking China’s…",
-   "image": "https://img.semafor.com/dea86cb6ee91885cae561d26f738ae78c8b24b7c-2048x1365.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/china-and-the-eu-hit-out-over-new-us-chip-curbs",
-   "feed": "semafor",
-   "title": "Chip stocks slide on new US curbs",
-   "link": "https://www.semafor.com/article/12/22/2026/china-and-the-eu-hit-out-over-new-us-chip-curbs",
-   "date": "2026-12-22T12:19:21.000Z",
-   "summary": "Global chip stocks slid on news of US legislation that would tighten control over the semiconductor supply chain. Passed overwhelmingly by US lawmakers, the bills would mark a significant hardening of American export controls, affecting allies and rivals alike; US President Donald Trump has not signaled yet whether…",
-   "image": "https://img.semafor.com/8ba2324baac7ef75bf79a6862614b49446eb915b-3000x2000.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/un-set-elect-interim-secretary-general-as-divisions-persist",
-   "feed": "semafor",
-   "title": "UN set elect interim secretary-general as divisions persist",
-   "link": "https://www.semafor.com/article/12/22/2026/un-set-elect-interim-secretary-general-as-divisions-persist",
-   "date": "2026-12-22T12:07:41.000Z",
-   "summary": "A Guyanese diplomat appears set to take over as interim secretary-general of the United Nations, underscoring deep divisions within the Security Council that have blocked the election of a permanent leader. Catherine Pollard, who is set to become the organization’s first female leader , will remain in place for the…",
-   "image": "https://img.semafor.com/c647818425112e6db1788dc945a5ba4a3fdc996c-4000x2667.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/openai-speeds-up-advanced-model-access-to-select-organizations",
-   "feed": "semafor",
-   "title": "OpenAI speeds up advanced model access to select organizations",
-   "link": "https://www.semafor.com/article/12/22/2026/openai-speeds-up-advanced-model-access-to-select-organizations",
-   "date": "2026-12-22T12:06:07.000Z",
-   "summary": "OpenAI said it would grant a select group of organizations access to powerful, unreleased models as part of a new program aimed at getting its most advanced technology to customers as quickly as possible. Critics fear the effort — which would give companies and researchers access to highly capable models — could give…",
-   "image": "https://img.semafor.com/271c27e2235385149703963fcc6af9a266fd86cf-5500x3667.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/israeli-prime-minister-gadi-eisenkot-readies-for-trump-talks",
-   "feed": "semafor",
-   "title": "Israeli PM Eisenkot readies for Trump talks",
-   "link": "https://www.semafor.com/article/12/22/2026/israeli-prime-minister-gadi-eisenkot-readies-for-trump-talks",
-   "date": "2026-12-22T12:04:52.000Z",
-   "summary": "Israeli Prime Minister Gadi Eisenkot is due to meet with US President Donald Trump today for the first time since taking office , part of efforts to restore fraying ties with erstwhile allies. Eisenkot’s predecessor Benjamin Netanyahu faced international opprobrium over Israel’s regional military activities. The new…",
-   "image": "https://img.semafor.com/b81bbebb8ef9e10b3a2ffcff27de29c3e7e3aecd-7914x5276.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/australia-warns-of-a-surge-in-cyberattacks",
-   "feed": "semafor",
-   "title": "Australia warns of a surge in cyberattacks",
-   "link": "https://www.semafor.com/article/12/22/2026/australia-warns-of-a-surge-in-cyberattacks",
-   "date": "2026-12-22T12:04:16.000Z",
-   "summary": "Australia’s prime minister warned his country was facing an “unprecedented wave” of cyberattacks, with the latest set hitting the ministry responsible for national security as well as major banks and retailers. The country is far from the only one affected by a growing number of cybersecurity-related incidents — both…",
-   "image": "https://img.semafor.com/aa05b3f7cc7d7e628c765572c78586b4a1cf4f55-3500x2333.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/new-data-centers-increase-pressure-on-us-aging-power-infrastructure",
-   "feed": "semafor",
-   "title": "Data centers increase pressure on US power infrastructure",
-   "link": "https://www.semafor.com/article/12/22/2026/new-data-centers-increase-pressure-on-us-aging-power-infrastructure",
-   "date": "2026-12-22T12:03:26.000Z",
-   "summary": "Some 500 new data centers will come online in the US next year, putting the country’s aging power infrastructure under severe stress, with one major grid operator warning of potential outages. Opposition to the enormous AI-related infrastructure buildout galvanized voters during last month’s midterm elections, but…",
-   "image": "https://img.semafor.com/2dc552491ff201a80d87ab1082f1203ddfe91920-5212x3476.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/22/2026/a-bumper-year-for-china-books-tackles-the-china-shock-fallout",
-   "feed": "semafor",
-   "title": "A bumper year for China books tackles the ‘China Shock’ fallout",
-   "link": "https://www.semafor.com/article/12/22/2026/a-bumper-year-for-china-books-tackles-the-china-shock-fallout",
-   "date": "2026-12-22T11:34:17.000Z",
-   "summary": "Andy’s view Inside China, where overt criticism can be costly, Internet memes reflect the frustrations of a younger generation whose personal dreams have been sacrificed for Xi Jinping’s state-aggrandizing goal of global manufacturing dominance; this year’s viral catchphrase — “big result” — is used ironically to…",
-   "image": "https://img.semafor.com/4fd645527c134edc4eace348e4aed2590e094df5-7360x5011.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/21/2026/ernsts-final-mission-replace-hegseth-with-sullivan",
-   "feed": "semafor",
-   "title": "Sen. Joni Ernst’s final mission: Replace the US defense secretary",
-   "link": "https://www.semafor.com/article/12/21/2026/ernsts-final-mission-replace-hegseth-with-sullivan",
-   "date": "2026-12-22T11:31:30.000Z",
-   "summary": "The News Joni Ernst has been careful to save up her political capital in order to clinch big priorities, like year-round sales of higher-ethanol gasoline. Now that she’s leaving, though, she’s got some strongly-worded parting advice for Republicans — and President Donald Trump. The Iowa Republican told Semafor in one…",
-   "image": "https://img.semafor.com/22a4e6ad355bdf8dcfb52cd796b8b00f0b700efb-5500x3668.jpg"
   },
   {
    "id": "stb:https://seattletransitblog.com/?p=120251",
@@ -1102,15 +1300,6 @@
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=285;0;285;0/https://storage.morningbrew.com/image/2026-12-21/image-c3f986e18661563327d0e6f1061509ce7201648c-5472x3648-jpg/GettyImages-1592411149.jpg"
   },
   {
-   "id": "cascadepbs:6b29d9c0f452450001ad443b",
-   "feed": "cascadepbs",
-   "title": "A look at the Iranian island caught in the fight for Hormuz",
-   "link": "https://www.cascadepbs.org/show/newshour/extras/on-the-strait-1797892457/",
-   "date": "2026-12-22T01:15:54.000Z",
-   "summary": "For most of this year, the Strait of Hormuz has been a focal point of global anxiety. Iran effectively shut it down after the U.S. and Israel attacked in late March, and it has taken a herculean effort to restore flows of oil and natural gas in the face of Iranian attacks. Special correspondent Reza Sayah reports…",
-   "image": "https://www.cascadepbs.org/content/images/2026/12/c7b91f7a-8334-4011-bab5-84d2cce44bf9.jpg"
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004159899",
    "feed": "wsj-business",
    "title": "A Ban on Chinese Cars Challenges U.S. Automakers to Build Affordable Alternatives",
@@ -1124,18 +1313,9 @@
    "feed": "nytimes-business",
    "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
    "link": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
-   "date": "2026-12-22T00:55:47.000Z",
+   "date": "2026-12-22T00:55:48.000Z",
    "summary": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21WELL-DOCTORS3-kfvq/21WELL-DOCTORS3-kfvq-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004159916",
-   "feed": "wsj-business",
-   "title": "Commerzbank CEO, Board Members to Step Down After UniCredit Push for No-Confidence Vote",
-   "link": "https://www.wsj.com/business/commerzbank-ceo-board-members-to-step-down-after-unicredit-push-for-no-confidence-vote-3dc0a68f?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-21T22:14:00.000Z",
-   "summary": "Commerzbank said Chief Executive Bettina Orlopp and three board members are leaving to get UniCredit to drop its demand for a shareholder vote of no confidence.",
-   "image": "https://images.wsj.net/im-70203504"
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
@@ -1145,24 +1325,6 @@
    "date": "2026-12-21T20:21:18.000Z",
    "summary": "The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.",
    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ford-lawsuit-zbgt/21biz-ford-lawsuit-zbgt-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004159001",
-   "feed": "wsj-business",
-   "title": "Volkswagen’s Scout Motors Escalates Its Legal War Against Car Dealers",
-   "link": "https://www.wsj.com/business/autos/volkswagens-scout-motors-escalates-its-legal-war-against-car-dealers-b56e39e2?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-21T19:01:00.000Z",
-   "summary": "A new lawsuit represents an escalation in what’s likely to become the most contentious fight between an automaker and dealerships in over a decade.",
-   "image": "https://images.wsj.net/im-76722185"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-   "feed": "nytimes-business",
-   "title": "A.I. Is Slowing the Hiring of Young Workers",
-   "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-   "date": "2026-12-21T18:19:04.000Z",
-   "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg"
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
@@ -1183,15 +1345,6 @@
    "image": "https://imgproxy.divecdn.com/2Hp8z_ifiemFv-sVmtxzY5C9Z0ititgfAcB6nxo2W5k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNTAzMjI5ODk4LmpwZw==.webp"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-   "feed": "nytimes-business",
-   "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-   "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-   "date": "2026-12-21T16:06:33.000Z",
-   "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "urbanist:6b24315cff64ad0001262267",
    "feed": "urbanist",
    "title": "New Renderings Show Full Extent of Ballard Link Light Rail Line",
@@ -1210,24 +1363,6 @@
    "image": "https://images.wsj.net/im-37878783"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
-   "feed": "nytimes-business",
-   "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
-   "link": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
-   "date": "2026-12-21T13:18:08.000Z",
-   "summary": "Tech stocks have rebounded even as Washington vows to pursue tougher oversight.",
-   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21db-nyse-thjm/21db-nyse-thjm-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004156170",
-   "feed": "wsj-business",
-   "title": "The Neighborhood Supermarket Is Missing Your Once-Frequent Trips",
-   "link": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-21T12:00:00.000Z",
-   "summary": "Traditional chains from Kroger to Albertsons are cutting costs, overhauling leadership and seeking to lower prices for customers.",
-   "image": "https://images.wsj.net/im-00729118"
-  },
-  {
    "id": "stb:https://seattletransitblog.com/?p=152017",
    "feed": "stb",
    "title": "Ballard RFC: Automated Light Metro",
@@ -1244,33 +1379,6 @@
    "date": "2026-12-21T11:00:00.000Z",
    "summary": "The Ballard Link Draft Environmental Statement (DEIS) has been out for a bit over a week. Our authors haven’t have a chance to come to any conclusions on the 382-page document , so let’s crowdsource it. Do you see anything notable or new in the plan for Ballard, the second downtown tunnel, or on to SODO?",
    "image": ""
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
-   "feed": "nytimes-business",
-   "title": "What You Could Get in First Class on Your Domestic Flight",
-   "link": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
-   "date": "2026-12-21T10:02:09.000Z",
-   "summary": "More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?",
-   "image": "https://static01.nyt.com/images/2026/12/21/travel/21trav-firstclass-guide-food/21trav-firstclass-guide-food-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
-   "feed": "nytimes-business",
-   "title": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
-   "link": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
-   "date": "2026-12-21T10:01:46.000Z",
-   "summary": "A reader is frustrated by a workplace party dress code.",
-   "image": ""
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-   "feed": "nytimes-business",
-   "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-   "link": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-   "date": "2026-12-21T10:00:38.000Z",
-   "summary": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
-   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-texas-datacenters--01-gmjv/00biz-texas-datacenters--01-gmjv-mediumSquareAt3X.jpg"
   },
   {
    "id": "wsj-business:WP-WSJ-0004157961",
@@ -1336,15 +1444,6 @@
    "image": "https://cdn.prod.website-files.com/6800fb077920f4ca34c37030/6b25b5314303126e54396d3a_cover%20photo%20(9)%20(1).avif"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-   "feed": "nytimes-business",
-   "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-   "link": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-   "date": "2026-12-20T20:34:38.000Z",
-   "summary": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
-   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-plugin-solar-veto-gvkw/20biz-plugin-solar-veto-gvkw-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "urbanist:6b26ccc33ba4a10001240aa5",
    "feed": "urbanist",
    "title": "Op-Ed: It’s Time to Dramatically Increase the Parking Lot Tax",
@@ -1354,24 +1453,6 @@
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/data-src-image-4e9f477a-d2d3-4829-a26c-91456b846853-1-.jpeg"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-   "feed": "nytimes-business",
-   "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-   "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-   "date": "2026-12-20T14:15:01.000Z",
-   "summary": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
-   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-   "feed": "nytimes-business",
-   "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
-   "link": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-   "date": "2026-12-20T12:13:04.000Z",
-   "summary": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
-   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20bizsun-retiring-forced-out-01-mvtc/20bizsun-retiring-forced-out-01-mvtc-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "stb:https://seattletransitblog.com/?p=151921",
    "feed": "stb",
    "title": "Sunday Movie: Chicago Transit Reform",
@@ -1379,15 +1460,6 @@
    "date": "2026-12-20T11:00:00.000Z",
    "summary": "Chicago looks to Munich and Berlin to design an integrated regional transit authority like a German Verkehrsverbund. (Car Free Keith) It will oversee CTA, Metra, and Pace service planning and budgets; fix bad transfers; rationalize services that compete with each other; develop land around stations to defray transit…",
    "image": ""
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
-   "feed": "nytimes-business",
-   "title": "Do My Colleagues Want to Ruin My Health?",
-   "link": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
-   "date": "2026-12-20T10:01:44.000Z",
-   "summary": "Plus: Surprise days off and a co-worker who throws herself a party.",
-   "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20bizsun-workfriend-kcvl/20bizsun-workfriend-kcvl-mediumSquareAt3X.jpg"
   },
   {
    "id": "morning-brew:https://www.morningbrew.com/stories/ai-toys-face-bans-for-telling-chilling-tales",
@@ -1516,15 +1588,6 @@
    "image": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/IMG_2621.jpg?resize=525%2C350&#038;ssl=1"
   },
   {
-   "id": "wsj-business:WP-WSJ-0004153579",
-   "feed": "wsj-business",
-   "title": "Darden Restaurants Sales Gain on Olive Garden Strength",
-   "link": "https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-18T12:54:00.000Z",
-   "summary": "Darden Restaurants’ second-quarter sales rose on growth across the majority of its portfolio of restaurant brands with particular strength at Olive Garden.",
-   "image": "https://images.wsj.net/im-14557112"
-  },
-  {
    "id": "streetsblog:https://nyc.streetsblog.org/?p=607966",
    "feed": "streetsblog",
    "title": "NYC Mayor Mamdani Will Build Protected Bike Lanes Around Central Park",
@@ -1579,15 +1642,6 @@
    "image": "https://cdn.prod.website-files.com/6800fb077920f4ca34c37030/6b2464d2683ad8885d2cb296_cover%20photo%20(4)%20(1).avif"
   },
   {
-   "id": "smartcities:https://www.smartcitiesdive.com/news/intercity-bus-outlook-greyhound-flixbus/886101/",
-   "feed": "smartcities",
-   "title": "Intercity bus ridership grows with low fares, newer buses, station upgrades",
-   "link": "https://www.smartcitiesdive.com/news/intercity-bus-outlook-greyhound-flixbus/886101/",
-   "date": "2026-12-17T16:34:00.000Z",
-   "summary": "As cities including Boston, Chicago, Cleveland and Philadelphia upgrade their intercity bus terminals, “bus lines have found the right formula,” an industry expert says.",
-   "image": "https://imgproxy.divecdn.com/UxGB_RfALjnVk1cd-hRfMMuzgk5p0vM_rzVYaDUakhA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8xMTA0MjAyNV9Tb3V0aFN0YXRpb25CdXNzVGVybWluYWxfNTE2MDguanBn.webp"
-  },
-  {
    "id": "urbanist:6b221acd63e6d80001e3c5d8",
    "feed": "urbanist",
    "title": "King County Council Advances Jackson Street Housing Deal, with Guardrails",
@@ -1604,15 +1658,6 @@
    "date": "2026-12-17T14:00:00.000Z",
    "summary": "Pass the Seattle MHA Housing Accelerator: It's a highly needed, carefully targeted, two-year jolt for a stalled housing industry. On Thursday, the Seattle City Council's Housing, Arts and Civil Rights Committee will vote on the proposed Mandatory Housing Affordability (MHA) Accelerator, a limited-time reduction of…",
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/IMG_9918-1-1-.JPG"
-  },
-  {
-   "id": "smartcities:https://www.smartcitiesdive.com/news/harassment-driving-women-away-from-local-leadership-researchers-say/886141/",
-   "feed": "smartcities",
-   "title": "Harassment driving women away from local leadership, researchers say",
-   "link": "https://www.smartcitiesdive.com/news/harassment-driving-women-away-from-local-leadership-researchers-say/886141/",
-   "date": "2026-12-17T13:47:26.000Z",
-   "summary": "Disproportionate harassment and violence are “a threat to local democracy, but also a threat to the pipeline of talent,” an advocate says.",
-   "image": "https://imgproxy.divecdn.com/NBVLp4YKFLXzWU_ICQZn63B1McS9pRIbrZth-XLgY9g/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc5OTQyMzE0LmpwZw==.webp"
   },
   {
    "id": "stb:https://seattletransitblog.com/?p=152009",
@@ -1649,15 +1694,6 @@
    "date": "2026-12-17T05:01:00.000Z",
    "summary": "Morning Brew Inc. Four states—New Mexico, Kentucky, New Hampshire, and Rhode Island— jointly sued a slew of AI companies yesterday, contending that their cutthroat pursuit of the next top model is leading us down a risky path (kind of like that Tyra Banks show). Who’s being sued? The federal complaint targets…",
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=105;0;103;0/https://storage.morningbrew.com/image/2026-12-16/image-de01b6200c3bace580900707e886870df7fc0d29-2000x1333-jpg/MBD-StatesBlockingAI-1226.jpg"
-  },
-  {
-   "id": "smartcities:https://www.smartcitiesdive.com/news/st-louis-light-rail-extension-red-line/885998/",
-   "feed": "smartcities",
-   "title": "$192M project to extend light rail in St. Louis complete",
-   "link": "https://www.smartcitiesdive.com/news/st-louis-light-rail-extension-red-line/885998/",
-   "date": "2026-12-16T16:45:00.000Z",
-   "summary": "The 5.2-mile extension, funded by state and local authorities, connects two St. Louis-area airports and is expected to drive economic development in the area.",
-   "image": "https://imgproxy.divecdn.com/_35PxKtUFsRVDeQeJ-Ud68XZyFL3zStvVTiA45-ZJ4E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjYtMTItMTZfYXRfMTAuMTMuMjhBTS5wbmc=.webp"
   },
   {
    "id": "urbanist:6b198fe131d7bf0001c80a43",
@@ -1811,33 +1847,6 @@
    "date": "2026-12-13T20:58:55.000Z",
    "summary": "Last week, the Washington Secretary of State certified the results of this year’s midterm general election making it official that Democrats have secured a two -thirds supermajority in the state House. Democrats reached this milestone by flipping legislative districts (LDs) previously held by Republicans in Central…",
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/MT2-2--1-.jpg"
-  },
-  {
-   "id": "stb:https://seattletransitblog.com/?p=151506",
-   "feed": "stb",
-   "title": "Sunday Movie: Good Things in Denver",
-   "link": "https://seattletransitblog.com/2026/12/13/sunday-movie-good-things-in-denver/",
-   "date": "2026-12-13T08:46:36.000Z",
-   "summary": "Exploring Denver transit. (Transit Tangents) Denver has 15-minute commuter rail, light rail, BRT with center lanes, a huge local-bus station colocated with the multimodal train station, a 5-minute free bus route along a walkable transit mall, pedestrianized blocks that look like Barcelona superblocks, several TOD…",
-   "image": ""
-  },
-  {
-   "id": "urbanist:6b1ae68863af990001d176ac",
-   "feed": "urbanist",
-   "title": "Five Blue Tsunami Election Takeaways in Washington State",
-   "link": "https://www.theurbanist.org/five-blue-tsunami-election-takeaways-in-washington-state/",
-   "date": "2026-12-12T15:00:00.000Z",
-   "summary": "Now that the votes have all been counted and the dust has settled on the 2026 midterms, a proper analysis is finally possible. To recap the headline results: Washington State will once again send eight Democrats and two Republicans to Congress. And come January 2027, Democrats will have a 69 to 29 supermajority in…",
-   "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/olympia-capitol-dome-by-doug-trumm-20241129-1-.jpg"
-  },
-  {
-   "id": "urbanist:6b1c2fca87949100013a832a",
-   "feed": "urbanist",
-   "title": "Tacoma Seeks to Block Voter-Approved Measure, Tenant Advocates Countersue",
-   "link": "https://www.theurbanist.org/tacoma-seeks-to-block-voter-approved-measure-tenant-advocates-countersue/",
-   "date": "2026-12-11T18:20:22.000Z",
-   "summary": "What began as a voter-approved ballot measure has escalated into a lawsuit and counterclaim within a matter of days, beginning with the City of Tacoma’s decision to file a lawsuit against Tacoma For All on December 3. The City filed suit against the grassroots tenant rights and housing organization over the…",
-   "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Tacoma-Downtown-Sunrise--47---with-Old-City-Hall-via-City.jpg"
   },
   {
    "id": "strongtowns:https://www.strongtowns.org/journal/2026-12-11-who-will-walk-beneath-these-trees",
@@ -2054,15 +2063,6 @@
    "date": "2026-10-21T00:00:00.000Z",
    "summary": "Cities don't need more public meetings. What they need are stronger relationships between the people who experience a place and the people responsible for its care.",
    "image": "https://cdn.prod.website-files.com/6800fb077920f4ca34c37030/6ad7c6294748a29e654ac4fe_unnamed%20(23)%20(1).avif"
-  },
-  {
-   "id": "strongtowns:https://www.strongtowns.org/journal/2026-10-16-the-best-time-to-change-city-policy-is-before-its-written",
-   "feed": "strongtowns",
-   "title": "The Best Time To Change City Policy Is Before It’s Written",
-   "link": "https://www.strongtowns.org/journal/2026-10-16-the-best-time-to-change-city-policy-is-before-its-written",
-   "date": "2026-10-16T00:00:00.000Z",
-   "summary": "By getting involved early, members of Stronger Denton helped bring a new approach to crash response into their city's Vision Zero plan.",
-   "image": "https://cdn.prod.website-files.com/6800fb077920f4ca34c37030/6ad12017bf3c55fa470f10f1_amari-shutters-I-YvZzFmxVk-unsplash%20(1).avif"
   },
   {
    "id": "humantransit:https://humantransit.org/?p=33758",
