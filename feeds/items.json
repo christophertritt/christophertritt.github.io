@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:54:25.387Z",
+ "updated": "2026-12-27T19:31:24.774Z",
  "feeds": [
   {
    "id": "planetizen",
@@ -98,7 +98,7 @@
    "color": "#1f1f1f",
    "topic": "Business & finance",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "id": "morning-brew",
@@ -120,6 +120,213 @@
   }
  ],
  "items": [
+  {
+   "id": "bloomberg-business:TQPY0BUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Mideast Tensions Flare, Schmitt Pushes Cuban Sanctions Over War",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/mideast-tensions-flare-schmitt-pushes-cuban-sanctions-over-war",
+   "date": "2026-12-27T19:26:35.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+   "feed": "nytimes-business",
+   "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+   "link": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+   "date": "2026-12-27T19:20:12.000Z",
+   "summary": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/BIZ-WHEELS-STICK-vid-cover-02-zkbq/BIZ-WHEELS-STICK-vid-cover-02-zkbq-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+   "feed": "nytimes-business",
+   "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+   "link": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+   "date": "2026-12-27T19:07:38.000Z",
+   "summary": "The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.",
+   "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27biz-holmes-lawyers-gmqt/27biz-holmes-lawyers-gmqt-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html",
+   "feed": "nytimes-business",
+   "title": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales",
+   "link": "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html",
+   "date": "2026-12-27T18:38:12.000Z",
+   "summary": "The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQPSXTWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "GOP Senator Makes Case for Sanctions on Cuba, Israeli Protests",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/gop-senator-makes-case-for-sanctions-on-cuba-israeli-protests",
+   "date": "2026-12-27T17:37:05.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004170243",
+   "feed": "wsj-business",
+   "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+   "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-27T16:49:00.000Z",
+   "summary": "Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage",
+   "image": "https://images.wsj.net/im-81556387"
+  },
+  {
+   "id": "bloomberg-business:TQPQN1UT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Bloomberg This Weekend: Markets and Dining in 2027 (Podcast)",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/bloomberg-this-weekend-markets-and-dining-in-2027-podcast",
+   "date": "2026-12-27T16:47:25.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQPOCEWWD62O00",
+   "feed": "bloomberg-business",
+   "title": "Mideast Tensions Flare, Trump Official Criticizes Cuba, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/mideast-tensions-flare-trump-official-criticizes-cuba-more",
+   "date": "2026-12-27T15:57:50.000Z",
+   "summary": "Source: Bloomberg, 5:56",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
+   "feed": "nytimes-business",
+   "title": "What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King",
+   "link": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
+   "date": "2026-12-27T15:19:15.000Z",
+   "summary": "“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.",
+   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24biz-Skydance-irrelevant-01-wkfp/24biz-Skydance-irrelevant-01-wkfp-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQPK7AUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Waltz Criticizes 'Shaky' Cuba, Israel Kills Hezbollah Commander",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/waltz-criticizes-shaky-cuba-israel-kills-hezbollah-commander",
+   "date": "2026-12-27T14:28:22.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "planetizen:139130 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "Amtrak resurrects two long-distance train routes",
+   "link": "https://www.planetizen.com/news/2026/12/139130-amtrak-resurrects-two-long-distance-train-routes",
+   "date": "2026-12-27T14:20:00.000Z",
+   "summary": "Passengers from New York will also be able to connect directly to several stations throughout the Carolinas. Amtrak is restoring its direct routes between New York and Florida, and Chicago and Washington, D.C. A phased rollout of the Silver Star and Capitol Limited routes will begin in early March. \"The restoration…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_755807017.jpg.webp?itok=GhesKKOF"
+  },
+  {
+   "id": "planetizen:139126 at https://www.planetizen.com",
+   "feed": "planetizen",
+   "title": "Population growth at historic low; 17 states and DC saw losses",
+   "link": "https://www.planetizen.com/news/2026/12/139126-population-growth-historic-low-17-states-and-dc-saw-losses",
+   "date": "2026-12-27T14:00:00.000Z",
+   "summary": "Idaho bucked a national trend with a population gain of 1.4% between 2025 and 2026, driven by movers from other states. | Abigail Gerstein/Idaho Capital Sun This article was originally published in Stateline . New U.S. Census Bureau estimates show the nation’s population in a historic slowdown this year, but not yet…",
+   "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2289206137.jpg.webp?itok=D6F7P3Ic"
+  },
+  {
+   "id": "bloomberg-business:TQPHX2O32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Trump Official Slams Cuba, Zelenskyy Warns of More Attacks, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/trump-official-slams-cuba-zelenskyy-warns-of-more-attacks-more",
+   "date": "2026-12-27T13:39:02.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQGA8EKGZAIO00",
+   "feed": "bloomberg-business",
+   "title": "ADVISORY: Emerging Markets Week Ahead Will Resume on Jan. 10",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/advisory-emerging-markets-week-ahead-will-resume-on-jan-10",
+   "date": "2026-12-27T13:30:00.000Z",
+   "summary": "The Emerging Markets Week Ahead column and the “What’s Happening in EM” podcast won’t be published on Dec. 27 or on Jan. 3. Both will resume on Sunday, Jan. 10.",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+   "feed": "nytimes-business",
+   "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+   "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+   "date": "2026-12-27T13:25:20.000Z",
+   "summary": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQPERPUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Waltz Slams Cuba as 'Shaky' as Pressure Grows, Israel Protests",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/waltz-slams-cuba-as-shaky-as-pressure-grows-israel-protests",
+   "date": "2026-12-27T12:31:01.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004170213",
+   "feed": "wsj-business",
+   "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
+   "link": "https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-27T12:18:00.000Z",
+   "summary": "Plus, immigration is already dividing Democrats ahead of 2028, and China’s navy is extending its reach in the Pacific.",
+   "image": "https://images.wsj.net/im-01136596"
+  },
+  {
+   "id": "bloomberg-business:TQPBN0O32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Trump Officials Ramp Up Rhetoric on Cuba, Israeli Protests, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/trump-officials-ramp-up-rhetoric-on-cuba-israeli-protests-more",
+   "date": "2026-12-27T11:23:24.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "stb:https://seattletransitblog.com/?p=152272",
+   "feed": "stb",
+   "title": "Sunday Movie: How London Built the DLR",
+   "link": "https://seattletransitblog.com/2026/12/27/sunday-movie-how-london-built-the-dlr/",
+   "date": "2026-12-27T11:00:00.000Z",
+   "summary": "How London built the Docklands Light Railway. (Wild Moose) An automated light metro based on Vancouver’s Skytrain, back when few people knew those words meant. This is an open thread.",
+   "image": ""
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004165502",
+   "feed": "wsj-business",
+   "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
+   "link": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-27T10:30:00.000Z",
+   "summary": "Demand for clothing and handbags from luxury brands’ old collections is stronger than for their new ones.",
+   "image": "https://images.wsj.net/im-96085203"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+   "feed": "nytimes-business",
+   "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+   "link": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+   "date": "2026-12-27T10:01:58.000Z",
+   "summary": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html",
+   "feed": "nytimes-business",
+   "title": "Emma Grede Is Not a ‘People Pleaser’",
+   "link": "https://www.nytimes.com/2026/12/27/business/emma-grede-skims-good-american.html",
+   "date": "2026-12-27T10:01:21.000Z",
+   "summary": "The entrepreneur, who started Skims and Good American with members of the Kardashian family, has gained fame for blunt and at times contentious business advice.",
+   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-corneroffice-grede-01-ljzm/00biz-corneroffice-grede-01-ljzm-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+   "feed": "nytimes-business",
+   "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
+   "link": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
+   "date": "2026-12-27T10:00:41.000Z",
+   "summary": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.",
+   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/WRITERS-ROOM-qthm/WRITERS-ROOM-qthm-mediumSquareAt3X.jpg"
+  },
   {
    "id": "morning-brew:https://www.morningbrew.com/stories/anticipation-of-big-releases-didnt-convert-to-correct-predictions",
    "feed": "morning-brew",
@@ -166,15 +373,6 @@
    "image": ""
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-   "feed": "nytimes-business",
-   "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-   "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-   "date": "2026-12-27T00:43:01.000Z",
-   "summary": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
-   "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg"
-  },
-  {
    "id": "bloomberg-business:TQOH36O32FWG00",
    "feed": "bloomberg-business",
    "title": "Waltz: Cuba Government “Shaky”, Protest in Tel Aviv, More",
@@ -211,33 +409,6 @@
    "image": ""
   },
   {
-   "id": "bloomberg-business:TQNYEXUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Report: Air Force Tankers Land in FL, Russia Renews Kyiv Attacks",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-land-in-fl-russia-renews-kyiv-attacks",
-   "date": "2026-12-26T17:40:09.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQNU4GO32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Bloomberg This Weekend: Sports and Holiday Box Office (Podcast)",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-26/bloomberg-this-weekend-sports-and-holiday-box-office-podcast",
-   "date": "2026-12-26T16:07:28.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQNU35WWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Russia Strikes Kyiv Post-Truce, Houthis Ramp Up Saudi Attacks",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-26/russia-strikes-kyiv-post-truce-houthis-ramp-up-saudi-attacks",
-   "date": "2026-12-26T16:06:41.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
    "feed": "nytimes-business",
    "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
@@ -265,15 +436,6 @@
    "image": "https://static01.nyt.com/images/2026/12/23/business/00ai-agents/00ai-agents-mediumSquareAt3X.jpg"
   },
   {
-   "id": "bloomberg-business:TQNRFKUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Russia Renews Attacks on Ukraine, Russian LNG Racing to EU, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-26/russia-renews-attacks-on-ukraine-russian-lng-racing-to-eu-more",
-   "date": "2026-12-26T15:09:20.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
    "id": "planetizen:139125 at https://www.planetizen.com",
    "feed": "planetizen",
    "title": "Four data centers are coming to this drought-prone Texas county. How much water will they need?",
@@ -292,42 +454,6 @@
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/LD29-2026-three-candidate-campaign-photos.jpg"
   },
   {
-   "id": "bloomberg-business:TQNO29O32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Russia Attacks Kyiv Post-Truce, Finland Airspace Violation, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-26/russia-attacks-kyiv-post-truce-finland-airspace-violation-more",
-   "date": "2026-12-26T13:56:33.000Z",
-   "summary": "Source: Bloomberg, 5:19",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQNHEMKK3NYC00",
-   "feed": "bloomberg-business",
-   "title": "Renault Issues Emergency Alpine Model Recall on Engine Fire Risk",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-26/renault-issues-emergency-alpine-model-recall-on-engine-fire-risk",
-   "date": "2026-12-26T13:23:41.000Z",
-   "summary": "French carmaker Renault SA has issued an urgent warning to thousands of owners of its Alpine electric cars advising them to immediately stop driving one of its models due to a risk of engine fire.",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQNKF0UT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Russia Renews Ukraine Attacks, China Warns of Chip Bill 'Chaos'",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-26/russia-renews-ukraine-attacks-china-warns-of-chip-bill-chaos",
-   "date": "2026-12-26T12:37:48.000Z",
-   "summary": "Source: Bloomberg, 5:22",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQNH9PWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Russia Attacks Kyiv After Truce Ends, Finland Airspace Violated",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-26/russia-attacks-kyiv-after-truce-ends-finland-airspace-violated",
-   "date": "2026-12-26T11:29:49.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004161809",
    "feed": "wsj-business",
    "title": "Why the Year Ahead in Cars Looks Stranger Than You Think",
@@ -344,15 +470,6 @@
    "date": "2026-12-26T10:01:08.000Z",
    "summary": "A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.",
    "image": ""
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
-   "feed": "nytimes-business",
-   "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
-   "link": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
-   "date": "2026-12-26T10:00:09.000Z",
-   "summary": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
-   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/BIZ-WHEELS-STICK-vid-cover-02-zkbq/BIZ-WHEELS-STICK-vid-cover-02-zkbq-mediumSquareAt3X.jpg"
   },
   {
    "id": "morning-brew:https://www.morningbrew.com/stories/cybertruck-memorial-flop-award-lettuce",
@@ -517,15 +634,6 @@
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Ballard-Link-flyover-video-t-Central-Library---Sound-Transit.jpg"
   },
   {
-   "id": "wsj-business:WP-WSJ-0004166245",
-   "feed": "wsj-business",
-   "title": "Every Business in America Wants to Know: Are You a Superuser?",
-   "link": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-25T17:00:00.000Z",
-   "summary": "Companies now count on their biggest fans to generate an outsize portion of revenue through premium subscriptions and perks.",
-   "image": "https://images.wsj.net/im-36188603"
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
    "feed": "nytimes-business",
    "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
@@ -533,15 +641,6 @@
    "date": "2026-12-25T15:34:32.000Z",
    "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004165871",
-   "feed": "wsj-business",
-   "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
-   "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-25T15:19:00.000Z",
-   "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
-   "image": "https://images.wsj.net/im-39056880"
   },
   {
    "id": "cascadepbs:6b25ce82f452450001ac835c",
@@ -796,15 +895,6 @@
    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24biz-diesel-prices-cphg/24biz-diesel-prices-cphg-mediumSquareAt3X.jpg"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-   "feed": "nytimes-business",
-   "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-   "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-   "date": "2026-12-24T17:34:55.000Z",
-   "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-   "image": "https://static01.nyt.com/images/2026/12/10/multimedia/23biz-inflation/10biz-inflation-rate-tqjg-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004168215",
    "feed": "wsj-business",
    "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
@@ -850,15 +940,6 @@
    "image": "https://img.semafor.com/77f11759685328b98cd98baa386dd2b1793b36dc-5149x3433.jpg"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
-   "feed": "nytimes-business",
-   "title": "What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King",
-   "link": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
-   "date": "2026-12-24T14:42:03.000Z",
-   "summary": "“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.",
-   "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24biz-Skydance-irrelevant-01-wkfp/24biz-Skydance-irrelevant-01-wkfp-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "planetizen:139127 at https://www.planetizen.com",
    "feed": "planetizen",
    "title": "'Deteriorating' bridges keep new Amtrak trains from debuting in New Jersey",
@@ -877,15 +958,6 @@
    "image": "https://images.wsj.net/im-21661"
   },
   {
-   "id": "planetizen:139124 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "These 195 streets are officially the most dangerous in NYC",
-   "link": "https://www.planetizen.com/news/2026/12/139124-these-195-streets-are-officially-most-dangerous-nyc",
-   "date": "2026-12-24T14:00:00.000Z",
-   "summary": "Jose Martinez … Thu, 12/24/2026 - 06:00 Primary Image Primary Image Caption Eastern Parkway in Brooklyn is considered one of the most dangerous for traffic fatalities and injuries. This story was originally published by The City Reporter. Sign up to get the latest New York City news delivered to you each morning. The…",
-   "image": "https://www.planetizen.com/files/styles/large/public/images/121726_dangerous_intersection.jpg%20copy.jpg.webp?itok=p6YHEclv"
-  },
-  {
    "id": "urbanist:6b14645d64c4630001216ed0",
    "feed": "urbanist",
    "title": "Ferguson Proposes Delaying Highway Projects to Balance Transportation Budget",
@@ -902,15 +974,6 @@
    "date": "2026-12-24T13:30:00.000Z",
    "summary": "An insurgent summer league backed by Kevin Durant is another threat to the shoe giant’s fortunes.",
    "image": "https://images.wsj.net/im-09820941"
-  },
-  {
-   "id": "planetizen:136617 at https://www.planetizen.com",
-   "feed": "planetizen",
-   "title": "String lights are secular! The holiday case for year-round placemaking",
-   "link": "https://www.planetizen.com/features/136617-string-lights-are-secular-holiday-case-year-round-placemaking",
-   "date": "2026-12-24T13:00:00.000Z",
-   "summary": "4 minutes",
-   "image": ""
   },
   {
    "id": "semafor:https://www.semafor.com/article/12/24/2026/un-approves-interim-head-but-fissures-over-permanent-leader-linger",
@@ -1048,15 +1111,6 @@
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=249;0;247;0/https://storage.morningbrew.com/image/2026-04-17/image-7bf0e4f3fffd60ae06a0f2eafab6008277c9ad72-4752x3169-jpg/GettyImages-2235057703.jpg"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
-   "feed": "nytimes-business",
-   "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
-   "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
-   "date": "2026-12-24T01:57:23.000Z",
-   "summary": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X-v2.jpg"
-  },
-  {
    "id": "semafor:https://www.semafor.com/article/12/23/2026/democrats-2027-healthcare-fight",
    "feed": "semafor",
    "title": "Democrats’ 2027 healthcare fight",
@@ -1120,24 +1174,6 @@
    "image": "https://img.semafor.com/c08bea9a1e96862563e50624179eb041e7084984-5000x3333.jpg"
   },
   {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-   "feed": "nytimes-business",
-   "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-   "link": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-   "date": "2026-12-23T21:07:46.000Z",
-   "summary": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
-   "feed": "nytimes-business",
-   "title": "Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era",
-   "link": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
-   "date": "2026-12-23T20:23:08.000Z",
-   "summary": "He was an auteur with an accountant’s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/OakArticle-6b2bd128-2-mfqt/OakArticle-6b2bd128-2-mfqt-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004165700",
    "feed": "wsj-business",
    "title": "Arnault Family Proposes Tender Offer for Outstanding Christian Dior Shares",
@@ -1154,15 +1190,6 @@
    "date": "2026-12-23T19:20:09.000Z",
    "summary": "Last week, the City of Seattle honored the 15 winners of its middle housing design contest, an honor that earned them a spot on a City-owned ADUniverse website . Starting in January, builders can license these pre-approved designs for a set fee, with the City pledging a quicker permitting timeline targeted at 90 days…",
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Katie-Wilson-Rico-and-ADUniverse-architects_20261216.jpg"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-   "feed": "nytimes-business",
-   "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-   "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-   "date": "2026-12-23T17:22:48.000Z",
-   "summary": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
-   "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg"
   },
   {
    "id": "stb:https://seattletransitblog.com/?p=152134",
@@ -1208,15 +1235,6 @@
    "date": "2026-12-23T14:30:00.000Z",
    "summary": "Marlboro maker Altria Group and consortium partner Japan Tobacco raised their proposed offer to buy U.K. peer Imperial Brands to $38.58 billion, calling it their best and final proposal.",
    "image": "https://images.wsj.net/im-49561430"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004164783",
-   "feed": "wsj-business",
-   "title": "U.S. Durable Goods Orders Fall More Than Expected in November",
-   "link": "https://www.wsj.com/economy/u-s-durable-goods-orders-fall-more-than-expected-in-november-233c664e?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-23T14:02:00.000Z",
-   "summary": "Demand for U.S. durable goods fell more than expected in November, according to data published Wednesday by the Commerce Department.",
-   "image": "https://images.wsj.net/im-924017"
   },
   {
    "id": "urbanist:6b18655fd4825c00011983fa",
@@ -1739,15 +1757,6 @@
    "date": "2026-12-16T14:00:00.000Z",
    "summary": "A surprise 2-4 vote last week at the Bellevue City Council slams the door on the potential to redevelop any portion of a 10-acre strip mall just north of SR 520 with housing. The move handed a victory to some Bridle Trails residents and business owners who had been pushing back on the idea. The owners of the Evans…",
    "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/20170526_052.jpg"
-  },
-  {
-   "id": "stb:https://seattletransitblog.com/?p=151969",
-   "feed": "stb",
-   "title": "Midweek Roundup: daily pedestrian priority",
-   "link": "https://seattletransitblog.com/2026/12/16/midweek-roundup-daily-pedestrian-priority/",
-   "date": "2026-12-16T11:00:00.000Z",
-   "summary": "News and commentary from the past week or so. Transit-oriented headlines: Tips for traveling with King County Metro this winter season (Metro Matters). Help shape future light rail from SODO to Ballard (SDOT Blog). Sound Transit Leads U.S. Agencies, Growing Ridership 23% in One Year (The Urbanist). ‘We’ve Got to Make…",
-   "image": ""
   },
   {
    "id": "strongtowns:https://www.strongtowns.org/journal/2026-12-16-in-search-of-shade",
