@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:31:24.774Z",
+ "updated": "2026-12-28T07:50:40.626Z",
  "feeds": [
   {
    "id": "planetizen",
@@ -98,7 +98,7 @@
    "color": "#1f1f1f",
    "topic": "Business & finance",
    "ok": true,
-   "count": 14
+   "count": 20
   },
   {
    "id": "morning-brew",
@@ -120,6 +120,249 @@
   }
  ],
  "items": [
+  {
+   "id": "bloomberg-business:TQQVU5XVHD6O00",
+   "feed": "bloomberg-business",
+   "title": "Breaking: President Trump Says US Has Struck Cuba",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-28/breaking-president-trump-says-us-has-struck-cuba",
+   "date": "2026-12-28T07:37:17.000Z",
+   "summary": "Source: Bloomberg, 4:23",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQQTEJV84D8G00",
+   "feed": "bloomberg-business",
+   "title": "Trump Won't Block AI Chip Curbs, Singapore Charges Megaspeed",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-28/trump-won-t-block-ai-chip-curbs-singapore-charges-megaspeed",
+   "date": "2026-12-28T06:44:43.000Z",
+   "summary": "Source: Bloomberg, 5:40",
+   "image": ""
+  },
+  {
+   "id": "nytimes-business:https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+   "feed": "nytimes-business",
+   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+   "date": "2026-12-28T06:10:17.000Z",
+   "summary": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
+   "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28biz-megaspeed-charges-gflq/28biz-megaspeed-charges-gflq-mediumSquareAt3X.jpg"
+  },
+  {
+   "id": "wsj-business:WP-WSJ-0004171407",
+   "feed": "wsj-business",
+   "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+   "link": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=pls_whats_news_us_business_f",
+   "date": "2026-12-28T06:07:00.000Z",
+   "summary": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.",
+   "image": "https://images.wsj.net/im-06174696"
+  },
+  {
+   "id": "streetsblog:https://usa.streetsblog.org/?p=297310",
+   "feed": "streetsblog",
+   "title": "‘The War On Cars’ Features Streetsblog’s Own Ren Zaro Fitzgerald!",
+   "link": "https://usa.streetsblog.org/2026/12/28/the-war-on-cars-features-streetsblogs-own-ren-zaro-fitzgerald",
+   "date": "2026-12-28T05:05:00.000Z",
+   "summary": "Streetsblog readers got an extra gift just before this year’s Christmas holiday: a special episode of one of our favorite podcasts, featuring one of our very own. Check out the latest from The War On Cars, where hosts Sarah Goodyear and Doug Gordon recently welcomed four activist/creators to talk about their very…",
+   "image": "https://usa.streetsblog.org/wp-content/uploads/sites/10/2026/12/Ren-WOC.png?w=1024"
+  },
+  {
+   "id": "streetsblog:https://usa.streetsblog.org/?p=297387",
+   "feed": "streetsblog",
+   "title": "Monday’s Headlines Are Corny",
+   "link": "https://usa.streetsblog.org/2026/12/28/mondays-headlines-are-corny",
+   "date": "2026-12-28T05:01:00.000Z",
+   "summary": "The recently passed federal farm bill legalizes E15 gas that contains 15 percent ethanol year-round. The blend had previously been banned during the summer because it creates more ozone that leads to smog when the weather is hot. It also reduces fuel efficiency, and growing corn for ethanol has its own environmental…",
+   "image": "https://usa.streetsblog.org/wp-content/uploads/sites/10/2026/05/48440670271_b355e19c13_o.jpg?w=1024"
+  },
+  {
+   "id": "bloomberg-business:TQQMPUUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Trump Won't Block Chip Bill, Megaspeed Charged in Singapore",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-28/trump-won-t-block-chip-bill-megaspeed-charged-in-singapore",
+   "date": "2026-12-28T04:20:18.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQQKTGO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Trump to Let Chip Bill Take Effect, Singapore Charges Megaspeed",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-28/trump-to-let-chip-bill-take-effect-singapore-charges-megaspeed",
+   "date": "2026-12-28T03:39:16.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQQKEQKGZAJD00",
+   "feed": "bloomberg-business",
+   "title": "Where to Invest 10 Lakh: How Top Bets Fared In Rough 2026",
+   "link": "https://www.bloomberg.com/features/where-to-invest-10-lakh-rupees-in-india-2026/",
+   "date": "2026-12-28T03:30:26.000Z",
+   "summary": "A year of war, a record-low rupee and a gold slump tested every investment strategy. Yet, some bets paid off.",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQQIMTXVHD6O00",
+   "feed": "bloomberg-business",
+   "title": "Trump: Won't Block Chip Bill, Singapore Charges Megaspeed, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-28/trump-won-t-block-chip-bill-singapore-charges-megaspeed-more",
+   "date": "2026-12-28T02:52:05.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/27/2026/what-media-industry-leaders-got-wrong-in-2026",
+   "feed": "semafor",
+   "title": "What media industry leaders got wrong in 2026",
+   "link": "https://www.semafor.com/article/12/27/2026/what-media-industry-leaders-got-wrong-in-2026",
+   "date": "2026-12-28T02:36:59.000Z",
+   "summary": "Kareem Rahma , host, : Mark Guiducci , editorial director, Vanity Fair: Janice Min , CEO and editor-in-chief, The Ankler: Matt Belloni , reporter, Puck: Kyle Chayka , staff writer, The New Yorker: Chris Balfe , co-founder and CEO, Red Seat Ventures: Mark Lazarus , CEO, Versant: Ryan Broderick , founder, Garbage…",
+   "image": "https://img.semafor.com/0e079636d2adfaadf3a77f68aa589ad1a748b8bf-15384x10584.png"
+  },
+  {
+   "id": "bloomberg-business:TQQG3ZO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Trump Signals Chip Bill to Become Law, US Pressure on Cuba, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-28/trump-signals-chip-bill-to-become-law-us-pressure-on-cuba-more",
+   "date": "2026-12-28T01:57:35.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQQDGUV84D8G00",
+   "feed": "bloomberg-business",
+   "title": "Trump to Allow Chip Bill to Become Law, Cuba Tensions, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-28/trump-to-allow-chip-bill-to-become-law-cuba-tensions-more",
+   "date": "2026-12-28T01:00:30.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQIZQQKGZAIQ00",
+   "feed": "bloomberg-business",
+   "title": "Philippines’ Vista Land Extends Debt Maturity Amid Strains",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/philippine-builder-vista-land-extends-debt-maturity-amid-strains",
+   "date": "2026-12-28T00:56:46.000Z",
+   "summary": "Distressed Philippine developer Vista Land & Lifescapes Inc. said that debt due this week had been extended, potentially helping it avert a default even as strains remain.",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQQAOWO32FWG00",
+   "feed": "bloomberg-business",
+   "title": "Trump: Won't Block Chip Bill, Fox: Trump on Cuba Threats, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-28/trump-won-t-block-chip-bill-fox-trump-on-cuba-threats-more",
+   "date": "2026-12-28T00:00:32.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQQ7Y0WWD62P00",
+   "feed": "bloomberg-business",
+   "title": "Trump to Let Chip Bill Become Law, Schmitt Backs Cuba Sanctions",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/trump-to-let-chip-bill-become-law-schmitt-backs-cuba-sanctions",
+   "date": "2026-12-27T23:01:12.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/27/2026/cuban-regime-shaky-white-house-says",
+   "feed": "semafor",
+   "title": "Cuban regime ‘shaky,’ White House says",
+   "link": "https://www.semafor.com/article/12/27/2026/cuban-regime-shaky-white-house-says",
+   "date": "2026-12-27T22:22:42.000Z",
+   "summary": "The US ambassador to the UN said Saturday that Cuba’s government was “shaky” and “isolated,” rekindling speculation that Washington could take imminent military action against the island. The remarks from Mike Waltz, US President Donald Trump’s incoming press secretary, follow a series of US maneuvers that analysts…",
+   "image": "https://img.semafor.com/ddd6596f161ce4580e445c66fd632b25126dcf4a-2048x1441.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/27/2026/report-questions-us-conflict-readiness",
+   "feed": "semafor",
+   "title": "Report questions US conflict readiness",
+   "link": "https://www.semafor.com/article/12/27/2026/report-questions-us-conflict-readiness",
+   "date": "2026-12-27T22:20:39.000Z",
+   "summary": "A report commissioned by the US military found that it would take five to 10 years to replenish weapons used up in the first weeks of the Iran war, The New York Times reported, intensifying concerns over Washington’s readiness for future conflicts. “Current war-fighting processes have shown we are unable to meet…",
+   "image": "https://img.semafor.com/5fccd100e2192a9c8b7c5e6572c0142136c75d2a-2048x1152.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/27/2026/bicycle-industry-faces-uphill-climb",
+   "feed": "semafor",
+   "title": "Bicycle industry faces uphill climb",
+   "link": "https://www.semafor.com/article/12/27/2026/bicycle-industry-faces-uphill-climb",
+   "date": "2026-12-27T22:20:07.000Z",
+   "summary": "British folding bicycle maker Brompton reported its biggest ever pre-tax loss, underscoring the pressures the industry has come under post-pandemic. Demand for both stationary and mobile bicycles shot up from 2020 to 2022: Exercise equipment maker Peloton saw quarterly sales jump almost fourfold in the two years to…",
+   "image": "https://img.semafor.com/53bec5a4af4acd8878c3e19d37309c7cf25d5b32-2048x1365.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/27/2026/cyberattack-wave-hits-china-japan",
+   "feed": "semafor",
+   "title": "Cyberattack wave hits China, Japan",
+   "link": "https://www.semafor.com/article/12/27/2026/cyberattack-wave-hits-china-japan",
+   "date": "2026-12-27T22:19:42.000Z",
+   "summary": "A wave of cyberattacks roiled Asia over the holiday weekend, as companies and countries around the world are forced to deal with widening threats. In China, hackers targeted third-party payment systems, Caixin reported . In Japan, national ID numbers, which provide access to pensions and passport applications, may…",
+   "image": "https://img.semafor.com/83506721a189528bd33267c498ac4ae7ff280fba-2048x1525.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQQ5TKUT4Z5T00",
+   "feed": "bloomberg-business",
+   "title": "Trump Won't Sign Chip Bill, Signals He'll Let It Become Law",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/trump-won-t-sign-chip-bill-signals-he-ll-let-it-become-law",
+   "date": "2026-12-27T22:15:20.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/27/2026/israel-kills-senior-hezbollah-leader",
+   "feed": "semafor",
+   "title": "Israel kills senior Hezbollah leader",
+   "link": "https://www.semafor.com/article/12/27/2026/israel-kills-senior-hezbollah-leader",
+   "date": "2026-12-27T22:14:35.000Z",
+   "summary": "Israel said it assassinated Hezbollah’s chief of staff on Saturday “to remove an immediate threat ,” marking the new Israeli government’s first significant escalation abroad and threatening a return to all-out war in Lebanon. “We are strong and determined against enemies,” newly elected Israeli Prime Minister Gadi…",
+   "image": "https://img.semafor.com/a3626b835004499c49c55372fa9c4c6aab7dce1d-2048x1365.jpg"
+  },
+  {
+   "id": "semafor:https://www.semafor.com/article/12/27/2026/russia-blamed-in-spillover-incidents",
+   "feed": "semafor",
+   "title": "Russia blamed in spillover incidents",
+   "link": "https://www.semafor.com/article/12/27/2026/russia-blamed-in-spillover-incidents",
+   "date": "2026-12-27T22:11:36.000Z",
+   "summary": "Poland blamed Russia for a drone that crashed in its territory Saturday , days after Finland shot down a suspected Russian missile, as experts warned that the Russia-Ukraine war is increasingly expanding beyond those countries’ borders. The incidents suggest “a deliberate pattern of more aggressive probing of NATO’s…",
+   "image": "https://img.semafor.com/0ab953c680cea515ef17f2919c41b4a23933be55-2048x1367.jpg"
+  },
+  {
+   "id": "bloomberg-business:TQQ2C1RKV2TQ00",
+   "feed": "bloomberg-business",
+   "title": "Fenway Sports, GoFundMe CFOs on the Business of Winning and Giving",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-27/fenway-sports-gofundme-cfos-on-the-business-of-winning-and-giving",
+   "date": "2026-12-27T21:00:01.000Z",
+   "summary": "Julie Swinehart and Greg Mrva on how they forecast revenue, allocate capital and grow their businesses .",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQQ24VUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Schmitt Backs Cuba Sanctions Over War, Mideast Tensions, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/schmitt-backs-cuba-sanctions-over-war-mideast-tensions-more",
+   "date": "2026-12-27T20:55:43.000Z",
+   "summary": "Source: Bloomberg, 0:00",
+   "image": ""
+  },
+  {
+   "id": "bloomberg-business:TQPYBCUT4Z5S00",
+   "feed": "bloomberg-business",
+   "title": "Mideast Tensions Flare, Schmitt Pushes Cuban Sanctions Over War",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-27/mideast-tensions-flare-schmitt-pushes-cuban-sanctions-over-war-my68x7p6",
+   "date": "2026-12-27T19:33:12.000Z",
+   "summary": "Source: Bloomberg, 6:28",
+   "image": ""
+  },
+  {
+   "id": "urbanist:6b315b259cb1c0000160d8a2",
+   "feed": "urbanist",
+   "title": "Sunday Video: The Congestion-Industrial Complex Is Real",
+   "link": "https://www.theurbanist.org/sunday-video-the-congestion-industrial-complex-is-real/",
+   "date": "2026-12-27T19:31:52.000Z",
+   "summary": "CityNerd's Ray Delahanty is back with a video taking on the congestion-industrial complex like only a reformed traffic engineer can, dismantling their analyses at the formula assumptions and inputs level. Many of the road congestion delay reports that bounce around grabbing headlines every year amount to junk…",
+   "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Congestion-Complex-is-Real-by-CityNerd-.jpg"
+  },
   {
    "id": "bloomberg-business:TQPY0BUT4Z5S00",
    "feed": "bloomberg-business",
@@ -229,24 +472,6 @@
    "image": "https://www.planetizen.com/files/styles/large/public/images/shutterstock_2289206137.jpg.webp?itok=D6F7P3Ic"
   },
   {
-   "id": "bloomberg-business:TQPHX2O32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Trump Official Slams Cuba, Zelenskyy Warns of More Attacks, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-27/trump-official-slams-cuba-zelenskyy-warns-of-more-attacks-more",
-   "date": "2026-12-27T13:39:02.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQGA8EKGZAIO00",
-   "feed": "bloomberg-business",
-   "title": "ADVISORY: Emerging Markets Week Ahead Will Resume on Jan. 10",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-27/advisory-emerging-markets-week-ahead-will-resume-on-jan-10",
-   "date": "2026-12-27T13:30:00.000Z",
-   "summary": "The Emerging Markets Week Ahead column and the “What’s Happening in EM” podcast won’t be published on Dec. 27 or on Jan. 3. Both will resume on Sunday, Jan. 10.",
-   "image": ""
-  },
-  {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
    "feed": "nytimes-business",
    "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
@@ -256,15 +481,6 @@
    "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg"
   },
   {
-   "id": "bloomberg-business:TQPERPUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Waltz Slams Cuba as 'Shaky' as Pressure Grows, Israel Protests",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-27/waltz-slams-cuba-as-shaky-as-pressure-grows-israel-protests",
-   "date": "2026-12-27T12:31:01.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004170213",
    "feed": "wsj-business",
    "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
@@ -272,15 +488,6 @@
    "date": "2026-12-27T12:18:00.000Z",
    "summary": "Plus, immigration is already dividing Democrats ahead of 2028, and China’s navy is extending its reach in the Pacific.",
    "image": "https://images.wsj.net/im-01136596"
-  },
-  {
-   "id": "bloomberg-business:TQPBN0O32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Trump Officials Ramp Up Rhetoric on Cuba, Israeli Protests, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-27/trump-officials-ramp-up-rhetoric-on-cuba-israeli-protests-more",
-   "date": "2026-12-27T11:23:24.000Z",
-   "summary": "Source: Bloomberg, 0:00",
-   "image": ""
   },
   {
    "id": "stb:https://seattletransitblog.com/?p=152272",
@@ -362,51 +569,6 @@
    "date": "2026-12-27T06:01:00.000Z",
    "summary": "Tom Williams/Getty Images Let’s close this out on a high note. Our remaining prediction questions were kind of a hodgepodge, but it’s the one category you called perfectly. You said: Democrats would win control of the House of Representatives. ✅ Cue “Mr. Electric Blue.” Not only did Democrats win the House, but they…",
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=426;0;426;0/https://storage.morningbrew.com/image/2026-12-21/image-7b992ca58d3ebe3fade934617b1980b34a8d7da4-8167x5446-jpg/DemElectionEventDC110326"
-  },
-  {
-   "id": "bloomberg-business:TQOKECUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Waltz: Cuba Gov’t “Shaky”,Eisenkot Warns Against Incitement,More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-27/waltz-cuba-gov-t-shaky-eisenkot-warns-against-incitement-more",
-   "date": "2026-12-27T01:35:00.000Z",
-   "summary": "Source: Bloomberg, 6:27",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQOH36O32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Waltz: Cuba Government “Shaky”, Protest in Tel Aviv, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-27/waltz-cuba-government-shaky-protest-in-tel-aviv-more",
-   "date": "2026-12-27T00:23:30.000Z",
-   "summary": "Source: Bloomberg, 6:01",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQODKSWWD62O00",
-   "feed": "bloomberg-business",
-   "title": "Waltz: Cuba Government “Shaky”, Anti-Govt Protest in Tel Aviv",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-26/waltz-cuba-government-shaky-anti-govt-protest-in-tel-aviv",
-   "date": "2026-12-26T23:07:40.000Z",
-   "summary": "Source: Bloomberg, 5:60",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQO9AIUT4Z5S00",
-   "feed": "bloomberg-business",
-   "title": "Waltz: Cuba Government “Shaky”, Russia Renews Attacks, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-26/waltz-cuba-government-shaky-russia-renews-attacks-more",
-   "date": "2026-12-26T21:35:06.000Z",
-   "summary": "Source: Bloomberg, 5:38",
-   "image": ""
-  },
-  {
-   "id": "bloomberg-business:TQO55QO32FWG00",
-   "feed": "bloomberg-business",
-   "title": "Report: Air Force Tankers in FL, Russia Renews Ukraine Attacks",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-in-fl-russia-renews-ukraine-attacks",
-   "date": "2026-12-26T20:05:50.000Z",
-   "summary": "Source: Bloomberg, 4:48",
-   "image": ""
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
@@ -614,15 +776,6 @@
    "date": "2026-12-25T21:05:57.000Z",
    "summary": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg"
-  },
-  {
-   "id": "wsj-business:WP-WSJ-0004168227",
-   "feed": "wsj-business",
-   "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
-   "link": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e?mod=pls_whats_news_us_business_f",
-   "date": "2026-12-25T20:00:00.000Z",
-   "summary": "The $30 billion hemp-derived THC industry is collapsing after a congressional ban.",
-   "image": "https://images.wsj.net/im-58656939"
   },
   {
    "id": "urbanist:6b2ec0d03ba4a10001243912",
@@ -1021,24 +1174,6 @@
    "image": "https://img.semafor.com/20a49a0896011b645a2bcef4009a98667c1aa0e2-2048x1365.jpg"
   },
   {
-   "id": "semafor:https://www.semafor.com/article/12/24/2026/us-china-tensions-intensify-over-potential-chip-curbs",
-   "feed": "semafor",
-   "title": "US-China tensions intensify over potential chip curbs",
-   "link": "https://www.semafor.com/article/12/24/2026/us-china-tensions-intensify-over-potential-chip-curbs",
-   "date": "2026-12-24T11:56:49.000Z",
-   "summary": "Fears of a US-China trade war grew over deepening tensions driven by potentially forthcoming American chip curbs, even as the superpowers agreed to extend their tariff truce. Washington and Beijing said their detente would run through the summer , but the announcement was largely overshadowed by questions over…",
-   "image": "https://img.semafor.com/8b758c36e1926bae28398cafd015ed1fbe8a1ae3-6500x4342.jpg"
-  },
-  {
-   "id": "nytimes-business:https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-   "feed": "nytimes-business",
-   "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-   "link": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-   "date": "2026-12-24T11:09:17.000Z",
-   "summary": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
-   "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-spacex-ukraine-vgtw/23biz-spacex-ukraine-vgtw-mediumSquareAt3X.jpg"
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004167394",
    "feed": "wsj-business",
    "title": "Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue",
@@ -1063,7 +1198,7 @@
    "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
    "date": "2026-12-24T10:02:22.000Z",
    "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
-   "image": "https://static01.nyt.com/images/2026/12/31/technology/personaltech/31BIZ-TECHTIP-TOP/23BIZ-TECHTIP-TOP-mediumSquareAt3X.jpg"
+   "image": "https://static01.nyt.com/images/2026/12/28/technology/personaltech/31BIZ-TECHTIP-TOP/23BIZ-TECHTIP-TOP-mediumSquareAt3X.jpg"
   },
   {
    "id": "nytimes-business:https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.html",
@@ -1111,15 +1246,6 @@
    "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=jpeg,width=1600,height=900,quality=80,trim=249;0;247;0/https://storage.morningbrew.com/image/2026-04-17/image-7bf0e4f3fffd60ae06a0f2eafab6008277c9ad72-4752x3169-jpg/GettyImages-2235057703.jpg"
   },
   {
-   "id": "semafor:https://www.semafor.com/article/12/23/2026/democrats-2027-healthcare-fight",
-   "feed": "semafor",
-   "title": "Democrats’ 2027 healthcare fight",
-   "link": "https://www.semafor.com/article/12/23/2026/democrats-2027-healthcare-fight",
-   "date": "2026-12-24T00:14:37.000Z",
-   "summary": "Expect 2027 to begin with a fight that dominated 2026: how to roll back President Donald Trump’s healthcare agenda. Democrats will likely leave the Trump administration’s $50 billion rural healthcare grant alone, but they’ve made clear that they plan to use their newly won power in Congress to bring back the expanded…",
-   "image": "https://img.semafor.com/1e8f438be83f08c496e126a02f283416ae632d0c-3209x2139.jpg"
-  },
-  {
    "id": "wsj-business:WP-WSJ-0004154007",
    "feed": "wsj-business",
    "title": "The New Shopping Scam: Fake Websites",
@@ -1127,51 +1253,6 @@
    "date": "2026-12-23T23:00:00.000Z",
    "summary": "Unsuspecting consumers are giving credit-card numbers and other sensitive information to counterfeit Amazon, Walmart and other sites.",
    "image": "https://images.wsj.net/im-85784234"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/23/2026/cyberattacks-threaten-bangladeshs-digital-finance-boom",
-   "feed": "semafor",
-   "title": "Cyberattacks threaten Bangladesh's digital finance boom",
-   "link": "https://www.semafor.com/article/12/23/2026/cyberattacks-threaten-bangladeshs-digital-finance-boom",
-   "date": "2026-12-23T22:33:59.000Z",
-   "summary": "Cyberattacks are undermining Bangladesh’s otherwise booming digital finance system. Following a wave of attacks, online financial services will remain suspended until the threat subsides, Bangladesh’s central bank said. Analysts said that as the number of internet banking customers in the country skyrocketed , nearly…",
-   "image": "https://img.semafor.com/69a6e2919ae01f3cdb42a85328926f3548ad1620-4000x2666.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/23/2026/mexico-city-passes-controversial-rent-control-policy",
-   "feed": "semafor",
-   "title": "Mexico City passes controversial rent control policy",
-   "link": "https://www.semafor.com/article/12/23/2026/mexico-city-passes-controversial-rent-control-policy",
-   "date": "2026-12-23T22:33:01.000Z",
-   "summary": "Mexico City’s assembly approved sweeping rent controls in response to rising costs but drew criticism from experts who said the measure failed to address the issue at heart. Rents in Mexico’s capital have climbed steadily for years, driven partly by the city becoming a hot spot for tourism and remote workers.…",
-   "image": "https://img.semafor.com/293a860e6d04a343354ec964d4fd13d741c51eee-6720x4480.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/23/2026/south-korea-looks-to-relocate-central-bank-from-seoul",
-   "feed": "semafor",
-   "title": "South Korea looks to relocate central bank from Seoul",
-   "link": "https://www.semafor.com/article/12/23/2026/south-korea-looks-to-relocate-central-bank-from-seoul",
-   "date": "2026-12-23T22:32:19.000Z",
-   "summary": "South Korean authorities said this week they would move more than 150 official institutions — including the country’s central bank — out of Seoul, a divisive strategy that has had fitful success in other countries. The government argues Seoul’s dominance has resulted in social problems , including high property costs…",
-   "image": "https://img.semafor.com/d63c42f6e797083ab5189a1386397495146a8430-6000x4000.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
-   "feed": "semafor",
-   "title": "US, China extend trade truce amid dispute over export controls",
-   "link": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
-   "date": "2026-12-23T22:31:45.000Z",
-   "summary": "The US and China have extended their trade truce for six months , Washington said Wednesday, even as new US export controls threatened a return to a tit-for-tat cycle of retaliation. China is reportedly considering sweeping new controls on rare-earths exports, including an outright ban, in response to Congress-passed…",
-   "image": "https://img.semafor.com/faed2e3a81a79a6f500faa721e73abcf5589000b-3910x2644.jpg"
-  },
-  {
-   "id": "semafor:https://www.semafor.com/article/12/23/2026/firms-look-to-cut-down-on-token-spending",
-   "feed": "semafor",
-   "title": "Firms look to cut down on token spending",
-   "link": "https://www.semafor.com/article/12/23/2026/firms-look-to-cut-down-on-token-spending",
-   "date": "2026-12-23T22:31:40.000Z",
-   "summary": "McKinsey will limit its employees’ spending on AI , the Financial Times reported, as the consulting giant aims to reduce “mindless” token usage. The firm’s move comes weeks after Apple reportedly lowered its caps on employees’ daily AI spending from $300 to $200, coinciding with a push at other major firms to revisit…",
-   "image": "https://img.semafor.com/c08bea9a1e96862563e50624179eb041e7084984-5000x3333.jpg"
   },
   {
    "id": "wsj-business:WP-WSJ-0004165700",
@@ -1552,15 +1633,6 @@
    "image": "https://usa.streetsblog.org/wp-content/uploads/sites/10/2026/12/Screenshot-2026-12-20-at-10.36.20-AM.png?w=1024"
   },
   {
-   "id": "streetsblog:https://usa.streetsblog.org/?p=297197",
-   "feed": "streetsblog",
-   "title": "Monday’s Headlines Tighten Their Belts",
-   "link": "https://usa.streetsblog.org/2026/12/21/mondays-headlines-tighten-their-belts",
-   "date": "2026-12-21T05:01:00.000Z",
-   "summary": "President Biden’s emergency federal funds from the pandemic have all dried up. So what do transit agencies still struggling with ridership do now? ( Governing ) Transportation for America wants the House to start over on the BUILD America 250 bill when Democrats take over Congress in January. The current version of…",
-   "image": "https://usa.streetsblog.org/wp-content/uploads/sites/10/2023/12/Biden-Train-e1702068485253.jpg?w=1024"
-  },
-  {
    "id": "strongtowns:https://www.strongtowns.org/journal/2026-12-21-christmas-cookie-inflation-index-2026-update",
    "feed": "strongtowns",
    "title": "Christmas Cookie Inflation Index, 2026 Update",
@@ -1696,15 +1768,6 @@
    "image": "https://i0.wp.com/seattletransitblog.com/wp-content/uploads/2026/12/IMG_2621.jpg?resize=525%2C350&#038;ssl=1"
   },
   {
-   "id": "streetsblog:https://nyc.streetsblog.org/?p=607966",
-   "feed": "streetsblog",
-   "title": "NYC Mayor Mamdani Will Build Protected Bike Lanes Around Central Park",
-   "link": "https://nyc.streetsblog.org/2026/12/18/mamdani-central-park-bike-lanes-fifth-avenue",
-   "date": "2026-12-18T10:05:00.000Z",
-   "summary": "Streetsblog provides high-quality journalism and analysis for free — which is something to be celebrated in an era of paywalls. Once a year, we ask for your tax-deductible donations to support our reporters and editors as they advance the movement to end car dependency in our communities. If you already support our…",
-   "image": "https://usa.streetsblog.org/wp-content/uploads/sites/10/2026/12/central-park-west-bike-lane-with-5th-ave-sign2.jpg?w=1024"
-  },
-  {
    "id": "morning-brew:https://www.morningbrew.com/stories/unverified-videos-of-openais-new-flagship-model-creating-privacy-headaches",
    "feed": "morning-brew",
    "title": "Videos of OpenAI’s new flagship model are creating privacy headaches",
@@ -1775,15 +1838,6 @@
    "date": "2026-12-15T18:36:33.000Z",
    "summary": "Yes, self-promoting holiday letters can be tiring, but it’s our consulting firm ‘s 15th birthday so I hope you don’t mind a little humblebrag. I really am amazed at what we’ve all created here, and how well it keeps working. This letter to clients and colleagues went out today. Jarrett Walker When I started JWA in my…",
    "image": "https://humantransit.org/wp-content/uploads/staff-photo-with-logo-updated-700x248.png"
-  },
-  {
-   "id": "urbanist:6b20b2ca63e6d80001e3b830",
-   "feed": "urbanist",
-   "title": "Seattle Prepares for Ranked Choice Voting in 2027 Primary",
-   "link": "https://www.theurbanist.org/seattle-prepares-for-ranked-choice-voting-in-2027-primary/",
-   "date": "2026-12-15T14:00:00.000Z",
-   "summary": "Ranked choice voting will be rolling out in Seattle municipal primaries next year, a voting system that will allow voters to have more choices. The new voting system will only apply to primary elections – like next year, on August 3rd – and only to municipal primaries, which covers the positions of city…",
-   "image": "https://storage.ghost.io/c/19/31/1931222a-d1c5-42ac-8932-2ee3ac1f8927/content/images/2026/12/Voting-envelope-with-ballot-box---Trumm-PXL_20241023.jpg"
   },
   {
    "id": "strongtowns:https://www.strongtowns.org/journal/2026-12-14-you-cant-enforce-your-way-to-a-safe-street",
